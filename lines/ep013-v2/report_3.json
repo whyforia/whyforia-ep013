@@ -1,0 +1,222 @@
+[
+  {
+    "id": "a3",
+    "text": "Tell your mum we've found a shadow. We need to take a little piece, and look at it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 7.47,
+        "words_heard": 0.944,
+        "heard": "Tell your mom we've found a shadow.  We need to take a little piece and look at it.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "b4",
+    "text": "Hello. Yes. This is Mrs. Marin. I am calling about the gas.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 5.0,
+        "words_heard": 0.75,
+        "heard": "Hello, yes, this is Mrs. Marron. I'm calling about the gas",
+        "gen_s": 2.9
+      },
+      {
+        "seed": 147,
+        "ok": true,
+        "dur_s": 5.27,
+        "words_heard": 1.0,
+        "heard": "Hello, yes, this is mrs. Marin. I am calling about the gas",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "text": "What does she say?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 3.8,
+        "words_heard": 1.0,
+        "heard": "Huh? What does she say?",
+        "gen_s": 2.4
+      },
+      {
+        "seed": 147,
+        "ok": true,
+        "dur_s": 1.53,
+        "words_heard": 1.0,
+        "heard": "What does she say?",
+        "gen_s": 1.7
+      }
+    ]
+  },
+  {
+    "id": "d1",
+    "text": "Nobody hires you. For most kids, it starts at about eight or nine.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 3.93,
+        "words_heard": 0.846,
+        "heard": "Nobody hires you. For most kids, it starts at about 8 or 9.",
+        "gen_s": 2.6
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 4.33,
+        "words_heard": 0.846,
+        "heard": "nobody hires you. For most kids it starts at about 8 or 9.",
+        "gen_s": 2.8
+      },
+      {
+        "seed": 247,
+        "ok": true,
+        "dur_s": 4.13,
+        "words_heard": 1.0,
+        "heard": "Nobody hires you. For most kids, it starts at about eight or nine.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "e0",
+    "text": "The winter I was nine, my mother started to cough.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "The winter I was nine my mother started to cough",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "e8",
+    "text": "I usually do it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 2.53,
+        "words_heard": 1.0,
+        "heard": "I usually do it. I'm usually at",
+        "gen_s": 2.0
+      },
+      {
+        "seed": 147,
+        "ok": true,
+        "dur_s": 2.6,
+        "words_heard": 1.0,
+        "heard": "I usually do it.  Mmm.",
+        "gen_s": 2.1
+      }
+    ]
+  },
+  {
+    "id": "f7",
+    "text": "Does she have any questions?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "Does she have any questions?",
+        "gen_s": 2.2
+      }
+    ]
+  },
+  {
+    "id": "g5",
+    "text": "On Wednesday, she was singing.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.6,
+        "words_heard": 1.0,
+        "heard": "On Wednesday she was singing.",
+        "gen_s": 2.1
+      }
+    ]
+  },
+  {
+    "id": "h5",
+    "text": "She got down on the floor. In a gown that doesn't close at the back.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "She got down on the floor in a gown that doesn't close at the back",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "i1",
+    "text": "I was lucky. I want to be honest about that. A wrong word, in a room like that, can do real harm. And I'd said several.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.73,
+        "words_heard": 1.0,
+        "heard": "I was lucky. I want to be honest about that. A wrong word in a room like that can do real  harm. And I'd said several.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "j0",
+    "text": "I'm forty-one now. I do it for a living. I'm the grown-up they call.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.07,
+        "words_heard": 0.875,
+        "heard": "I'm 41 now. I do it for a living, and the grown-up they call.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "j8",
+    "text": "It was good news. She understood every word of it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.2,
+        "words_heard": 1.0,
+        "heard": "It was good news. She understood every word of it.",
+        "gen_s": 2.3
+      }
+    ]
+  }
+]
