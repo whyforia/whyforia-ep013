@@ -1,0 +1,199 @@
+[
+  {
+    "id": "b0",
+    "text": "We came here when I was six. My mother, me, and two bags.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.13,
+        "words_heard": 1.0,
+        "heard": "We came here when I was six my mother me and two bags",
+        "gen_s": 5.0
+      }
+    ]
+  },
+  {
+    "id": "b8",
+    "text": "And everything I heard, I said again, in our language. You're going to hear it in English. That's the last thing I'll translate for you.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.53,
+        "words_heard": 1.0,
+        "heard": "And everything I heard I said again in our language.  You're going to hear it in English.  That's the last thing I'll translate for you.",
+        "gen_s": 5.9
+      }
+    ]
+  },
+  {
+    "id": "c7",
+    "text": "She says I always save some for later.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.4,
+        "words_heard": 1.0,
+        "heard": "She says I always save some for later.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "d5",
+    "text": "Twenty-two out of twenty-six said no. They'd change it. Or they'd leave it out.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.73,
+        "words_heard": 0.75,
+        "heard": "22 out of 26 said no. They'd change it. Or they'd leave it out.",
+        "gen_s": 4.8
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.0,
+        "words_heard": 0.75,
+        "heard": "22 out of 26 said no, they'd change it, or they'd leave it out.",
+        "gen_s": 4.9
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 4.93,
+        "words_heard": 0.75,
+        "heard": "22 out of 26 said no, they'd change it, or they'd leave it out.",
+        "gen_s": 5.0
+      }
+    ]
+  },
+  {
+    "id": "e4",
+    "text": "They took a picture of her chest. A week later, they asked us to come in.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "They took a picture of her chest. A week later, they asked us to come in.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "f2",
+    "text": "Niko? What does he say?",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 2.67,
+        "words_heard": 0.8,
+        "heard": "Nico, what does he say?",
+        "gen_s": 3.4
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 2.93,
+        "words_heard": 0.8,
+        "heard": "Nico, what does he say?",
+        "gen_s": 3.6
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 3.53,
+        "words_heard": 0.8,
+        "heard": "Nico, what does he say?",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "g1",
+    "text": "I read it four times. It didn't get any shorter.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "I read it four times. It didn't get any shorter.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "h1",
+    "text": "And a form. It said, does the patient understand what is going to happen today? I was the one holding the pen.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.53,
+        "words_heard": 1.0,
+        "heard": "And a form, it said.  Does the patient understand what is going to happen today?  I was the one holding the pen.",
+        "gen_s": 6.0
+      }
+    ]
+  },
+  {
+    "id": "h9",
+    "text": "Why didn't you say?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.67,
+        "words_heard": 1.0,
+        "heard": "Why didn't you say?",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "i5",
+    "text": "And one night, over the washing-up, she brought up parents' evening.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "And one night, over the washing up, she brought up parents' evening.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "j4",
+    "text": "The doctor still looked at me. They always do.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.73,
+        "words_heard": 1.0,
+        "heard": "The doctor still looked at me, they always do.",
+        "gen_s": 3.4
+      }
+    ]
+  }
+]
