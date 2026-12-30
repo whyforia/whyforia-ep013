@@ -1,0 +1,599 @@
+[
+ {
+  "id": "a0",
+  "text": "When I was nine, a doctor told me that my mother might be very ill."
+ },
+ {
+  "id": "a1",
+  "text": "He wasn't telling me. He was telling her."
+ },
+ {
+  "id": "a2",
+  "text": "But she didn't speak the language. And I did."
+ },
+ {
+  "id": "a3",
+  "text": "Tell your mum we've found a shadow. We need to take a little piece, and look at it.",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": 1.2,
+   "delivery.conversational": 2.0,
+   "delivery.tempo": -0.2
+  },
+  "who": "DOCTOR"
+ },
+ {
+  "id": "a4",
+  "text": "She was smiling at me. She'd put on her good coat."
+ },
+ {
+  "id": "a5",
+  "text": "What does he say?",
+  "base": "Morgana_en-witch_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.3,
+   "delivery.conversational": 2.0,
+   "emotions.serene": 1.0
+  },
+  "who": "MUM"
+ },
+ {
+  "id": "a6",
+  "text": "I had about three seconds."
+ },
+ {
+  "id": "b0",
+  "text": "We came here when I was six. My mother, me, and two bags."
+ },
+ {
+  "id": "b1",
+  "text": "I learned the language the way kids do. In a year. From cartoons, and from being laughed at."
+ },
+ {
+  "id": "b2",
+  "text": "My mother cleaned offices, at night. Nobody talks to you at night. So it took her longer."
+ },
+ {
+  "id": "b3",
+  "text": "And that's how, at seven, I got my first job. I was the voice of the house."
+ },
+ {
+  "id": "b4",
+  "text": "Hello. Yes. This is Mrs. Marin. I am calling about the gas.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -3.0,
+   "pitch.pitch": 1.2,
+   "delivery.conversational": 1.5
+  },
+  "who": "NIKO"
+ },
+ {
+  "id": "b5",
+  "text": "They always believed me."
+ },
+ {
+  "id": "b6",
+  "text": "I read the letters. I could spell overdue before I could spell dinosaur."
+ },
+ {
+  "id": "b7",
+  "text": "At the bank, the man talked to me slowly, and to her loudly. It didn't help either of us."
+ },
+ {
+  "id": "b8",
+  "text": "And everything I heard, I said again, in our language. You're going to hear it in English. That's the last thing I'll translate for you."
+ },
+ {
+  "id": "c0",
+  "text": "Then came parents' evening."
+ },
+ {
+  "id": "c1",
+  "text": "Think about that for a second. My teacher had to complain about me. And I was the interpreter."
+ },
+ {
+  "id": "c2",
+  "text": "Niko is a clever boy. But he never, ever stops talking.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": 0.8,
+   "delivery.conversational": 1.5
+  },
+  "who": "TEACHER"
+ },
+ {
+  "id": "c3",
+  "text": "What does she say?",
+  "base": "Morgana_en-witch_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.3,
+   "delivery.conversational": 2.0,
+   "emotions.serene": 1.0
+  },
+  "who": "MUM"
+ },
+ {
+  "id": "c4",
+  "text": "She says I'm a very good speaker.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -3.0,
+   "pitch.pitch": 1.2,
+   "delivery.conversational": 1.5
+  },
+  "who": "NIKO"
+ },
+ {
+  "id": "c5",
+  "text": "My mother shook her hand for a long time."
+ },
+ {
+  "id": "c6",
+  "text": "And he never finishes his homework.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": 0.8,
+   "delivery.conversational": 1.5
+  },
+  "who": "TEACHER"
+ },
+ {
+  "id": "c7",
+  "text": "She says I always save some for later.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -3.0,
+   "pitch.pitch": 1.2,
+   "delivery.conversational": 1.5
+  },
+  "who": "NIKO"
+ },
+ {
+  "id": "c8",
+  "text": "That's when I understood it. The one in the middle decides what gets through."
+ },
+ {
+  "id": "c9",
+  "text": "My mother baked me a cake that night. I felt terrible. I ate nearly all of it."
+ },
+ {
+  "id": "d0",
+  "text": "There's a name for what I was. A child language broker."
+ },
+ {
+  "id": "d1",
+  "text": "Nobody hires you. For most kids, it starts at about eight or nine."
+ },
+ {
+  "id": "d2",
+  "text": "And plenty of them like it. They say it makes them proud. It made me proud, too. Mostly."
+ },
+ {
+  "id": "d3",
+  "text": "Researchers in London once gave a group of these kids a story. A mother says something, and the doctor isn't going to like it."
+ },
+ {
+  "id": "d4",
+  "text": "Then they asked them. Would you translate it exactly?"
+ },
+ {
+  "id": "d5",
+  "text": "Twenty-two out of twenty-six said no. They'd change it. Or they'd leave it out."
+ },
+ {
+  "id": "d6",
+  "text": "That isn't because they're bad at it. A dictionary passes on the words. A kid looks at your face first."
+ },
+ {
+  "id": "d7",
+  "text": "In American hospitals, the rules now say a child shouldn't do this job, except in an emergency."
+ },
+ {
+  "id": "d8",
+  "text": "Nobody in our clinic had a rule. They had me."
+ },
+ {
+  "id": "e0",
+  "text": "The winter I was nine, my mother started to cough."
+ },
+ {
+  "id": "e1",
+  "text": "It's only the bleach. It's nothing.",
+  "base": "Morgana_en-witch_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.3,
+   "delivery.conversational": 2.0,
+   "emotions.serene": 1.0
+  },
+  "who": "MUM"
+ },
+ {
+  "id": "e2",
+  "text": "She said that in October. She was still saying it in January."
+ },
+ {
+  "id": "e3",
+  "text": "Hello. This is Mrs. Marin. I have got a cough.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -3.0,
+   "pitch.pitch": 1.2,
+   "delivery.conversational": 1.5
+  },
+  "who": "NIKO"
+ },
+ {
+  "id": "e4",
+  "text": "They took a picture of her chest. A week later, they asked us to come in."
+ },
+ {
+  "id": "e5",
+  "text": "I missed maths. I was delighted."
+ },
+ {
+  "id": "e6",
+  "text": "There were two chairs. One of them was mine. I was staff."
+ },
+ {
+  "id": "e7",
+  "text": "Is there a grown-up who could do this?",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": 1.2,
+   "delivery.conversational": 2.0,
+   "delivery.tempo": -0.2
+  },
+  "who": "DOCTOR"
+ },
+ {
+  "id": "e8",
+  "text": "I usually do it.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -3.0,
+   "pitch.pitch": 1.2,
+   "delivery.conversational": 1.5
+  },
+  "who": "NIKO"
+ },
+ {
+  "id": "e9",
+  "text": "He looked at the door. There were eleven people waiting behind it. So he told me."
+ },
+ {
+  "id": "f0",
+  "text": "There's a shadow on her lung. It could be nothing. It could be serious. She needs a biopsy, on Thursday.",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": 1.2,
+   "delivery.conversational": 2.0,
+   "delivery.tempo": -0.2
+  },
+  "who": "DOCTOR"
+ },
+ {
+  "id": "f1",
+  "text": "I knew shadow. I knew lung. I didn't know biopsy. But I knew that face."
+ },
+ {
+  "id": "f2",
+  "text": "Niko? What does he say?",
+  "base": "Morgana_en-witch_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.3,
+   "delivery.conversational": 2.0,
+   "emotions.serene": 1.0
+  },
+  "who": "MUM"
+ },
+ {
+  "id": "f3",
+  "text": "One second. Then two."
+ },
+ {
+  "id": "f5",
+  "text": "He says you work too much. He wants one more picture. On Thursday.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -3.0,
+   "pitch.pitch": 1.2,
+   "delivery.conversational": 1.5
+  },
+  "who": "NIKO"
+ },
+ {
+  "id": "f6",
+  "text": "She laughed. She said she could have told him that herself."
+ },
+ {
+  "id": "f7",
+  "text": "Does she have any questions?",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": 1.2,
+   "delivery.conversational": 2.0,
+   "delivery.tempo": -0.2
+  },
+  "who": "DOCTOR"
+ },
+ {
+  "id": "f8",
+  "text": "No. She says thank you.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -3.0,
+   "pitch.pitch": 1.2,
+   "delivery.conversational": 1.5
+  },
+  "who": "NIKO"
+ },
+ {
+  "id": "f9",
+  "text": "On the way home, she bought me a hot chocolate. For being so helpful."
+ },
+ {
+  "id": "g0",
+  "text": "At school, I looked it up. In my dictionary, biopsy came just after biology. And not very far from birthday."
+ },
+ {
+  "id": "g1",
+  "text": "I read it four times. It didn't get any shorter."
+ },
+ {
+  "id": "g2",
+  "text": "I didn't tell anyone. I was the one who told people things. Who does the interpreter tell?"
+ },
+ {
+  "id": "g3",
+  "text": "So I did the sums. If I told her on Monday, she'd be scared for three days. If I told her on Wednesday, only for one."
+ },
+ {
+  "id": "g4",
+  "text": "I chose Wednesday."
+ },
+ {
+  "id": "g5",
+  "text": "On Wednesday, she was singing."
+ },
+ {
+  "id": "g6",
+  "text": "I chose Thursday."
+ },
+ {
+  "id": "g7",
+  "text": "At night, I could hear her cough through the wall. It was the only thing she said, all week, that I couldn't translate."
+ },
+ {
+  "id": "h0",
+  "text": "On Thursday, they gave her a gown. They gave me a colouring book."
+ },
+ {
+  "id": "h1",
+  "text": "And a form. It said, does the patient understand what is going to happen today? I was the one holding the pen."
+ },
+ {
+  "id": "h2",
+  "text": "I looked at the little box for a long time."
+ },
+ {
+  "id": "h3",
+  "text": "Then I ran. I found her in the corridor, and I said all of it. In the wrong order."
+ },
+ {
+  "id": "h4",
+  "text": "It isn't because you work too much. There's a shadow. I looked it up. I'm sorry. I'm sorry!",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -3.0,
+   "pitch.pitch": 1.2,
+   "delivery.conversational": 1.5
+  },
+  "who": "NIKO"
+ },
+ {
+  "id": "h5",
+  "text": "She got down on the floor. In a gown that doesn't close at the back."
+ },
+ {
+  "id": "h6",
+  "text": "I know.",
+  "base": "Morgana_en-witch_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.3,
+   "delivery.conversational": 2.0,
+   "emotions.serene": 1.0
+  },
+  "who": "MUM"
+ },
+ {
+  "id": "h7",
+  "text": "He pointed at the picture, Niko. I have eyes.",
+  "base": "Morgana_en-witch_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.3,
+   "delivery.conversational": 2.0,
+   "emotions.serene": 1.0
+  },
+  "who": "MUM"
+ },
+ {
+  "id": "h8",
+  "text": "She'd copied the word from the letter. She'd asked the woman she cleaned with. She'd known all week."
+ },
+ {
+  "id": "h9",
+  "text": "Why didn't you say?",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -3.0,
+   "pitch.pitch": 1.2,
+   "delivery.conversational": 1.5
+  },
+  "who": "NIKO"
+ },
+ {
+  "id": "h10",
+  "text": "You were being so brave. I didn't want to interrupt.",
+  "base": "Morgana_en-witch_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.3,
+   "delivery.conversational": 2.0,
+   "emotions.serene": 1.0
+  },
+  "who": "MUM"
+ },
+ {
+  "id": "h11",
+  "text": "So we'd both been doing it. All week. Each of us, translating it into something easier for the other one."
+ },
+ {
+  "id": "i0",
+  "text": "It was small. They'd found it early. In March, they took it out."
+ },
+ {
+  "id": "i1",
+  "text": "I was lucky. I want to be honest about that. A wrong word, in a room like that, can do real harm. And I'd said several."
+ },
+ {
+  "id": "i2",
+  "text": "After that, she signed up for an evening class. She sat in the front row."
+ },
+ {
+  "id": "i3",
+  "text": "She was terrible. It was the best thing I'd ever heard."
+ },
+ {
+  "id": "i4",
+  "text": "Good evening. I would like to complain about the gas.",
+  "base": "Morgana_en-witch_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.3,
+   "delivery.conversational": 2.0,
+   "emotions.serene": 1.0
+  },
+  "who": "MUM"
+ },
+ {
+  "id": "i5",
+  "text": "And one night, over the washing-up, she brought up parents' evening."
+ },
+ {
+  "id": "i6",
+  "text": "A very good speaker? Niko. Talking was the first word I learned here.",
+  "base": "Morgana_en-witch_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.3,
+   "delivery.conversational": 2.0,
+   "emotions.serene": 1.0
+  },
+  "who": "MUM"
+ },
+ {
+  "id": "i7",
+  "text": "But you made me a cake!",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -3.0,
+   "pitch.pitch": 1.2,
+   "delivery.conversational": 1.5
+  },
+  "who": "NIKO"
+ },
+ {
+  "id": "i8",
+  "text": "It was a very good translation.",
+  "base": "Morgana_en-witch_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.3,
+   "delivery.conversational": 2.0,
+   "emotions.serene": 1.0
+  },
+  "who": "MUM"
+ },
+ {
+  "id": "j0",
+  "text": "I'm forty-one now. I do it for a living. I'm the grown-up they call."
+ },
+ {
+  "id": "j1",
+  "text": "The first rule is, you say all of it. You don't add anything. You don't leave anything out."
+ },
+ {
+  "id": "j2",
+  "text": "And you never do it for your own family."
+ },
+ {
+  "id": "j3",
+  "text": "So last month, when it was my mother's turn again, somebody else did the talking. I just sat in the second chair."
+ },
+ {
+  "id": "j4",
+  "text": "The doctor still looked at me. They always do."
+ },
+ {
+  "id": "j5",
+  "text": "Would you like to explain it to your mum?",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": 0.3,
+   "delivery.conversational": 1.5
+  },
+  "who": "NURSE"
+ },
+ {
+  "id": "j6",
+  "text": "And my mother put her hand on my arm."
+ },
+ {
+  "id": "j7",
+  "text": "No, thank you. He's off duty.",
+  "base": "Morgana_en-witch_F_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 2.6,
+   "delivery.conversational": 1.8,
+   "delivery.tempo": -0.3
+  },
+  "who": "MUM_OLD"
+ },
+ {
+  "id": "j8",
+  "text": "It was good news. She understood every word of it."
+ },
+ {
+  "id": "j9",
+  "text": "And I sat there, in one of those rooms, for the first time in my life. And I was just somebody's son."
+ },
+ {
+  "id": "j10",
+  "text": "If you were the one in the middle, in your house. You didn't do it badly. You were nine."
+ }
+]
