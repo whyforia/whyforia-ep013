@@ -1,0 +1,17 @@
+[
+  {
+    "id": "g5b",
+    "text": "She was brushing the good coat. For Thursday.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.73,
+        "words_heard": 1.0,
+        "heard": "She was brushing the good coat. For Thursday.",
+        "gen_s": 4.7
+      }
+    ]
+  }
+]
