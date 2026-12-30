@@ -1,0 +1,17 @@
+[
+  {
+    "id": "j5",
+    "text": "Would you like to explain it to your mum?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 83,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 0.889,
+        "heard": "Would you like to explain it to your mom?  I-",
+        "gen_s": 3.3
+      }
+    ]
+  }
+]
