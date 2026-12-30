@@ -1,0 +1,17 @@
+[
+  {
+    "id": "i3b",
+    "text": "It took her until Easter to get happy right.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.8,
+        "words_heard": 1.0,
+        "heard": "It took her until Easter to get happy, right",
+        "gen_s": 2.7
+      }
+    ]
+  }
+]
