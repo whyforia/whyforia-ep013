@@ -1,0 +1,175 @@
+[
+  {
+    "id": "a6",
+    "text": "I had about three seconds.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 2.07,
+        "words_heard": 0.8,
+        "heard": "I had about 3 seconds.",
+        "gen_s": 2.4
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 1.93,
+        "words_heard": 1.0,
+        "heard": "I had about three seconds.",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "b7",
+    "text": "At the bank, the man talked to me slowly, and to her loudly. It didn't help either of us.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.27,
+        "words_heard": 1.0,
+        "heard": "At the bank the man talked to me slowly and to her loudly. It didn't help either of us",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "c6",
+    "text": "And he never finishes his homework.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.07,
+        "words_heard": 1.0,
+        "heard": "And he never finishes his homework",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "d4",
+    "text": "Then they asked them. Would you translate it exactly?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "Then they asked them, would you translate it exactly?",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "e3",
+    "text": "Hello. This is Mrs. Marin. I have got a cough.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "Hello, this is Mrs. Marin. I have got a cough.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "f1",
+    "text": "I knew shadow. I knew lung. I didn't know biopsy. But I knew that face.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.8,
+        "words_heard": 1.0,
+        "heard": "I knew shadow. I knew lung. I didn't know biopsy, but I knew that face",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "g0",
+    "text": "At school, I looked it up. In my dictionary, biopsy came just after biology. And not very far from birthday.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.87,
+        "words_heard": 1.0,
+        "heard": "At school I looked it up. In my dictionary biopsy came just after biology and not very far from birthday",
+        "gen_s": 5.0
+      }
+    ]
+  },
+  {
+    "id": "h0",
+    "text": "On Thursday, they gave her a gown. They gave me a colouring book.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 0.923,
+        "heard": "On Thursday they gave her a gown. They gave me a coloring book.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "h8",
+    "text": "She'd copied the word from the letter. She'd asked the woman she cleaned with. She'd known all week.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.4,
+        "words_heard": 1.0,
+        "heard": "She'd copied the word from the letter.  She'd asked the woman she cleaned with.  She'd known all week.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "i4",
+    "text": "Good evening. I would like to complain about the gas.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.27,
+        "words_heard": 1.0,
+        "heard": "Good evening. I would like to complain about the gas.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "j3",
+    "text": "So last month, when it was my mother's turn again, somebody else did the talking. I just sat in the second chair.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.93,
+        "words_heard": 1.0,
+        "heard": "So last month when it was my mother's turn again, somebody else did the talking I just sat in the second chair",
+        "gen_s": 4.4
+      }
+    ]
+  }
+]
