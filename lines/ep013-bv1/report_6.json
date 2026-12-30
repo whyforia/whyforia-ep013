@@ -1,0 +1,17 @@
+[
+  {
+    "id": "j4b",
+    "text": "And for a second, I was nine.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.27,
+        "words_heard": 0.857,
+        "heard": "And for a second, I was 9.",
+        "gen_s": 2.6
+      }
+    ]
+  }
+]
