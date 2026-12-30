@@ -1,0 +1,17 @@
+[
+  {
+    "id": "i6",
+    "text": "A very good speaker? Niko. Talking was the first word I learned here.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 83,
+        "ok": true,
+        "dur_s": 8.27,
+        "words_heard": 1.0,
+        "heard": "A very good speaker.  Niko. Talking was the first word I learned here.",
+        "gen_s": 4.1
+      }
+    ]
+  }
+]
