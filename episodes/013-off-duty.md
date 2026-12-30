@@ -15,6 +15,7 @@ b3. And that's how, at seven, I got my first job. I was the voice of the house.
 b4. NIKO: Hello. Yes. This is Mrs. Marin. I am calling about the gas.
 b5. They always believed me.
 b6. I read the letters. I could spell overdue before I could spell dinosaur.
+b6b. When a letter was bad, I read it twice before I said anything. So it would sound better.
 b7. At the bank, the man talked to me slowly, and to her loudly. It didn't help either of us.
 b8. And everything I heard, I said again, in our language. You're going to hear it in English. That's the last thing I'll translate for you.
 
@@ -66,8 +67,10 @@ g2. I didn't tell anyone. I was the one who told people things. Who does the int
 g3. So I did the sums. If I told her on Monday, she'd be scared for three days. If I told her on Wednesday, only for one.
 g4. I chose Wednesday.
 g5. On Wednesday, she was singing.
+g5b. She was brushing the good coat. For Thursday.
 g6. I chose Thursday.
 g7. At night, I could hear her cough through the wall. It was the only thing she said, all week, that I couldn't translate.
+g7b. So I lay there and practised. There's a shadow. There's a small shadow. There's a very small one.
 
 h0. On Thursday, they gave her a gown. They gave me a colouring book.
 h1. And a form. It said, does the patient understand what is going to happen today? I was the one holding the pen.
@@ -78,6 +81,7 @@ h5. She got down on the floor. In a gown that doesn't close at the back.
 h6. MUM: I know.
 h7. MUM: He pointed at the picture, Niko. I have eyes.
 h8. She'd copied the word from the letter. She'd asked the woman she cleaned with. She'd known all week.
+h8b. She'd even packed her bag for the hospital. It had been under my bed since Tuesday.
 h9. NIKO: Why didn't you say?
 h10. MUM: You were being so brave. I didn't want to interrupt.
 h11. So we'd both been doing it. All week. Each of us, translating it into something easier for the other one.
@@ -86,6 +90,7 @@ i0. It was small. They'd found it early. In March, they took it out.
 i1. I was lucky. I want to be honest about that. A wrong word, in a room like that, can do real harm. And I'd said several.
 i2. After that, she signed up for an evening class. She sat in the front row.
 i3. She was terrible. It was the best thing I'd ever heard.
+i3b. It took her until Easter to get happy right.
 i4. MUM: Good evening. I would like to complain about the gas.
 i5. And one night, over the washing-up, she brought up parents' evening.
 i6. MUM: A very good speaker? Niko. Talking was the first word I learned here.
@@ -94,9 +99,11 @@ i8. MUM: It was a very good translation.
 
 j0. I'm forty-one now. I do it for a living. I'm the grown-up they call.
 j1. The first rule is, you say all of it. You don't add anything. You don't leave anything out.
+j1b. It sounds easy. It's the hardest thing I've ever learned.
 j2. And you never do it for your own family.
 j3. So last month, when it was my mother's turn again, somebody else did the talking. I just sat in the second chair.
 j4. The doctor still looked at me. They always do.
+j4b. And for a second, I was nine.
 j5. NURSE: Would you like to explain it to your mum?
 j6. And my mother put her hand on my arm.
 j7. MUM_OLD: No, thank you. He's off duty.

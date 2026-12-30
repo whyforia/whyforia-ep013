@@ -80,6 +80,10 @@
   "text": "I read the letters. I could spell overdue before I could spell dinosaur."
  },
  {
+  "id": "b6b",
+  "text": "When a letter was bad, I read it twice before I said anything. So it would sound better."
+ },
+ {
   "id": "b7",
   "text": "At the bank, the man talked to me slowly, and to her loudly. It didn't help either of us."
  },
@@ -374,12 +378,20 @@
   "text": "On Wednesday, she was singing."
  },
  {
+  "id": "g5b",
+  "text": "She was brushing the good coat. For Thursday."
+ },
+ {
   "id": "g6",
   "text": "I chose Thursday."
  },
  {
   "id": "g7",
   "text": "At night, I could hear her cough through the wall. It was the only thing she said, all week, that I couldn't translate."
+ },
+ {
+  "id": "g7b",
+  "text": "So I lay there and practised. There's a shadow. There's a small shadow. There's a very small one."
  },
  {
   "id": "h0",
@@ -442,6 +454,10 @@
   "text": "She'd copied the word from the letter. She'd asked the woman she cleaned with. She'd known all week."
  },
  {
+  "id": "h8b",
+  "text": "She'd even packed her bag for the hospital. It had been under my bed since Tuesday."
+ },
+ {
   "id": "h9",
   "text": "Why didn't you say?",
   "base": "Imogen_en-British_F_1",
@@ -484,6 +500,10 @@
  {
   "id": "i3",
   "text": "She was terrible. It was the best thing I'd ever heard."
+ },
+ {
+  "id": "i3b",
+  "text": "It took her until Easter to get happy right."
  },
  {
   "id": "i4",
@@ -546,6 +566,10 @@
   "text": "The first rule is, you say all of it. You don't add anything. You don't leave anything out."
  },
  {
+  "id": "j1b",
+  "text": "It sounds easy. It's the hardest thing I've ever learned."
+ },
+ {
   "id": "j2",
   "text": "And you never do it for your own family."
  },
@@ -556,6 +580,10 @@
  {
   "id": "j4",
   "text": "The doctor still looked at me. They always do."
+ },
+ {
+  "id": "j4b",
+  "text": "And for a second, I was nine."
  },
  {
   "id": "j5",
