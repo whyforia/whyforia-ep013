@@ -1,0 +1,198 @@
+[
+  {
+    "id": "a2",
+    "text": "But she didn't speak the language. And I did.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.73,
+        "words_heard": 1.0,
+        "heard": "But she didn't speak the language and I did",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "b3",
+    "text": "And that's how, at seven, I got my first job. I was the voice of the house.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "And that's how at seven I got my first job. I was the voice of the house.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "text": "Niko is a clever boy. But he never, ever stops talking.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 0.909,
+        "heard": "Nico is a clever boy, but he never ever stops talking.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "d0",
+    "text": "There's a name for what I was. A child language broker.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.8,
+        "words_heard": 1.0,
+        "heard": "There's a name for what I was.  A child language broker.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "d8",
+    "text": "Nobody in our clinic had a rule. They had me.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Nobody in our clinic had a rule. They had me.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "e7",
+    "text": "Is there a grown-up who could do this?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "Is there a grown-up who could do this?",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "f6",
+    "text": "She laughed. She said she could have told him that herself.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "She laughed. She said she could have told him that herself.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "g4",
+    "text": "I chose Wednesday.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.0,
+        "words_heard": 1.0,
+        "heard": "I chose Wednesday.",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "h4",
+    "text": "It isn't because you work too much. There's a shadow. I looked it up. I'm sorry. I'm sorry!",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.93,
+        "words_heard": 1.0,
+        "heard": "It isn't because you work too much.  There's a shadow.  I looked it up.  I'm sorry.  I'm sorry.",
+        "gen_s": 6.0
+      }
+    ]
+  },
+  {
+    "id": "i0",
+    "text": "It was small. They'd found it early. In March, they took it out.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "It was small, they'd found it early.  In March they took it out.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "i8",
+    "text": "It was a very good translation.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.33,
+        "words_heard": 1.0,
+        "heard": "Ah, it was a very good translation.",
+        "gen_s": 4.2
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 4.67,
+        "words_heard": 0.833,
+        "heard": "It was a fair, good translation.",
+        "gen_s": 3.8
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 4.2,
+        "words_heard": 0.833,
+        "heard": "It was a very good transition.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "j7",
+    "text": "No, thank you. He's off duty.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "No, thank you. He's off duty.",
+        "gen_s": 3.2
+      }
+    ]
+  }
+]
