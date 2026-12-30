@@ -1,9 +1,10 @@
-"""Whyforia ep. 012 (TEN DAYS): every shot. House rules: hands rest unless the scene needs them, objects are held, every screen
-shows something, nothing floats, heads never cut, characters breathe and blink, every cut is a new drawing, no shot over 5 s."""
+"""Whyforia ep. 013 (OFF DUTY): every shot. House rules: hands rest unless the scene needs them, objects are held, every screen
+shows something, nothing floats, heads never cut, characters breathe and blink, every cut is a new drawing, no shot over 5 s.
+Two pictures carry the film: their language is drawn as little coral signs, and the word he doesn't pass on is a dark stone."""
 import math, random
 import people08 as P8, kit02 as K2
-from office import *
-from office import P, K, D, TAU, hx, line, circle, ellipse, outline
+from clinic import *
+from clinic import P, K, D, TAU, hx, line, circle, ellipse, outline
 from scenes_ep008 import _STAMPS
 SHOTS={}
 def shot(lid,part=0):
@@ -16,375 +17,344 @@ def shot(lid,part=0):
     return deco
 def G(c,a,b): grad(c,hexc(a),hexc(b),0,H)
 def Tt(c,s,x,y,z,col=WHITE,al="center"): T(c,s,x,y,z,col,al=al,**BN)
-def sunclose(c,t,talk=True,mood="smile",a="FFD98A",b="F2A33A",on=1.): G(c,a,b); glowc(c,960,520,900,WHITE,.3); sm(c,t,960,1000,2.75,talk,mood,on)
-def joanclose(c,t,mood,look=(0,0),talk=False,a="BFD0D6",b="8FA6B2",hs=True,x=960): G(c,a,b); face(c,"joan",t,mood,look,x=x,talk=talk,y=1520,s=1.24); hs and headset(c,"joan",x,1520,1.24)
-def snowback(c,t,a="9FB4CC",b="E3EBF3",n=60): G(c,a,b); snowwin(c,t,n)
+def boy(c,t,mood,look=(0,0),talk=False,a="FFE3A8",b="F2B45A",x=960,key="niko",s=1.55,y=1440,**kw): G(c,a,b); person(c,key,x,y,s,mood=mood,look=look,t=t,talk=talk,**kw)
+def mother(c,t,mood,look=(0,0),talk=False,a="F6C9B8",b="D98A78",x=960,key="mumc",s=1.24,y=1420,**kw): G(c,a,b); person(c,key,x,y,s,mood=mood,look=look,t=t,talk=talk,**kw)
+def doctor(c,t,mood,look=(0,0),talk=False,x=960,a="CFE3DC",b="8FB5AA"): G(c,a,b); person(c,"doc",x,1500,1.2,mood=mood,look=look,t=t,talk=talk)
+def three(c,t,l,m,r,a="CFE3DC",b="A9CBBF",lk=((.5,.2),(0,0),(-.5,.2)),md=("flat","flat","smile"),s=.86,y=1190,talk=None,xs=(420,960,1500)):
+    G(c,a,b); [person(c,k,x,y,s,mood=mm,look=q,t=t+i,talk=talk==i) for i,(k,x,mm,q) in enumerate(zip((l,m,r),xs,md,lk))]
+def st(z=.6): return lambda c,x,y: stone(c,x,y-18*z,z)
+# ------------------------------------------------------------------------------------------------ a
+@shot("a0",0)
+def _(c,t,d): consult(c,t,"worried","flat","smile",who="d" if t>.6 else None)
+@shot("a0",1)
+def _(c,t,d): doctor(c,t,"worried",(.3,.45),talk=True); 
+@shot("a1")
+def _(c,t,d): u=e(t,.2,d*.55); clinic(c,t,box=0,clk=0,chart=0); person(c,"doc",380,1130,.88,mood="talk",look=(.6,.1),t=t,talk=True); person(c,"niko",960,1060,.80,mood="flat",look=(-.4,-.3),t=t); person(c,"mumc",1540,1130,.88,mood="smile",look=(-.3,.1),t=t); [circle(c,520+i*68,170-90*math.sin(math.pi*i/13),13,CORAL) for i in range(int(14*u))]
+@shot("a2")
+def _(c,t,d): G(c,"F6C9B8","D98A78"); person(c,"mumc",560,1400,1.10,mood="smile",look=(.4,.1),t=t); person(c,"niko",1340,1360,1.22,mood="flat",look=(-.4,-.3),t=t); grey(c,560,100,430,130,t,n=3); ours(c,1340,190,430,150,t,seed=4)
+@shot("a3",0)
+def _(c,t,d): G(c,"1E2E4A","0F1A30"); xray(c,960,540,1.75,t,shadow=e(t,.6,1.4))
+@shot("a3",1)
+def _(c,t,d): consult(c,t,"worried","worried","smile",dl=(.5,.2),nl=(-.5,-.3),ml=(-.4,.2),who="d")
+@shot("a4")
+def _(c,t,d): mother(c,t,"smile",(-.35,.25),a="CFE3DC",b="A9CBBF")
+@shot("a5")
+def _(c,t,d): clinic(c,t,box=0,chart=0,clk=0); seat(c,700,900,1.1); seated(c,"niko",700,884,1.05,mood="worried",look=(.5,-.2),t=t); seat(c,1300,890,1.2); seated(c,"mumc",1300,874,1.0,mood="smile",look=(-.5,.2),t=t,talk=t<d*.7); ours(c,1010,150,470,150,t,tail=1,seed=7)
+@shot("a6")
+def _(c,t,d): boy(c,t,"worried",(.05,-.05),a="3A4468",b="1A2140"); n=3-int(3*clamp(t/d)*.999); Tt(c,str(n),1560,700,460,SUN); Tt(c,str(n),340,700,460,SUN) if 0 else None
+# ------------------------------------------------------------------------------------------------ b
+@shot("b0",0)
+def _(c,t,d): busstop(c,t); person(c,"mumc",900,960,.66,mood="flat",look=(.3,-.1),t=t); person(c,"niko6",1130,960,.66,mood="oh",look=(.1,-.4),t=t); suitcase(c,700,960,.60,hexc("8FA84A")); suitcase(c,1310,960,.46,hexc("3E7C74")); chap(t,d,1,"THE VOICE OF THE HOUSE",CORAL)
+@shot("b0",1)
+def _(c,t,d): flat(c,t,True); suitcase(c,420,960,.72,hexc("8FA84A")); suitcase(c,640,960,.54,hexc("3E7C74")); person(c,"mumc",1050,980,.80,mood="smile",look=(-.2,.1),t=t); person(c,"niko6",1420,980,.80,mood="flat",look=(-.3,-.2),t=t)
+@shot("b1",0)
+def _(c,t,d):
+    G(c,"3A4468","1A2140"); rrect(c,560,130,1000,640,34); fillstroke(c,hexc("6A4E3A"),14); c.save(); rrect(c,610,176,760,548,26); c.clip(); G(c,"8FD3FF","E8F7FF"); circle(c,990+170*math.sin(t*3),470-70*abs(math.sin(t*6)),96,hexc("FF9F7A"),INK,11); [circle(c,990+170*math.sin(t*3)+q*34,450-70*abs(math.sin(t*6)),13,INK) for q in(-1,1)]; c.rectangle(600,600,800,140); rgba(c,hexc("7CBF6A")); c.fill(); c.restore(); rrect(c,610,176,760,548,26); outline(c,10); c.stroke(); [circle(c,1465,260+i*110,32,hexc("E9DCC0"),INK,8) for i in range(2)]
+    glowc(c,960,520,800,hexc("8FD3FF"),.22); c.rectangle(500,770,1120,50); fillstroke(c,hexc("8A5A3A"),10); c.rectangle(560,820,1000,300); fillstroke(c,hexc("7A4E34"),10); say(c,330,300,"HELLO!",110,h=160,tail=1)
+@shot("b1",1)
+def _(c,t,d): classroom(c,t,"A   B   C"); person(c,"niko6",960,1010,.92,mood="sad",look=(0,.2),t=t); person(c,"kidb",430,1010,.80,mood="grin",look=(.4,.1),t=t); person(c,"kidc",1490,1010,.80,mood="grin",look=(-.4,.1),t=t); say(c,430,190,"HA HA",90); say(c,1490,190,"HA HA",90)
+@shot("b2",0)
+def _(c,t,d):
+    G(c,"1A2140","2E3A66"); skyline(c,t,700,seed=5,col=hexc("0E1430"),lit=.15); c.rectangle(0,700,W,400); fillstroke(c,hexc("3A4468"),10); [ (rrect(c,120+i*600,640,460,60,8),fillstroke(c,hexc("6B7690"),9),rrect(c,260+i*600,470,190,140,8),fillstroke(c,hexc("22263A"),9),line(c,355+i*600,610,355+i*600,644,INK,16)) for i in range(3)]
+    x=1000+30*math.sin(t*2); person(c,"mumw",x,1100,.86,mood="flat",look=(.2,.3),t=t,arms=(True,False)); y=topy("mumw",1100,.86)+230*.86; line(c,x+150,y-150,x+290,1040,INK,20); line(c,x+150,y-150,x+290,1040,hexc("C08A5A"),10); rrect(c,x+210,1026,170,34,8); fillstroke(c,CORAL,9); P8.arm(c,x+98,topy("mumw",1100,.86)+30,x+186,y-34,hexc("4F8F8A"),40,1,SKIN["mumw"],hand=False,elbow=(x+176,y-120),ol=6); circle(c,x+186,y-34,25,SKIN["mumw"],INK,6)
+@shot("b2",1)
+def _(c,t,d): flat(c,t,False); person(c,"mumw",620,980,.84,mood="flat",look=(.4,.1),t=t); person(c,"niko6",1010,980,.84,mood="talk",look=(-.4,-.3),t=t,talk=True); say(c,1330,330,"FRIDGE. SPOON. THURSDAY.",74,h=130,tail=-1)
+@shot("b3",0)
+def _(c,t,d): G(c,"F2B632","E88A3A"); rrect(c,470,190,980,640,24); fillstroke(c,WHITE,14); rrect(c,470,190,980,130,24); fillstroke(c,NAV_,12); Tt(c,"STAFF",960,286,104,SUN); c.save(); rrect(c,540,370,330,390,10); c.clip(); c.rectangle(540,370,330,390); rgba(c,hexc("CFE3DC")); c.fill(); person(c,"niko",705,1120,.86,mood="smile",look=(0,0),t=t); c.restore(); rrect(c,540,370,330,390,10); outline(c,10); c.stroke(); Tt(c,"NIKO, 7",930,480,110,NAV_,"left"); Tt(c,"VOICE",930,610,110,CORAL,"left"); Tt(c,"PAY: BISCUITS",930,720,76,hexc("6B7690"),"left")
+@shot("b3",1)
+def _(c,t,d): flat(c,t,False); person(c,"mumw",500,990,.86,mood="smile",look=(.4,.2),t=t); person(c,"niko",860,990,.86,mood="grin",look=(.1,-.1),t=t); [envelope(c,1330+i*36,(560-i*78)+0,.62,(-.12,.08,-.05)[i],True,("GAS","BANK","RENT")[i]) for i in range(3)]; rrect(c,1130,640,600,40,8); fillstroke(c,WOOD,9)
+@shot("b4",0)
+def _(c,t,d): G(c,"D9C7A0","B99A6A"); onphone(c,"niko",960,1400,1.42,t,"flat",(-.2,-.1),talk=True,side=1); 
+@shot("b4",1)
+def _(c,t,d): split(c,t,lambda c:(G(c,"FFE3A8","F2B45A"),onphone(c,"niko",470,1130,1.0,t,"flat",(.3,0),talk=t<d*.6,side=1),say(c,470,150,"MRS. MARIN",100,h=150)),lambda c:(G(c,"C9D8DD","8FA6B2"),onphone(c,"clerk",470,1420,1.0,t,"flat",(-.3,0),side=-1),say(c,470,120,"YES, MRS. MARIN.",84,h=130)),0,0)
 def split(c,t,left,right,a,b):
-    """a phone call: caller on the left, the answer on the right, one wire between them"""
     for i,(fn,q) in enumerate(((left,0),(right,968))):
         c.save(); c.rectangle(q,0,952,H); c.clip(); c.translate(q,0); fn(c); c.restore()
     c.rectangle(948,0,24,H); rgba(c,INK); c.fill()
-def callroom(c,col,col2): grad(c,hexc(col),hexc(col2),0,H)
-# ------------------------------------------------------------------------------------------------ a
-@shot("a0",0)
-def _(c,t,d):
-    grad(c,hexc("A9C0DC"),hexc("EEF3FA"),0,H); [ (rrect(c,x,y,w_,900,8),fillstroke(c,col,8)) for x,y,w_,col in((90,470,300,hexc("9FB0CC")),(1480,430,340,hexc("9FB0CC")))]; c.rectangle(0,850,W,300); fillstroke(c,hexc("F6FAFF"),8)
-    rrect(c,480,240,900,640,10); fillstroke(c,hexc("C9775A"),11); rrect(c,440,200,980,60,8); fillstroke(c,hexc("F6FAFF"),9); rrect(c,600,290,660,120,14); fillstroke(c,NAV_,9); Tt(c,"HARBOR HEATING",930,378,88,SUN)
-    for i in range(4):
-        q=570+i*205; lit=i==1; rrect(c,q,470,140,150,6); fillstroke(c,SUN if lit else hexc("6D86A8"),8); line(c,q+70,470,q+70,620,INK,5)
-    rrect(c,850,680,160,200,6); fillstroke(c,hexc("5A3A30"),9); circle(c,984,785,9,SUN,INK,4); circle(c,1240,740,70,WHITE,INK,8); a=-math.pi/2+t*.03; line(c,1240,740,1240+36*math.cos(math.pi),740+36*math.sin(math.pi),INK,10); line(c,1240,740,1240+50*math.cos(a),740+50*math.sin(a),INK,7); snowwin(c,t,110)
-@shot("a0",1)
-def _(c,t,d): u=e(t,.5,1.5); joandesk(c,t,"flat",(.35,.25),sun=False); sm(c,t,1070,772,.86,False,"smile",on=u)
-@shot("a1")
-def _(c,t,d): wall(c,hexc("BFD0D6"),hexc("C9D8DD")); floor(c,hexc("8A7466")); rrect(c,560,190,700,40,8); fillstroke(c,WOOD,10); [ (line(c,q,230,q,290,INK,18),circle(c,q,296,15,hexc("8A93A8"),INK,6)) for q in(660,860,1060,1180)]; rrect(c,585,296,150,420,40); fillstroke(c,hexc("A8483C"),11); line(c,660,310,660,706,mix(hexc("A8483C"),INK,.3),8); rrect(c,800,296,120,330,36); fillstroke(c,hexc("3A4A5E"),11); line(c,860,310,860,616,INK,7); Tt(c,"JOAN",660,160,56,NAV_); Tt(c,"DAN",860,160,56,NAV_); Tt(c,"SUNNY",1120,160,56,CORAL)
-@shot("a1",1)
-def _(c,t,d): office(c,t); [ (c.save(),c.translate(x,1010),rrect(c,-120,-430,240,250,30),fillstroke(c,hexc(q),11),rrect(c,-140,-190,280,60,20),fillstroke(c,mix(hexc(q),INK,.15),10),line(c,0,-130,0,-40,INK,26),[line(c,0,-40,k,0,INK,20) for k in(-110,110)],c.restore()) for x,q in((420,"2F6E86"),(840,"4F7CAC"))]; sm(c,t,1300,1010,1.0,False,"flat"); 
-@shot("a2")
-def _(c,t,d): sunclose(c,t)
-@shot("a2",1)
-def _(c,t,d): joandesk(c,t,"flat",(.6,.2),st=t<d*.7,smo="smile")
-@shot("a3")
-def _(c,t,d): joanclose(c,t,"flat",(.5,.2),talk=t<d*.75)
-@shot("a4")
-def _(c,t,d): sunclose(c,t,t<d*.7,"smile","F9C6A0","E88A5B")
-@shot("a4",1)
-def _(c,t,d): G(c,"22304E","14213D"); sm(c,t,960,1000,2.1,t<d*.6,"load"); say(c,960,170,"I DON'T HAVE INFORMATION ABOUT THAT",82)
-@shot("a5")
-def _(c,t,d): G(c,"2F6E86","22485E"); rrect(c,430,110,1060,760,18); fillstroke(c,WHITE,13); rrect(c,430,110,1060,110,18); fillstroke(c,hexc("DCE5EE"),11); Tt(c,"TO: JOAN     SUBJECT: EXCITING NEWS!",480,190,64,NAV_,"left"); [line(c,500,300+i*66,500+(880,820,700,860,600)[i],300+i*66,hexc("A9B6CA"),20) for i in range(5)]; rrect(c,490,660,420,130,12); fillstroke(c,hexc("FFE3A8"),9); Tt(c,"10 DAYS",700,765,120,CORAL); [ (P8.arm(c,q+k*150,1180,q,800,hexc("2F6E86"),100,k,SKIN["joan"],hand=False,elbow=(q+k*110,1000),ol=9),rrect(c,q-46,730,92,120,40),fillstroke(c,SKIN["joan"],10)) for q,k in((440,-1),(1480,1))]
-@shot("a5",1)
-def _(c,t,d):
-    G(c,"BFD0D6","8FA6B2"); n=int(10*e(t,.1,d*.8))
-    for i in range(10): x,y=370+(i%5)*300,350+(i//5)*340; rrect(c,x-120,y-130,240,260,16); fillstroke(c,WHITE if i<9 else hexc("FFE3A8"),11); Tt(c,str(i+1),x,y+68,190,INK if i<9 else CORAL); i<n-1 and [line(c,x-90,y+100*q,x+90,y-100*q,CORAL,18) for q in(1,)]
-    n>=9 and sm(c,t,1572,1010,.55)
-@shot("a6")
-def _(c,t,d): u=e(t,.05,.5); G(c,"FFC93C","F2913A"); Tt(c,"TEN DAYS",960,620,430,WHITE if False else INK); deskphone(c,960,960,1.3,t=t,ring=1 if (t%1.6)<.8 else 0)
-@shot("a6",1)
-def _(c,t,d): u=e(t,.2,d*.7); wall(c,hexc("6E6A8E"),hexc("77739A")); desk(c,700,hexc("8A5A3C")); notebook(c,960,640-20*0,1.35); rrect(c,560,820,800,300,20); fillstroke(c,hexc("7A4E34"),12); circle(c,960,900,26,LUCK2,INK,8)
-# ------------------------------------------------------------------------------------------------ b
-@shot("b0")
-def _(c,t,d): snowtown(c,t); chap(t,d,1,"THE JOB",CORAL)
-@shot("b0",1)
-def _(c,t,d): G(c,"8FB4D8","DCE8F2"); M=("SEP","OCT","NOV","DEC","JAN","FEB","MAR","APR"); [ (rrect(c,180+i*200,360,170,300,14),fillstroke(c,hexc("5BA8E0") if 2<=i+1<=6 else WHITE,10),Tt(c,m,265+i*200,470,84,WHITE if 2<=i+1<=6 else NAV_)) for i,m in enumerate(M)]; [Tt(c,"*",265+i*200,650,170,WHITE) for i in range(1,6)]; Tt(c,"FIVE MONTHS OF WINTER",960,860,130,NAV_); snowwin(c,t,50)
-@shot("b1")
-def _(c,t,d): joandesk(c,t,"smile",(0,.05),sun=False)
-@shot("b1",1)
-def _(c,t,d): wall(c,hexc("BFD0D6"),hexc("C9D8DD")); floor(c,hexc("8A7466")); n=1+int(23.01*e(t,.1,d*.8)); [ (rrect(c,300+(i%8)*170,170+(i//8)*210,140,170,6),fillstroke(c,WHITE,8),c.rectangle(304+(i%8)*170,174+(i//8)*210,132,46),rgba(c,hexc(("E0607E","2F6E86","F2A33A","5E9E5A")[i%4])),c.fill(),Tt(c,str(2002+i),370+(i%8)*170,302+(i//8)*210,62,NAV_)) for i in range(n)]
-@shot("b2")
-def _(c,t,d): snowback(c,t); person(c,"quarry",560,1180,.94,mood="sad",look=(.4,.1),t=t); person(c,"whisp",1360,1150,.94,mood="worried",look=(-.3,.1),t=t+1)
-@shot("b2",1)
-def _(c,t,d): G(c,"22304E","3A4A78"); [ (deskphone(c,360+i*400,420+(j*330),.95,ring=1 if int(t*3+i+j)%2 else 0,t=t,col=hexc(q))) for j in range(2) for i,q in enumerate(("A8483C","3A4468","2F6E86","5B6B3A"))]
-@shot("b3")
-def _(c,t,d): joandesk(c,t,"smile",(-.2,.1),talk=True,sun=False)
-@shot("b3",1)
-def _(c,t,d): G(c,"C9BBA0","A8977A"); r=(t%2.2)<1.1; rrect(c,560,230,800,520,40); fillstroke(c,hexc("F1F3F6"),16); [ (circle(c,x,470,92,col if on else mix(col,INK,.55),INK,14),on and glowc(c,x,470,260,col,.6),Tt(c,s,x,690,84,NAV_)) for x,col,on,s in((770,CORAL,r,"RED?"),(1150,MINT,not r,"GREEN?"))]
-@shot("b4")
-def _(c,t,d): boilroom(c,t); boiler(c,960,760,1.12,CORAL,t,shake=1); [K2.bubble if False else line(c,960+q*(290+i*40),330+i*20,960+q*(330+i*40),300+i*60,LUCK2,14) for q in(-1,1) for i in range(3)]; Tt(c,"BRRRRR-TK",300,520,120,NAV_); Tt(c,"TK-TK",1610,560,120,NAV_)
-@shot("b4",1)
-def _(c,t,d): boilroom(c,t); boiler(c,1180,760,1.05,CORAL,t,shake=1); person(c,"quarry",560,1040,.84,mood="flat",look=(.6,-.2),t=t,arms=(True,False)); P8.arm(c,560+136*.84,1040+(-D["quarry"]["h"]+319)*.84,905,430,hexc(D["quarry"]["shirt"]),39,1,SKIN["quarry"],hand=False); handset(c,925,430,.9,.1); circle(c,912,430,27,SKIN["quarry"],INK,7)
 @shot("b5")
-def _(c,t,d): joanclose(c,t,"smile",(-.2,.05),True,"FFD9A0","E8A46B")
-@shot("b5",1)
-def _(c,t,d): boilroom(c,t); h=max(0,math.sin(t*4)); boiler(c,1160,760,1.05,CORAL if t<d*.6 else MINT,t,shake=1.5*h); person(c,"quarry",600,1040,.84,mood="oh" if t<d*.6 else "smile",look=(.6,-.1),t=t,arms=(True,False)); fx=915+30*h; P8.arm(c,600+136*.84,1040+(-D["quarry"]["h"]+319)*.84,fx,540,hexc(D["quarry"]["shirt"]),39,1,SKIN["quarry"],hand=False); circle(c,fx,540,36,SKIN["quarry"],INK,8); h>.8 and [line(c,fx+46+20*math.cos(a),540+56*math.sin(a),fx+46+50*math.cos(a),540+110*math.sin(a),LUCK2,12) for a in(-1.2,0,1.2)]
-@shot("b6")
-def _(c,t,d): office(c,t); person(c,"joan",470,1210,.86,mood="flat",look=(-.1,.2),t=t); headset(c,"joan",470,1210,.86); person(c,"dano",1330,1230,.90,mood="smile",look=(-.4,.05),t=t); desk(c); deskphone(c,180,772,.85); mug(c,720,772,.95,CORAL,True,t); monitor(c,1010,772,.66,t=t); rrect(c,1560,730,190,42,8); fillstroke(c,hexc("22263A"),8); mug(c,1680,730,.8,LUCK2,False)
+def _(c,t,d): boy(c,t,"grin",(0,-.1),a="F2B632",b="E88A3A",x=700); ticks(c,1400,500,1.9,1 if t>.3 else 0)
+@shot("b6",0)
+def _(c,t,d): flat(c,t,True); person(c,"niko",960,1100,.98,mood="flat",look=(0,.6),t=t,pose="hold"); bigtable(c,960,830,1500); y=topy("niko",1100,.98)+190; [envelope(c,420+i*250,800,.5,.04*(i-1),True) for i in(0,3.6)]; sheet(c,960,y+14,250,210,2); [circle(c,960+q*122,y+30,22,SKIN["niko"],INK,6) for q in(-1,1)]; bigtable(c,960,830,1500)
 @shot("b6",1)
-def _(c,t,d): u=e(t,.3,d*.45); G(c,"4F7CAC","3A5A84"); rrect(c,1130,380,330,330,30); fillstroke(c,WHITE,14); [ (rrect(c,q,480,30,90,8),rgba(c,INK),c.fill()) for q in(1230,1330)]; X=620+330*u if u<1 else 950; rrect(c,-60,480,X-60,56,26) if False else None; line(c,-20,540,X-120,540,INK,44); line(c,-20,540,X-120,540,hexc("2B3350"),28); rrect(c,X-130,450,180,180,24); fillstroke(c,hexc("2B3350"),12); [ (rrect(c,X+50,q,90 if u<1 else 80,28,6),fillstroke(c,hexc("C9D1E0"),7)) for q in(488,566)]; circle(c,X-90,540,74,SKIN["dano"],INK,11); [line(c,X-132,540+k,X-48,540+k,INK,7) for k in(-26,0,26)]; u>=1 and [line(c,1295+230*math.cos(a),545+230*math.sin(a),1295+290*math.cos(a),545+290*math.sin(a),LUCK2,14) for a in(-2.2,-1.57,-.9,.9,1.57,2.2)]
-@shot("b7")
-def _(c,t,d): u=clamp((t-d*.4)/.3); office(c,t); person(c,"dano",620,1230,.92,mood="smile",look=(.6,.3),t=t); desk(c); sm(c,t,1100,772,1.25,False,"smile",on=u); rrect(c,1330,650,320,122,8); fillstroke(c,hexc("B98A58"),9); Tt(c,"SUNNY",1490,735,84,WHITE)
-@shot("b8")
-def _(c,t,d): G(c,"8FA6B2","5E7686"); face(c,"dano",t,"worried",(-.5,.1),talk=True,y=1470,s=1.18)
+def _(c,t,d): G(c,"FFF0D0","F2CE94"); Tt(c,"OVERDUE",960,400,280,CORAL); ticks(c,1640,310,.8); u=e(t,d*.35,d*.7); Tt(c,"DINOSOR",930,830,240,mix(hexc("F2CE94"),hexc("5E7C5A"),u)); u>.8 and line(c,520,755,1340,755,CORAL,20)
+@shot("b7",0)
+def _(c,t,d): wall(c,hexc("C9C2D8"),hexc("D5CFE2")); floor(c,hexc("7A6E8A")); person(c,"clerk",1500,1130,.92,mood="talk",look=(-.5,.3),t=t,talk=True); desk(c,790,hexc("A9744A"),1130,1940); Tt(c,"BANK",1500,980,120,SUN); person(c,"niko",840,1040,.84,mood="flat",look=(.5,-.3),t=t); person(c,"mumc",430,1040,.84,mood="flat",look=(.4,0),t=t); say(c,1000,170,"H E L L O",76,h=120,tail=1)
+@shot("b7",1)
+def _(c,t,d): G(c,"C9C2D8","8E86A8"); person(c,"mumc",560,1340,1.12,mood="oh",look=(.4,0),t=t); x=1180+6*math.sin(t*30)*(t<d*.6); K2.bubble(c,x+110,380,1010,360,WHITE,1,lw=12); Tt(c,"HELLO!!!",x+110,470,270,CORAL)
+@shot("b8",0)
+def _(c,t,d): u=e(t,.3,d*.7); boy(c,t,"talk",(0,0),talk=True,a="FFE3A8",b="F2B45A",s=1.3,y=1350); grey(c,360,330,520,180,t,tail=1,n=3); ours(c,1560,330,520,190,t,seed=9) if u>.3 else None
 @shot("b8",1)
-def _(c,t,d): joandesk(c,t,"flat",(-.1,.25),dan="worried",dl=(-.6,.1),dt=True)
-@shot("b9")
-def _(c,t,d): joanclose(c,t,"flat",(.6,.1),t<d*.6,"C9D8DD","9FB4BE")
-@shot("b9",1)
-def _(c,t,d): G(c,"C08A5A","9A6A42"); person(c,"dano",960,1330,1.05,mood="sad",look=(0,.5),t=t,pose="hold"); c.save(); c.translate(960,1330+(-D["dano"]["h"]+135+350)*1.05); c.rotate(.04*math.sin(t*2)); [ (rrect(c,-150,q,300,h_,14),fillstroke(c,hexc(k),9)) for q,h_,k in((-60,46,"F0D2A0"),(-18,18,"7CBF6A"),(0,20,"E0607E"),(20,46,"F0D2A0"))]; [circle(c,q*120,30,34,SKIN["dano"],INK,8) for q in(-1,1)]; c.restore()
+def _(c,t,d): u=e(t,d*.25,d*.55); boy(c,t,"grin",(.05,0),a="F2B632",b="E88A3A",s=1.3,y=1350,x=640); K2.bubble(c,1370,370,760,300,WHITE,-1,lw=11); squig(c,1080,380,560,t,CORAL,6) if u<.5 else Tt(c,"ENGLISH NOW",1370,430,150,NAV_)
 # ------------------------------------------------------------------------------------------------ c
+def pevening(c,t,tm="flat",nm="flat",mm="smile",tl=(.5,.1),nl=(0,0),ml=(-.4,.1),talk=None):
+    classroom(c,t,"PARENTS' EVENING"); person(c,"teach",430,1160,.88,mood=tm,look=tl,t=t,talk=talk==0); desk(c,820,hexc("B98A5A"),-20,740); [ (rrect(c,560,806-i*22,130,22,4),fillstroke(c,hexc(k),6)) for i,k in enumerate(("7FA6D9","E88A5B","7CC6A4"))]
+    person(c,"niko",1020,1040,.86,mood=nm,look=nl,t=t,talk=talk==1); person(c,"mumc",1480,1060,.88,mood=mm,look=ml,t=t,talk=talk==2)
 @shot("c0")
-def _(c,t,d): G(c,"2F6E86","22485E"); dayno(c,t,1); chap(t,d,2,"THE EASY PART",LUCK2)
-@shot("c0",1)
-def _(c,t,d): G(c,"DCE8EE","B4C8D2"); [ (rrect(c,x-210,260,420,520,24),fillstroke(c,WHITE,12),Tt(c,s,x,730,92,NAV_)) for x,s in((400,"BILLS"),(960,"MOVING"),(1520,"RED LIGHT"))]; [line(c,270,340+i*56,270+(250,200,230)[i],340+i*56,hexc("8A97AE"),16) for i in range(3)]; Tt(c,"$",490,600,170,MINT); casa(c,t,960,600,.36,wins=(1,0,0,1),night=False,nr=""); circle(c,1520,470,88,CORAL,INK,13); glowc(c,1520,470,240,CORAL,.4+.2*math.sin(t*6)); [ticks(c,x+170,290,.5) for i,x in enumerate((400,960,1520)) if t>.35+i*.45]
-@shot("c1")
-def _(c,t,d): wall(c,hexc("BFD0D6"),hexc("C9D8DD")); desk(c,820); mug(c,640,822,3.4,CORAL,True,t); sm(c,t,1330,822,1.7); ticks(c,1650,360,.9)
+def _(c,t,d): G(c,"141B3A","33406E"); stars(c,t,40,7,380); c.rectangle(0,880,W,220); fillstroke(c,hexc("3A3F55"),9); rrect(c,300,330,1320,560,8); fillstroke(c,hexc("B5654A"),12); rrect(c,260,280,1400,64,8); fillstroke(c,hexc("8A4A38"),10); [ (rrect(c,370+i*250,430,170,180,6),fillstroke(c,SUN,9),line(c,455+i*250,430,455+i*250,610,INK,7)) for i in range(5)]; rrect(c,860,680,200,210,6); fillstroke(c,hexc("4A6E7A"),10); x=1330-110*clamp(t/d); person(c,"mumc",x+130,1010,.40,mood="smile",look=(-.4,0),t=t); person(c,"niko",x-20,1010,.40,mood="worried",look=(-.3,0),t=t); chap(t,d,2,"PARENTS' EVENING",CORAL)
+@shot("c1",0)
+def _(c,t,d): pevening(c,t,"flat","worried","smile",tl=(.5,.2),nl=(-.4,-.2))
+@shot("c1",1)
+def _(c,t,d): boy(c,t,"grin" if t>d*.45 else "oh",(0,-.05),a="A9D8C4",b="5E9E8A",x=960)
 @shot("c2")
-def _(c,t,d): G(c,"E8A46B","C97A4A"); n=int(41*e(t,.1,d*.75)); [ (rrect(c,130+(i%9)*186,130+(i//9)*168,164,142,12),fillstroke(c,MINT if i<n else WHITE,8),Tt(c,f"E{i+1:02d}",212+(i%9)*186,228+(i//9)*168,72,INK)) for i in range(41)]
-@shot("c2",1)
-def _(c,t,d): joandesk(c,t,"oh",(.6,.2),st=True); say(c,1500,330,"AND E42. AND E43.",80,tail=-1)
+def _(c,t,d): G(c,"F3DFB0","D9B870"); person(c,"teach",640,1360,1.14,mood="flat",look=(.4,.1),t=t,talk=True); [say(c,1380+(i%2)*120,170+i*170,"BLA BLA BLA",80+i*8,h=130,tail=-1) for i in range(1+int(3*clamp(t/d)))]
 @shot("c3")
-def _(c,t,d): G(c,"FFE3A8","F6C066"); glowc(c,960,560,900,WHITE,.5); sm(c,t,960,960,2.4); [heart if False else line(c,960+math.cos(a)*(470+20*math.sin(t*3)),520+math.sin(a)*(470+20*math.sin(t*3)),960+math.cos(a)*560,520+math.sin(a)*560,WHITE,20) for a in [i*TAU/14+t*.12 for i in range(14)]]
+def _(c,t,d): mother(c,t,"smile",(-.4,.3),talk=t<d*.6,a="F3DFB0",b="D9A860",x=1180); ours(c,560,330,520,170,t,tail=1,seed=7)
 @shot("c4")
-def _(c,t,d): G(c,"141B3A","2B3A66"); stars(c,t,60,3,700); circle(c,1560,260,110,hexc("FFF3C4"),INK,10); desk(c,800,hexc("4A4060")); sm(c,t,780,802,1.6,True); deskphone(c,1230,802,1.5,ring=1 if t<.7 else 0,t=t); Tt(c,"3:00 AM",360,250,170,SUN)
-@shot("c4",1)
-def _(c,t,d): G(c,"F2A33A","E8743A"); sm(c,t,960,980,1.9,True); [say(c,x,y+10*math.sin(t*2+i),s,96,tail=q) for i,(x,y,s,q) in enumerate(((390,300,"¡HOLA!",1),(1500,250,"DZIEŃ DOBRY",-1),(1530,620,"XIN CHÀO",-1),(380,640,"HELLO",1)))]
+def _(c,t,d): pevening(c,t,"smile","grin","smile",tl=(.4,.2),nl=(.5,-.3),ml=(-.5,.2),talk=1)
 @shot("c5")
-def _(c,t,d): u=(t%2.6)/2.6; joanclose(c,t,"sad" if u<.5 else "flat",(0,-.3 if u<.5 else .1)); [circle(c,1130+u*260+i*50,760-u*60+i*14,26+i*8,WHITE,None,a=.6*(1-u)) for i in range(3)]
-@shot("c5",1)
-def _(c,t,d): wall(c,hexc("C9BBA0"),hexc("D3C6AC")); desk(c); person(c,"helen4",960,1210,.92,mood="sad",look=(0,-.3),t=t) if False else None; rrect(c,560,130,800,560,20); fillstroke(c,WOOD,16); c.save(); c.rectangle(584,154,752,512); c.clip(); c.rectangle(584,154,752,512); rgba(c,hexc("E9DDBF")); c.fill(); person(c,"joan",960,1190,.92,mood="sad",look=(0,-.35),t=t); headset(c,"joan",960,1190,.92); c.restore(); rrect(c,820,640,280,90,8); fillstroke(c,LUCK2,10); Tt(c,"2004",960,715,88,INK)
+def _(c,t,d):
+    G(c,"F3DFB0","D9B870"); y=1330; person(c,"teach",560,y,1.08,mood="oh",look=(.5,0),t=t,arms=(True,False)); person(c,"mumc",1360,y,1.08,mood="grin",look=(-.5,0),t=t,arms=(False,True)); q=26*math.sin(t*13); hy_=760+q
+    P8.arm(c,560+118,topy("teach",y,1.08)+36,930,hy_,hexc("7A5A8A"),50,1,SKIN["teach"],hand=False,elbow=(760,hy_+60),ol=6.5); P8.arm(c,1360-118,topy("mumc",y,1.08)+36,990,hy_,hexc("C2453A"),50,-1,SKIN["mumc"],hand=False,elbow=(1160,hy_+60),ol=6.5); rrect(c,905,hy_-40,110,84,38); fillstroke(c,SKIN["mumc"],8); [line(c,934+i*24,hy_-34,934+i*24,hy_+6,INK,5) for i in range(3)]
 @shot("c6")
-def _(c,t,d): G(c,"2F6E86","22485E"); n=int(200*e(t,.2,d*.75)); dayno(c,t,3,470,560); Tt(c,str(n),1300,640,420,SUN); Tt(c,"CALLS",1300,790,140,WHITE)
-@shot("c6",1)
-def _(c,t,d): G(c,"DCE8EE","B4C8D2"); u=e(t,.1,d*.6); [ (rrect(c,x-150,860-h_*u,300,h_*u+4,8),fillstroke(c,col,12),Tt(c,s,x,960,96,NAV_),Tt(c,str(int(v*u)),x,820-h_*u,130,INK)) for x,h_,col,s,v in((660,280,hexc("2F6E86"),"JOAN",91),(1260,616,SUN,"SUNNY",200))]; line(c,380,864,1540,864,INK,12)
+def _(c,t,d): G(c,"F3DFB0","D9B870"); u=e(t,.1,d*.6); sheet(c,1330,560,620,760,0,.03); Tt(c,"MATHS",1330,340,110,NAV_); [Tt(c,s,1130,460+i*104,84,INK,"left") for i,s in enumerate(("7 x 8 = 56","6 x 9 = 54","9 x 9 = ...","")) if u>i*.25]; person(c,"teach",520,1360,1.1,mood="flat",look=(.5,.2),t=t,talk=True)
 @shot("c7")
-def _(c,t,d): G(c,"4E5D8A","33406A"); face(c,"greg",t,"smile",(.4,.1),talk=True)
-@shot("c7",1)
-def _(c,t,d): office(c,t); person(c,"greg",1480,1210,.94,mood="smile",look=(-.5,.1),t=t,talk=t<d*.7); person(c,"joan",560,1210,.92,mood="flat",look=(.5,-.05),t=t); headset(c,"joan",560,1210,.92); desk(c); sm(c,t,1010,772,.95); mug(c,240,772,.95,CORAL,True,t)
-@shot("c8")
-def _(c,t,d): joanclose(c,t,"flat",(-.5 if t>d*.6 else .4,.05),t<d*.6,"E3EBF3","A9BBC9")
+def _(c,t,d): G(c,"A9D8C4","5E9E8A"); person(c,"niko",620,1330,1.25,mood="smile",look=(.4,-.3),t=t,talk=True); person(c,"mumc",1370,1370,1.12,mood="grin",look=(-.4,.2),t=t); ours(c,960,150,560,150,t,seed=11)
+@shot("c8",0)
+def _(c,t,d): three(c,t,"teach","niko","mumc",a="3A4468",b="1A2140",md=("flat","oh","smile"),y=1160); grey(c,420,120,430,130,t,n=4); ours(c,1500,120,430,130,t,tail=-1,seed=5)
+@shot("c8",1)
+def _(c,t,d):
+    G(c,"3A4468","1A2140"); rrect(c,760,120,400,860,30); fillstroke(c,hexc("F2B632"),14); person(c,"niko",960,1010,.80,mood="flat",look=(-.4,0),t=t); u=(t*.55)%1
+    for i in range(6):
+        k=(u+i/6)%1; bad=i%3==1; x=60+k*1800
+        if x<700: rrect(c,x-60,500,120,64,14); fillstroke(c,CORAL if bad else MINT,8)
+        elif x>1220 and not bad: rrect(c,x-60,500,120,64,14); fillstroke(c,MINT,8)
+@shot("c9",0)
+def _(c,t,d): flat(c,t,True); person(c,"mum",640,1080,.90,mood="grin",look=(.4,.2),t=t); person(c,"niko",1330,1080,.92,mood="worried",look=(-.4,.3),t=t); bigtable(c,960,820,1500); cake(c,960,814,.95,1.,t)
+@shot("c9",1)
+def _(c,t,d): flat(c,t,True); person(c,"niko",960,1130,1.10,mood="sad",look=(0,.4),t=t); [ellipse(c,960+q*44,1130+(-840+111+60)*1.10+(q*8),11,8,hexc("FFF1DC"),INK,3) for q in(-1,1)]; table(c,850); cake(c,960,930,1.0,.16,t); line(c,1290,930,1450,930,INK,22); line(c,1290,930,1450,930,hexc("C9D1E0"),12); ellipse(c,1476,930,34,18,hexc("C9D1E0"),INK,6)
 # ------------------------------------------------------------------------------------------------ d
 @shot("d0")
-def _(c,t,d): G(c,"1E2A4A","33406A"); circle(c,960,560,360,hexc("3A7CA8"),INK,16); c.save(); c.arc(960,560,350,0,TAU); c.clip(); q=-60*t; [ (ellipse(c,760+q+i*900,470,170,120,hexc("7CBF6A")),ellipse(c,1130+q+i*900,720,150,96,hexc("7CBF6A")),ellipse(c,900+q+i*900,330,90,50,hexc("7CBF6A"))) for i in range(2)]; c.restore(); b=20*abs(math.sin(t*3)); c.new_path(); c.arc(1130,560-b-110,74,math.pi*.85,math.pi*2.15); c.line_to(1130,690-b); c.close_path(); fillstroke(c,CORAL,12); circle(c,1130,450-b,28,WHITE,INK,7); chap(t,d,3,"A REAL ADDRESS",CORAL)
-@shot("d1")
-def _(c,t,d): grad(c,hexc("8FD0F5"),hexc("FFE9C0"),0,860); c.rectangle(0,860,W,220); rgba(c,hexc("C9A06A")); c.fill(); line(c,0,860,W,860,INK,8); bank(c,900,860,.98); sm(c,t,1540,940,1.15,True); Tt(c,"2025",240,260,190,NAV_)
+def _(c,t,d): G(c,"8FC7E8","5E92C4"); rrect(c,430,280,1060,470,26); fillstroke(c,WHITE,14); rrect(c,430,280,1060,110,26); fillstroke(c,CORAL,12); Tt(c,"HELLO, I'M A",960,365,84); Tt(c,"CHILD LANGUAGE",960,540,150,NAV_); Tt(c,"BROKER",960,690,150,NAV_); chap(t,d,3,"IT HAS A NAME",CORAL)
+@shot("d1",0)
+def _(c,t,d): G(c,"FFE3A8","F2B45A"); [person(c,k,330+i*420,1080,.92,mood=("smile","flat","smile","flat")[i],look=(0,-.1),t=t+i) for i,k in enumerate(("kidb","niko","kidc","ben11"))]
 @shot("d1",1)
-def _(c,t,d): G(c,"33406A","1E2A4A"); u=e(t,d*.3,d*.8); people_grid(c,45,15,210,300,107,190,40,lambda i:mix(WHITE,CORAL,clamp(u*45-i))); Tt(c,"45 JOBS",960,960,210,CORAL)
-@shot("d2")
-def _(c,t,d): G(c,"C9BBA0","A8977A"); person(c,"teller",560,1220,.98,mood="flat",look=(.5,.2),t=t); headset(c,"teller",560,1220,.98); desk(c); monitor(c,1240,772,1.05,lambda c,x,y,w,h,t: (c.rectangle(x,y,w,h),rgba(c,hexc("22304E")),c.fill(),[ (rrect(c,x+(24 if i%2==0 else 170),y+24+i*82,340,62,20),rgba(c,hexc("4F7CAC") if i%2==0 else MINT),c.fill(),line(c,x+(56 if i%2==0 else 202),y+56+i*82,x+(56 if i%2==0 else 202)+190+(i*41)%80,y+56+i*82,WHITE,12)) for i in range(min(4,1+int(t*1.6)))]),t)
+def _(c,t,d):
+    G(c,"FFE3A8","F2B45A"); u=e(t,.1,d*.6); line(c,220,760,1700,760,INK,14)
+    for i in range(7): a=5+i; x=300+i*220; hot=a in(8,9); circle(c,x,760,(66 if hot else 34)*(u if hot else 1),CORAL if hot else WHITE,INK,11); Tt(c,str(a),x,700-(60 if hot else 0),180 if hot else 96,CORAL if hot else hexc("8A6A3A"))
+    Tt(c,"YEARS OLD",960,950,110,NAV_)
+@shot("d2",0)
+def _(c,t,d): G(c,"FFC93C","F2913A"); [person(c,k,560+i*800,1290,1.22,mood="grin",look=(0,-.2),t=t+i,pose="wave" if i else "stand") for i,k in enumerate(("kidc","kidb"))]
 @shot("d2",1)
-def _(c,t,d): G(c,"4B5A6E","333E50"); Tt(c,"25 YEARS",960,300,250,WHITE); [ (rrect(c,240+i*58,500,46,300 if i<24 else 300,6),fillstroke(c,hexc("DCE5EE") if i<19 else SUN,7)) for i in range(25)]; Tt(c,"TEACHING THE CHATBOT",1500,900,84,SUN)
-@shot("d3")
-def _(c,t,d): u=e(t,0,.5); G(c,"22304E","14213D"); person(c,"teller",470,1500,1.18,mood="sad",look=(.4,.1),t=t); rrect(c,860,210,900,520,30); fillstroke(c,WHITE,13); [Tt(c,s,1310,340+i*130,112,NAV_ if i<2 else CORAL) for i,s in enumerate(("“I WAS TRAINING","A CHATBOT THAT","TOOK MY JOB.”"))]
+def _(c,t,d): boy(c,t,"smile" if t<d*.6 else "flat",(.05,-.1),a="F2B632",b="E88A3A",x=960); k=1+.05*math.sin(t*4); y=topy("niko",1440,1.55)+130; c.save(); c.translate(880,y); c.scale(k,k); circle(c,0,0,56,SUN,INK,9); Tt(c,"1",0,34,90,NAV_); c.restore()
+@shot("d3",0)
+def _(c,t,d): G(c,"9FB4CC","E3EBF3"); skyline(c,t,860,seed=3,col=hexc("7F92AC"),lit=.0); c.rectangle(0,860,W,220); fillstroke(c,hexc("8A93A8"),9); rrect(c,820,250,280,620,6); fillstroke(c,hexc("C9A878"),12); c.new_path(); c.move_to(800,254); c.line_to(960,60); c.line_to(1120,254); c.close_path(); fillstroke(c,hexc("8A7050"),12); clockw(c,960,400,104,10,8+t); Tt(c,"LONDON",960,1010,130,WHITE)
 @shot("d3",1)
-def _(c,t,d): G(c,"33406A","1E2A4A"); sm(c,t,1330,960,2.0,False,"flat"); person(c,"teller",560,1360,1.05,mood="sad",look=(.7,-.05),t=t)
+def _(c,t,d): G(c,"FFF0D0","F2CE94"); rrect(c,330,150,1260,740,14); fillstroke(c,WHITE,14); line(c,960,156,960,884,INK,9); c.save(); c.rectangle(337,157,616,726); c.clip(); person(c,"whisp",650,1080,.82,mood="talk",look=(.4,0),t=t,talk=True); c.restore(); c.save(); c.rectangle(967,157,616,726); c.clip(); G(c,"CFE3DC","CFE3DC"); person(c,"doc",1270,1140,.82,mood="flat",look=(-.4,0),t=t); c.restore(); rrect(c,330,150,1260,740,14); outline(c,14); c.stroke()
 @shot("d4")
-def _(c,t,d): G(c,"BFD0D6","8FA6B2"); y=D["joan"]["h"]*1.72+70; face(c,"joan",t,"flat",(0,0),y=y,s=1.72); headset(c,"joan",960,y,1.72)
-@shot("d4",1)
-def _(c,t,d): joandesk(c,t,"flat",(.55,.25),jx=560); Tt(c,"DAY",1660,300,0.1,WHITE); [ (rrect(c,880+i*86,100,70,80,8),fillstroke(c,CORAL if i<4 else WHITE,7),Tt(c,str(i+1),915+i*86,162,62,WHITE if i<4 else INK)) for i in range(10)]
-@shot("d5")
-def _(c,t,d): G(c,"E8743A","C9532A"); person(c,"boss",560,1330,1.05,mood="flat",look=(-.5,-.1),t=t,pose="hold"); y=1330+(-D["boss"]["h"]+135+350)*1.05; rrect(c,430,y-110,260,190,10); fillstroke(c,NOTE,11); Tt(c,"SECRET",560,y+6,80,INK); [circle(c,560+q*120,y+34,34,SKIN["boss"],INK,8) for q in(-1,1)]; person(c,"greg",1420,1350,1.02,mood="worried",look=(-.7,.2),t=t)
+def _(c,t,d): G(c,"5E92C4","2F5E8E"); Tt(c,"TRANSLATE IT",960,460,250); Tt(c,"EXACTLY?",960,740,320,SUN)
+@shot("d5",0)
+def _(c,t,d): G(c,"22304E","14213D"); n=int(22.01*e(t,.1,d*.7)); people_grid(c,26,13,300,330,110,330,46,lambda i: CORAL if i<n else (hexc("55648A") if i<22 else MINT)); Tt(c,f"{n} OF 26",960,950,200,CORAL)
 @shot("d5",1)
-def _(c,t,d): G(c,"33406A","1E2A4A"); u=e(t,.2,d*.6); people_grid(c,60,15,210,260,107,170,38,lambda i:mix(hexc("8A97BE"),SUN,clamp(u*21-i))); Tt(c,"35%",520,1000,220,SUN); Tt(c,"HOLD SOMETHING BACK",1240,985,130,WHITE)
-@shot("d6")
-def _(c,t,d): G(c,"4F7CAC","2F4A6E"); face(c,"dano",t,"oh",(-.4,.1),talk=True,y=1500,s=1.2)
+def _(c,t,d): G(c,"22304E","14213D"); [ (rrect(c,300+i*690,300,630,340,20),fillstroke(c,WHITE,13)) for i in range(2)]; Tt(c,"CHANGE IT",615,520,150,CORAL); u=e(t,d*.4,d*.7); u>0 and Tt(c,"LEAVE IT OUT",1305,520,140,CORAL); person(c,"kidb",960,1430,.86,mood="flat",look=(0,-.4),t=t)
+@shot("d6",0)
+def _(c,t,d): dictionary(c,t,0,False)
 @shot("d6",1)
-def _(c,t,d): G(c,"A8483C","7A3028"); [say(c,960,250+i*250,s,120,w=1100,h=190,tail=-1 if i%2 else 1,rot=.02*math.sin(t*3+i)) for i,s in enumerate(("SAY YOU'RE SICK","SAY YOU FORGOT","TEACH IT WRONG!")) if t>i*d*.28]
-@shot("d7")
-def _(c,t,d): joanclose(c,t,"flat",(.5,.1),True,"DCE8EE","A9BBC9")
+def _(c,t,d): G(c,"F6C9B8","D98A78"); person(c,"mumc",1330,1450,1.24,mood="smile",look=(-.4,.2),t=t); person(c,"niko",560,1420,1.30,mood="worried",look=(.6,-.3),t=t)
+@shot("d7",0)
+def _(c,t,d): G(c,"8FC7E8","D9EEF8"); c.rectangle(0,880,W,220); fillstroke(c,hexc("7CBF6A"),9); rrect(c,420,300,1080,590,8); fillstroke(c,WHITE,12); [ (rrect(c,500+i*170,560,110,120,4),fillstroke(c,hexc("8FB0C4"),8)) for i in(0,1,4,5)]; rrect(c,860,620,200,270,6); fillstroke(c,hexc("6B7690"),10); line(c,960,620,960,888,INK,7); rrect(c,820,340,280,170,12); fillstroke(c,WHITE,9); rrect(c,930,358,60,134,4); fillstroke(c,CORAL,7); rrect(c,893,395,134,60,4); fillstroke(c,CORAL,7); c.rectangle(934,392,52,66); rgba(c,CORAL); c.fill(); Tt(c,"UNITED STATES",960,1010,110,WHITE)
 @shot("d7",1)
-def _(c,t,d): snowtown(c,t,860,storm=0); person(c,"pell",640,1060,.62,mood="sad",look=(.2,.1),t=t); person(c,"whisp",960,1060,.62,mood="worried",look=(-.2,.1),t=t,pose="hold_baby",carry="asleep"); person(c,"quarry",1290,1060,.62,mood="flat",look=(-.3,.1),t=t)
+def _(c,t,d): G(c,"8FC7E8","5E92C4"); sheet(c,960,520,960,820,0); Tt(c,"INTERPRETER:",960,270,130,NAV_); Tt(c,"A CHILD?",960,430,150,NAV_); Tt(c,"NO.",960,640,230,CORAL); Tt(c,"(EXCEPT IN AN EMERGENCY)",960,790,74,hexc("6B7690"))
+@shot("d8")
+def _(c,t,d): waiting(c,t,5); person(c,"niko",1400,1010,.84,mood="flat",look=(-.2,0),t=t); lanyard0(c,1400,1010,.84)
+def lanyard0(c,x,feet,s): y=topy("niko",feet,s); [line(c,x+q*40*s,y+4,x,y+120*s,INK,12*s) or line(c,x+q*40*s,y+4,x,y+120*s,SUN,7*s) for q in(-1,1)]; rrect(c,x-44*s,y+114*s,88*s,64*s,6); fillstroke(c,WHITE,7*s); T(c,"STAFF",x,y+158*s,34*s,NAV_,**BN)
 # ------------------------------------------------------------------------------------------------ e
 @shot("e0")
-def _(c,t,d): G(c,"8E6AA8","6A4A86"); dayno(c,t,4,520,570); chap(t,d,4,"TUESDAY, TEN PAST TEN",LUCK2); circle(c,1360,540,300,hexc("F3EBDD"),INK,18); [line(c,1360+math.cos(i*TAU/12)*250,540+math.sin(i*TAU/12)*250,1360+math.cos(i*TAU/12)*276,540+math.sin(i*TAU/12)*276,INK,12) for i in range(12)]; line(c,1360,540,1360+150*math.cos(-TAU/4+TAU*10.17/12),540+150*math.sin(-TAU/4+TAU*10.17/12),INK,24); line(c,1360,540,1360+220*math.cos(-TAU/4+TAU/6),540+220*math.sin(-TAU/4+TAU/6),CORAL,16); circle(c,1360,540,18,INK)
-@shot("e0",1)
-def _(c,t,d): wall(c,hexc("BFD0D6"),hexc("C9D8DD")); desk(c,760); deskphone(c,960,762,2.6,ring=1,t=t)
+def _(c,t,d): snowtown(c,t,860); person(c,"mumc",820,1050,.72,mood="flat",look=(.2,.2),t=t,arms=(True,False)); y=heady("mumc",1050,.72)+66*.72; cough(c,"mumc",820,1050,.72,t); person(c,"niko",1120,1050,.72,mood="worried",look=(-.5,-.2),t=t); chap(t,d,4,"TWO CHAIRS",CORAL)
+def cough(c,key,x,feet,s,t):
+    """a fist in front of the mouth, small puffs"""
+    y=heady(key,feet,s)+84*s; q=5*abs(math.sin(t*9)); P8.arm(c,x+112*s,topy(key,feet,s)+34*s,x+26*s,y+q,hexc(D[key].get("coat") or D[key]["shirt"]),46*s,1,SKIN[key],hand=False,elbow=(x+190*s,topy(key,feet,s)+190*s),ol=6*s); circle(c,x+26*s,y+q,33*s,SKIN[key],INK,7*s); [line(c,x+(8+i*17)*s,y+q-14*s,x+(8+i*17)*s,y+q+8*s,INK,4*s) for i in range(3)]; [line(c,x+(84+i*4)*s,y+(-26+i*30)*s,x+(126+i*8)*s,y+(-40+i*36)*s,INK,8*s) for i in range(3) if math.sin(t*9)>0]
 @shot("e1")
-def _(c,t,d): pellk(c,t); onphone(c,"pell",760,1040,.90,t,"smile",(.3,0),True,-1,hexc("A8483C"))
-@shot("e1",1)
-def _(c,t,d): G(c,"D9C7A0","B99E74"); boiler(c,960,920,1.45,MINT,t)
-@shot("e2")
-def _(c,t,d): joanclose(c,t,"smile",(-.3,.1),True,"FFD9A0","E8A46B")
+def _(c,t,d): G(c,"C9D8DD","8FA6B2"); person(c,"mumw",760,1380,1.14,mood="smile",look=(.3,.1),t=t,talk=t<d*.7); c.save(); c.translate(1380,960); rrect(c,-120,-330,240,330,30); fillstroke(c,hexc("5E92C4"),12); rrect(c,-50,-410,100,90,12); fillstroke(c,CORAL,11); rrect(c,-120,-230,240,120,0); fillstroke(c,WHITE,8); Tt(c,"BLEACH",0,-140,84,NAV_); c.restore(); c.rectangle(1130,960,900,40); fillstroke(c,WOOD,10); c.rectangle(1130,1000,900,100); fillstroke(c,mix(WOOD,INK,.2),9)
+@shot("e2",0)
+def _(c,t,d): G(c,"F2CE94","E08A4A"); cal(c,"OCTOBER","E88A5B",t); [ellipse(c,(250+i*230+40*math.sin(t+i)),(t*150+i*190)%1100,28,14,hexc(("C2453A","E9A23A","8A5A3A")[i%3]),INK,5) for i in range(7) if not 2<=i<=4]
+def cal(c,s,col,t): rrect(c,590,190,740,700,24); fillstroke(c,WHITE,14); rrect(c,590,190,740,190,24); fillstroke(c,hexc(col),13); Tt(c,s,960,340,150); [ (rrect(c,q-16,140,32,96,12),fillstroke(c,hexc("8A93A8"),8)) for q in(760,1160)]; [ (rrect(c,650+(i%7)*90,430+(i//7)*86,66,62,8),fillstroke(c,hexc("F1ECE0"),5)) for i in range(35)]; n=int(6+t*7); [line(c,656+(i%7)*90,486+(i//7)*86,710+(i%7)*90,436+(i//7)*86,CORAL,9) for i in range(min(35,n))]
+@shot("e2",1)
+def _(c,t,d): snowback(c,t,"7F95B4","C9D8E8",90); cal(c,"JANUARY","5E92C4",t+1)
+def snowback(c,t,a,b,n): G(c,a,b); snowwin(c,t,n)
 @shot("e3")
-def _(c,t,d): G(c,"E9D3DC","C9A2B4"); onphone(c,"pell",960,1430,1.22,t,"flat",(.4,-.2),True,-1,hexc("A8483C"))
-@shot("e3",1)
-def _(c,t,d): split(c,t,lambda c:(callroom(c,"E9D3DC","C9A2B4"),onphone(c,"pell",480,1330,1.08,t,"smile",(.3,0),t<d*.7,-1,hexc("A8483C"))),lambda c:(callroom(c,"BFD0D6","8FA6B2"),person(c,"joan",480,1330,1.08,mood="smile",look=(-.3,.05),t=t),headset(c,"joan",480,1330,1.08)),0,0)
-@shot("e4")
-def _(c,t,d): boilroom(c,t); boiler(c,960,780,1.2,MINT,t); [ticks(c,1400,260+i*220,.62,1 if t>.4+i*.5 else 0) for i in range(3)]
+def _(c,t,d): flat(c,t,True); onphone(c,"niko",960,1230,1.16,t,"flat",(-.3,-.1),talk=t<d*.55,side=1); line(c,1118,560,1240,1060,INK,9) if 0 else None
+@shot("e4",0)
+def _(c,t,d): G(c,"24385A","0F1A30"); f=1 if .7<t<.85 else 0; xray(c,1330,500,1.35,t,shadow=0,on=t>.8); person(c,"mumg",560,1240,1.0,mood="flat",look=(.4,-.1),t=t); f and (c.rectangle(0,0,W,H),rgba(c,WHITE,.7),c.fill())
 @shot("e4",1)
-def _(c,t,d): boilroom(c,t); boiler(c,960,780,1.15,MINT,t); c.save(); c.translate(960,186); c.rotate(.03*math.sin(t*2)); [ (c.new_path(),c.move_to(q*20,60),c.line_to(q*110,250),c.line_to(q*60,230),c.line_to(q*30,270),c.close_path(),fillstroke(c,CORAL,9)) for q in(-1,1)]; circle(c,0,0,110,LUCK2,INK,12); circle(c,0,0,82,mix(LUCK2,WHITE,.5),INK,6); Tt(c,"No.1",0,34,92,INK); c.restore()
+def _(c,t,d): flat(c,t,False); holding(c,"niko",960,1080,1.02,lambda c,x,y:(sheet(c,x,y-70,250,230,0),Tt(c,"MRS. MARIN:",x,y-120,44,NAV_),Tt(c,"PLEASE COME IN",x,y-60,42,CORAL)),"flat",(0,.4),t,dx=112); person(c,"mumw",1460,1080,.98,mood="flat",look=(-.5,.1),t=t); person(c,"niko",960,1080,1.02) if 0 else None
 @shot("e5")
-def _(c,t,d): split(c,t,lambda c:(callroom(c,"E3C2CE","B98AA0"),onphone(c,"pell",480,1390,1.12,t,"smile",(.4,-.1),True,-1,hexc("A8483C"))),lambda c:(callroom(c,"9FC4CC","6E98A4"),person(c,"joan",480,1390,1.12,mood="smile",look=(-.2,.3),t=t,pose="hold"),headset(c,"joan",480,1390,1.12),mug(c,480,1390+(-D["joan"]["h"]+135+390)*1.12,1.5,CORAL,True,t),[circle(c,480+q*78,1390+(-D["joan"]["h"]+135+325)*1.12,32,SKIN["joan"],INK,8) for q in(-1,1)]),0,0)
-@shot("e5",1)
-def _(c,t,d): G(c,"FFF0D0","F2CE94"); [ (circle(c,x,480,230,WHITE,INK,13),Tt(c,s,x,860,100,NAV_)) for x,s in((400,"A SISTER"),(960,"A BUS"),(1520,"SOUP"))]; c.save(); c.arc(400,480,222,0,TAU); c.clip(); person(c,"heleno",400,1160,.78,mood="smile",look=(.2,0),t=t); c.restore(); rrect(c,810,370,300,190,24); fillstroke(c,CORAL,11); [ (rrect(c,832+i*66,392,54,64,6),fillstroke(c,hexc("CFE6FF"),6)) for i in range(4)]; [circle(c,q,562,32,INK) for q in(880,1040)]; Tt(c,"12  >  14" if False else "14B",960,535,64,WHITE); c.new_path(); c.arc(1520,470,140,0,math.pi); c.close_path(); fillstroke(c,hexc("4F7CAC"),12); ellipse(c,1520,470,140,30,hexc("E8743A"),INK,9); [K.line(c,[(1470+q*50+10*math.sin(t*3+q+j*.7),430-j*18) for j in range(7)],9,hexc("C9B79A")) for q in range(3)]
-@shot("e6")
-def _(c,t,d): G(c,"2F6E86","22485E"); n=int(18*clamp(t/d*1.4)); rrect(c,330,220,1260,620,24); fillstroke(c,WHITE,14); c.rectangle(337,227,1246,110); rgba(c,hexc("2F6E86")); c.fill(); Tt(c,"PELL, M.   TUESDAY 10:10",380,310,84,WHITE,"left"); s="CHECKED. ALL FINE."[:n]; Tt(c,s+("|" if int(t*3)%2 else ""),400,620,170,NAV_,"left")
+def _(c,t,d): G(c,"FFC93C","F2913A"); j=-60*abs(math.sin(t*6)); person(c,"niko",620,1160+j,1.05,mood="grin",look=(.2,-.3),t=t,pose="wave"); rrect(c,1060,330,640,380,16); fillstroke(c,hexc("2F6B55"),14); Tt(c,"7 x 8 = ?",1380,570,150); line(c,1040,350,1720,690,CORAL,26); ellipse(c,620,1000,170,18,mix(hexc("F2913A"),INK,.3)) if 0 else None
+@shot("e6",0)
+def _(c,t,d): clinic(c,t,box=1,clk=1); seat(c,960,900,1.15,hexc("F2B632")); seat(c,1440,900,1.15); 
 @shot("e6",1)
-def _(c,t,d): joandesk(c,t,"smile",(-.1,.35),smo="smile")
+def _(c,t,d): clinic(c,t,box=0,chart=0,clk=0); seat(c,960,900,1.5,hexc("F2B632")); seated(c,"niko",960,880,1.35,mood="flat",look=(0,-.05),t=t); y=880+840*.36*1.35; lanyard0(c,960,880+(840*.40)*1.35,1.35)
 @shot("e7")
-def _(c,t,d): sunclose(c,t,True,"smile","F6C6D0","D98AA0")
-@shot("e7",1)
-def _(c,t,d): G(c,"22304E","14213D"); sm(c,t,500,960,1.7,t<d*.7,"load"); rrect(c,850,230,860,560,26); fillstroke(c,WHITE,13); Tt(c,"PROBLEM:",920,350,110,NAV_,"left"); rrect(c,920,420,720,130,10); fillstroke(c,hexc("FFE3A8"),9); int(t*2.5)%2 and line(c,956,446,956,526,INK,10); Tt(c,"11 MIN 04 SEC",920,700,90,hexc("8A97AE"),"left")
+def _(c,t,d): doctor(c,t,"worried",(.4,.4),talk=t<d*.75)
 @shot("e8")
-def _(c,t,d): G(c,"8FA6B2","5E7686"); face(c,"joan",t,"sad",(.5,.35),x=620,y=1480,s=1.18); headset(c,"joan",620,1480,1.18); sm(c,t,1480,1000,1.5,False,"load")
-@shot("e9")
-def _(c,t,d): joanclose(c,t,"flat",(-.4,.3),t<d*.6,"C9D1DC","98A2B2")
-@shot("e10")
-def _(c,t,d): sunclose(c,t,False,"smile","C9D1DC","8A93A8"); say(c,1480,250,"GOT IT!",130,tail=-1)
-@shot("e10",1)
-def _(c,t,d): joandesk(c,t,"sad",(-.6,.2))
+def _(c,t,d): boy(c,t,"flat",(-.35,-.35),talk=t<d*.6,a="CFE3DC",b="8FB5AA")
+@shot("e9",0)
+def _(c,t,d): waiting(c,t,11)
+@shot("e9",1)
+def _(c,t,d): clinic(c,t,box=1,clk=1,chart=0); person(c,"doc",820,1200,.92,mood="sad",look=(.5,.35),t=t); person(c,"niko",1390,1100,.96,mood="flat",look=(-.5,-.4),t=t)
 # ------------------------------------------------------------------------------------------------ f
-@shot("f0")
-def _(c,t,d): joandesk(c,t,"oh",(-.2,-.2),talk=False,sun=True,smo="flat"); chap(t,d,5,"NOT IN THE MANUAL",CORAL)
+@shot("f0",0)
+def _(c,t,d): G(c,"1E2E4A","0F1A30"); xray(c,600,600,1.4,t); person(c,"doc",1380,1430,1.12,mood="worried",look=(-.3,.2),t=t,talk=True); chap(t,d,5,"THREE SECONDS",CORAL)
 @shot("f0",1)
-def _(c,t,d): G(c,"C08A5A","9A6A42"); rrect(c,300,190,800,700,12); fillstroke(c,hexc("DCE5EE"),14); Tt(c,"MANUAL",700,360,170,NAV_); [line(c,380,460+i*74,380+(620,560,600,480,580)[i],460+i*74,hexc("A9B6CA"),18) for i in range(5)]; c.save(); c.translate(1440,560); c.rotate(.12+.02*math.sin(t*2)); rrect(c,-170,-170,340,340,6); fillstroke(c,NOTE,11); Tt(c,"?",0,110,330,INK); c.restore()
-@shot("f1")
-def _(c,t,d): snowback(c,t,"8FA3BE","D9E3EC",40); onphone(c,"quarry",620,1430,1.2,t,"oh",(.3,-.1),True,-1); say(c,1410,360,"WHAT?!",240,h=330,tail=-1,rot=.03*math.sin(t*9))
+def _(c,t,d): G(c,"CFE3DC","A9CBBF"); person(c,"niko",620,1330,1.22,mood="worried",look=(.4,-.3),t=t); cx=1340; rrect(c,cx-250,220,500,540,24); fillstroke(c,WHITE,13); rrect(c,cx-250,220,500,130,24); fillstroke(c,CORAL,12); Tt(c,"THURSDAY",cx,318,110); Tt(c,"BIOPSY",cx,600,170,NAV_)
+@shot("f1",0)
+def _(c,t,d): G(c,"22304E","14213D"); [ (rrect(c,250+i*490,340,440,240,18),fillstroke(c,(WHITE,WHITE,STONE)[i],12),Tt(c,("SHADOW","LUNG","BIOPSY")[i],470+i*490,505,130,(NAV_,NAV_,hexc("6B6E92"))[i]),(ticks(c,470+i*490,700,.62) if i<2 else Tt(c,"?",470+i*490,790,230,SUN))) for i in range(3) if t>i*.45]
 @shot("f1",1)
-def _(c,t,d): split(c,t,lambda c:(callroom(c,"D9A06A","B5753E"),onphone(c,"quarry",480,1360,1.08,t,"smile" if t>d*.5 else "flat",(.3,0),False,-1),c.save(),c.translate(480+118*1.08,hd("quarry",1360,1.08)+20),rrect(c,-14,-22,30,48,12),fillstroke(c,hexc("F0D8C0"),6),c.restore()),lambda c:(callroom(c,"BFD0D6","8FA6B2"),person(c,"joan",480,1360,1.08,mood="oh",look=(-.3,0),t=t,talk=True),headset(c,"joan",480,1360,1.08)),0,0)
+def _(c,t,d): doctor(c,t,"sad",(.15,.3),a="8FA6B2",b="4F6478")
 @shot("f2")
-def _(c,t,d): G(c,"2B2A4E","46447A"); stars(c,t,30,8,500); person(c,"whisp",960,1300,1.02,mood="flat",look=(-.2,.3),t=t,talk=t<d*.4,pose="hold_baby",carry="asleep"); [Tt(c,"z",1180+i*70,560-i*90-10*math.sin(t*2+i),110+i*24,hexc("B9A6E8")) for i in range(3)]
-@shot("f2",1)
-def _(c,t,d): G(c,"5E7686","3A4A5E"); face(c,"joan",t,"flat",(-.3,.1),talk=True,y=1540,s=1.28); headset(c,"joan",960,1540,1.28); say(c,1540,820,"shhh, okay".upper(),64,h=104,tail=-1)
+def _(c,t,d): mother(c,t,"smile" if t<d*.6 else "flat",(-.4,.25),talk=t<d*.7,a="CFE3DC",b="A9CBBF",x=1200); ours(c,540,300,520,170,t,tail=1,seed=7)
 @shot("f3")
-def _(c,t,d): G(c,"B9CDE0","8FA9C6"); say(c,960,430,"NO RUSH!",260,h=380); snowwin(c,t,40)
-@shot("f3",1)
-def _(c,t,d): wall(c,hexc("6E7FA0"),hexc("788AAB")); floor(c,hexc("6A5A60")); rrect(c,460,150,1000,700,10); fillstroke(c,WOOD,16); c.save(); c.rectangle(492,182,936,636); c.clip(); grad(c,hexc("1A2444"),hexc("4A5A84"),182,818); snowwin(c,t,60,492,1428,818); r=random.Random(3); [ (c.new_path(),c.move_to(x,818),[c.line_to(x+math.cos(a)*l,818-math.sin(a)*l) for a,l in((1.2,r.uniform(120,260)),(1.6,r.uniform(200,360)),(2.0,r.uniform(100,220)))],c.close_path(),c.set_source_rgba(.86,.94,1,.75),c.fill()) for x in range(500,1440,86)]; [ line(c,492+q*90,182,492+q*90+46*math.sin(q),252+30*(q%3),WHITE,6) for q in range(11)]; c.restore(); line(c,960,166,960,834,WOOD,18); rrect(c,420,850,1080,40,6); fillstroke(c,WOOD,11); mug(c,1240,850,1.3,LUCK2,False,t,fill=hexc("BFE6FF"))
-@shot("f4")
-def _(c,t,d): joandesk(c,t,"flat",(.1,.4),plant=True,sun=False); rrect(c,1080,640,330,132,6); fillstroke(c,WHITE,9); Tt(c,"FORM 7: SKILLS",1245,695,54,NAV_); [line(c,1110,722+i*22,1380,722+i*22,hexc("C9D1DC"),6) for i in range(2)]
-@shot("f5")
-def _(c,t,d): kitchen(c,t,night=True); person(c,"joan",960,1170,.90,mood="flat",look=(-.1,.5),t=t); desk(c,790,hexc("A9744A")); flatbook(c,960,850,.62,t,e(t,0,d)); lamp(c,1480,790,440); mug(c,420,792,1.1,CORAL,True,t)
+def _(c,t,d): G(c,"1A2140","0B1024"); holding(c,"niko",960,1180,1.22,st(1.05),"worried",(.05,.1),t,dx=86)
+@shot("f5",0)
+def _(c,t,d): clinic(c,t,box=0,chart=0,clk=0); person(c,"mumc",1330,1120,.96,mood="flat",look=(-.5,.2),t=t); person(c,"niko",760,1080,.96,mood="smile",look=(.5,-.3),t=t,talk=True); stone(c,560,1010,.62); ours(c,800,130,480,150,t,seed=12)
 @shot("f5",1)
-def _(c,t,d): G(c,"A9744A","7A5030"); n=1+int(18*e(t,.1,d*.85)); notebook(c,960,520,1.5,0,True,page=str(n),t=t,u=(t*2.2)%1); penhand(c,1270+30*math.sin(t*7),700,SKIN["joan"],hexc("2F6E86"),.95)
+def _(c,t,d): G(c,"FFE3A8","F2B45A"); person(c,"niko",560,1330,1.22,mood="smile",look=(.3,-.2),t=t,talk=t<d*.7); rrect(c,1010,250,640,480,20); fillstroke(c,WHITE,14); c.save(); c.rectangle(1024,264,612,452); c.clip(); G(c,"8FD3FF","E8F7FF"); person(c,"mumc",1330,1130,.76,mood="grin",look=(0,0),t=t); c.restore(); rrect(c,1010,250,640,480,20); outline(c,14); c.stroke()
 @shot("f6")
-def _(c,t,d): u=e(t,.1,d*.7); G(c,"C9D8DD","9FB4BE"); notebook(c,960,300+330*u,1.05); c.new_path(); c.move_to(560,560); c.line_to(1360,560); c.line_to(1290,960); c.line_to(630,960); c.close_path(); fillstroke(c,hexc("7A4E34"),14); [ (c.new_path(),c.arc(960,560,250,math.pi,TAU),outline(c,40),c.stroke(),c.new_path(),c.arc(960,560,250,math.pi,TAU),rgba(c,hexc("5E3A26")),c.set_line_width(22),c.stroke()) if u>=.98 else None]; circle(c,960,650,24,LUCK2,INK,8)
-@shot("f6",1)
-def _(c,t,d): office(c,t); person(c,"joan",900,1130,1.0,mood="flat",look=(.5,.1),t=t,pose="hold"); headset(c,"joan",900,1130,1.0); y=1130-D["joan"]["h"]+135+440; rrect(c,720,y-90,360,270,24); fillstroke(c,hexc("7A4E34"),13); circle(c,900,y,18,LUCK2,INK,7); [ (circle(c,900+q*170,y-60,33,SKIN["joan"],INK,8)) for q in(-1,1)]; sm(c,t,1500,860,1.1,False,"load"); rrect(c,1330,860,340,40,8); fillstroke(c,hexc("C08A5A"),9); line(c,1500,900,1500,1080,INK,30)
+def _(c,t,d): mother(c,t,"grin",(-.2,.1),a="FFE3A8",b="F2B45A"); [say(c,q,230+z,"HA",110,h=150,tail=0 or -1) for q,z in((400,0),(1520,60)) if math.sin(t*5+q)>-.6]
+@shot("f7")
+def _(c,t,d): three(c,t,"doc","niko","mumc",md=("worried","flat","smile"),lk=((.5,.2),(-.5,-.3),(-.3,.2)),talk=0 if t<d*.7 else None); grey(c,470,90,430,110,t,n=4)
+@shot("f8")
+def _(c,t,d): boy(c,t,"flat",(-.4,-.3),talk=t<d*.75,a="8FA6B2",b="5E7890"); say(c,1530,300,"THANK YOU",110,h=160,tail=-1)
+@shot("f9",0)
+def _(c,t,d): snowtown(c,t,860); person(c,"mumc",800,1050,.76,mood="smile",look=(.3,.2),t=t); person(c,"niko",1100,1050,.76,mood="flat",look=(-.1,.3),t=t,pose="hold"); y=topy("niko",1050,.76)+200*.76; mug(c,1100,y+22,.72,CORAL,True,t); [circle(c,1100+q*34,y-6,17,SKIN["niko"],INK,5) for q in(-1,1)]
+@shot("f9",1)
+def _(c,t,d): G(c,"6B4A3A","3E2A22"); mug(c,960,900,5.2,CORAL,True,t); [ (rrect(c,960+(i-1.)*74-30,404-10*math.sin(t*2+i),60,48,12),fillstroke(c,WHITE,7)) for i in range(3)]
 # ------------------------------------------------------------------------------------------------ g
-@shot("g0")
-def _(c,t,d): G(c,"2F6E86","22485E"); dayno(c,t,8); chap(t,d,6,"THE YELLOW NOTEBOOK",LUCK2)
+@shot("g0",0)
+def _(c,t,d): classroom(c,t,"",0); person(c,"niko",960,1090,.96,mood="flat",look=(0,.5),t=t); [person(c,k,x,1090,.86,mood="grin",look=(q,.1),t=t) for k,x,q in(("kidb",330,.3),("kidc",1600,-.3))]; desk(c,830,hexc("C08A5A"),620,1300); book2(c,960,840,t); chap(t,d,6,"WHO DO YOU TELL?",CORAL)
+def book2(c,x,y,t): c.new_path(); c.move_to(x,y); c.curve_to(x-90,y-46,x-200,y-40,x-250,y-10); c.line_to(x-262,y+52); c.curve_to(x-200,y+20,x-90,y+16,x,y+60); c.curve_to(x+90,y+16,x+200,y+20,x+262,y+52); c.line_to(x+250,y-10); c.curve_to(x+200,y-40,x+90,y-46,x,y); c.close_path(); fillstroke(c,hexc("FFFBEA"),10); line(c,x,y,x,y+58,INK,7)
+@shot("g0",1)
+def _(c,t,d): dictionary(c,t,e(t,.3,1.2))
 @shot("g1")
-def _(c,t,d): sunclose(c,t,True,"flat","B9CDE0","7E9ABC")
-@shot("g1",1)
-def _(c,t,d): G(c,"22304E","14213D"); [ (rrect(c,330,140+i*170,900,130,14),fillstroke(c,WHITE,9),Tt(c,s,370,230+i*170,82,NAV_,"left"),ticks(c,1130,205+i*170,.42),t>.5+i*.4 and Tt(c,"CALLED AGAIN",1560,230+i*170,78,CORAL)) for i,s in enumerate(("QUARRY RD.   RESOLVED","MILL LANE   RESOLVED","PELL, M.   RESOLVED","4 PARK ST.   RESOLVED","ELM CT. 9   RESOLVED"))]
-@shot("g2")
-def _(c,t,d): G(c,"FFE3A8","F2B45A"); sm(c,t,960,1000,2.7,False,"flat",on=.8)
+def _(c,t,d): G(c,"F3DFB0","C9A860"); z=1+.35*clamp(t/d); c.save(); c.translate(960,540); c.scale(z,z); Tt(c,"BIOPSY",0,20,330,CORAL); [line(c,-470,110+i*66,470-(i*113)%300,110+i*66,hexc("8A7A50"),17) for i in range(4)]; c.restore()
+@shot("g2",0)
+def _(c,t,d): wall(c,hexc("F3DFB0"),hexc("F7E7C2")); floor(c,hexc("B98A5A")); holding(c,"niko",960,1010,.96,st(.72),"sad",(0,.3),t,dx=70); person(c,"kidb",430,1010,.92,mood="grin",look=(-.4,0),t=t); person(c,"kidc",1500,1010,.92,mood="grin",look=(.4,0),t=t)
 @shot("g2",1)
-def _(c,t,d): joanclose(c,t,"sad",(.6,.3),False,"D9C7A0","B99E74")
-@shot("g3")
-def _(c,t,d): G(c,"3A4A5E","22304E"); person(c,"dano",620,1330,1.05,mood="worried",look=(.6,.05),t=t,talk=True); person(c,"joan",1330,1330,1.05,mood="flat",look=(-.5,.15),t=t)
+def _(c,t,d): G(c,"22304E","0F1830"); person(c,"niko",960,960,.62,mood="sad",look=(0,-.3),t=t); [ (c.save(),c.translate(960+560*math.cos(a),470+300*math.sin(a)),Tt(c,"?",0,50,150,SUN if int(t*2+i)%6 else WHITE),c.restore()) for i,a in enumerate([math.pi+i*math.pi/5 for i in range(6)])]
+def sums(c,t,rows): G(c,"2F6B55","1E4A3A"); [ (Tt(c,a,420,400+i*260,150,WHITE,"left"),Tt(c,b,1120,400+i*260,150,SUN,"left")) for i,(a,b) in enumerate(rows)]
+@shot("g3",0)
+def _(c,t,d): sums(c,t,(("MONDAY","=  3 DAYS"),)); [ (circle(c,560+i*400,730,110,hexc("F6C9B8"),INK,11),[circle(c,560+i*400+q*36,710,11,INK) for q in(-1,1)],c.new_path(),c.arc(560+i*400,800,44,math.pi*1.15,math.pi*1.85),outline(c,11),c.stroke()) for i in range(3) if t>i*.6+.4]
 @shot("g3",1)
-def _(c,t,d): G(c,"A8483C","7A3028"); glowc(c,960,540,700,NOTE,.5); notebook(c,960,560,1.7,.05*math.sin(t*1.6)); face if False else None
+def _(c,t,d): sums(c,t,(("MONDAY","=  3 DAYS"),("WEDNESDAY","=  1 DAY"))); u=e(t,.3,1.); rrect(c,370,520,1230*u,190,20); rgba(c,SUN); c.set_line_width(14); c.stroke(); Tt(c,"SCARED FOR",960,190,110,hexc("9FCDB8"))
 @shot("g4")
-def _(c,t,d): G(c,"4E5D8A","33406A"); person(c,"greg",960,1330,1.06,mood="worried",look=(0,-.4),t=t); [ (deskphone(c,x,y,.75,ring=1,t=t+i,col=hexc(q))) for i,(x,y,q) in enumerate(((330,420,"A8483C"),(1590,420,"2F6E86"),(330,780,"5B6B3A"),(1590,780,"8E4A5A")))]
-@shot("g4",1)
-def _(c,t,d): G(c,"FFE3A8","F2B45A"); person(c,"joan",560,1330,1.05,mood="smile",look=(.4,-.1),t=t); rrect(c,1010,300,640,420,40); fillstroke(c,WHITE,13); circle(c,1070,370,26,hexc("F2B45A"),INK,9); Tt(c,"WORTH: ?",1330,570,150,CORAL)
+def _(c,t,d): flat(c,t,True); person(c,"mum",560,1010,.86,mood="flat",look=(.2,.3),t=t); holding(c,"niko",1240,1010,.90,st(.72),"flat",(-.5,-.2),t,dx=70)
 @shot("g5")
-def _(c,t,d): snowback(c,t,"1A2444","4A5A84",90); casa(c,t,960,880,.9,wins=(0,0,.5,0),snow=1,nr="",sil=((2,0,4),)); c.rectangle(0,872,W,210); rgba(c,hexc("A9B8D6")); c.fill()
+def _(c,t,d): flat(c,t,False); person(c,"mum",800,1010,.92,mood="grin",look=(.1,-.1),t=t,talk=True); [ (c.save(),c.translate(1040+i*130,300-i*50+18*math.sin(t*4+i)),ellipse(c,0,40,30,21,CORAL,INK,7),line(c,27,40,27,-56,INK,9),line(c,27,-56,64,-36,INK,9),c.restore()) for i in range(3)]; person(c,"niko",1560,1010,.88,mood="sad",look=(-.5,-.1),t=t)
 @shot("g6")
-def _(c,t,d): joanclose(c,t,"sad",(-.1,-.1),t<d*.7,"BFD0D6","7E94A4")
-@shot("g7")
-def _(c,t,d): wall(c,hexc("8E9AC0"),hexc("98A4C9")); floor(c,hexc("6A5A60")); frontdoor(c,t,x=1500,code=False,col=hexc("6E5A4A")); Tt(c,"GREG",1500,360,100,WHITE); walker(c,"joan",t,d,300,1080,1040,.86,mood="flat",look=(.5,0)); dayno(c,t,10,1000,-900) if False else None; rrect(c,120,120,250,260,16); fillstroke(c,WHITE,11); Tt(c,"DAY 10",245,280,100,CORAL)
+def _(c,t,d): G(c,"2F6B55","1E4A3A"); Tt(c,"WEDNESDAY",960,430,210,hexc("9FCDB8")); u=e(t,.1,.6); line(c,560,360,560+800*u,360,CORAL,24); u>=.9 and Tt(c,"THURSDAY",960,760,280,SUN)
+@shot("g7",0)
+def _(c,t,d): G(c,"10183A","26336A"); rrect(c,400,560,1240,200,30); fillstroke(c,hexc("5E4A6E"),12); rrect(c,330,330,120,640,20); fillstroke(c,hexc("8A5A3A"),12); rrect(c,450,520,330,160,40); fillstroke(c,WHITE,11); c.save(); c.translate(610,560); c.scale(1.0,1.0); P.head(c,D["nikop"],mood="worried",look=(.2,-.4),t=t); c.restore(); rrect(c,690,600,1000,330,40); fillstroke(c,hexc("6E8FD0"),12); [line(c,840+i*200,612,820+i*200,918,hexc("5E7CBC"),12) for i in range(4)]; rrect(c,1640,480,110,490,20); fillstroke(c,hexc("8A5A3A"),12); window(c,t,1120,90,420,300,sky="night")
 @shot("g7",1)
-def _(c,t,d): G(c,"C08A5A","8A5A3C"); u=e(t,.1,.7); notebook(c,960,560,1.35,-.03); P8.arm(c,1500,1300,1080,600,hexc("2F6E86"),110,1,SKIN["joan"],hand=False,ol=9); c.save(); c.translate(1040,570); c.rotate(-1.05); rrect(c,-78,-90,156,190,60); fillstroke(c,SKIN["joan"],11); [ (rrect(c,-76+i*39,-190-(i in(1,2))*18,36,130,18),fillstroke(c,SKIN["joan"],9)) for i in range(4)]; c.restore()
-@shot("g8")
-def _(c,t,d): G(c,"8E9AC0","5E6A94"); face(c,"joan",t,"flat",(-.35,.05),talk=True,y=1500,s=1.24)
-@shot("g9")
-def _(c,t,d): G(c,"4E5D8A","2F3A5E"); face(c,"greg",t,"flat",(.3,.5) if t<d*.5 else (.4,0),talk=t<d*.55)
-@shot("g9",1)
-def _(c,t,d): G(c,"8A93A8","5E6680"); rrect(c,420,360,1080,430,30); fillstroke(c,hexc("DCE1EA"),14); rrect(c,500,300,920,80,14); fillstroke(c,hexc("C9D1DC"),12); x=560+((t*420)%800); c.rectangle(520,420,880,90); rgba(c,hexc("22304E")); c.fill(); c.rectangle(x,420,60,90); rgba(c,hexc("9FFFE0")); c.fill(); glowc(c,x+30,465,200,MINT,.6); [circle(c,1340+q*60,650,20,(MINT,CORAL)[q],INK,7) for q in range(2)]; Tt(c,"SCAN",620,700,120,NAV_)
-@shot("g10")
-def _(c,t,d): joanclose(c,t,"flat",(0,0),t<.6,"A8483C","7A3028",hs=False)
-@shot("g11")
-def _(c,t,d): kitchen(c,t); person(c,"joan",960,1040,.88,mood="sad",look=(0,.5),t=t,pose="hold"); y=1040+(-D["joan"]["h"]+135+380)*.88; mug(c,960,y+30,1.15,CORAL,False,t,fill=WHITE); [circle(c,960+q*56,y-14,26,SKIN["joan"],INK,7) for q in(-1,1)]
-@shot("g11",1)
-def _(c,t,d): snowtown(c,t); x=700+280*clamp(t/d); person(c,"joanw",x,1050,.86,mood="sad",look=(.5,.05),t=t*1.4,pose="hold_walk",arms=(False,False)); y=1050+(-D["joanw"]["h"]+135+390)*.86; pot(c,x+60,y-70,.72,t); rrect(c,x-150,y-80,300,190,8); fillstroke(c,hexc("B98A58"),11); line(c,x,y-76,x,y+106,hexc("9A7044"),14); [circle(c,x+q*150,y+40,29,SKIN["joanw"],INK,8) for q in(-1,1)]; [P8.arm(c,x+q*112*.86,1050+(-D["joanw"]["h"]+319)*.86,x+q*150,y+40,hexc("A8483C"),40,q,SKIN["joanw"],hand=False,elbow=(x+q*195,y-40),ol=5) for q in(-1,1)]; [circle(c,x+q*150,y+40,29,SKIN["joanw"],INK,8) for q in(-1,1)]
+def _(c,t,d): G(c,"10183A","26336A"); c.rectangle(900,0,120,H); fillstroke(c,hexc("4A4468"),12); person(c,"nikop",470,1010,.84,mood="sad",look=(.6,0),t=t); c.save(); c.rectangle(1020,0,900,H); c.clip(); G(c,"3A3F70","5A4E78"); person(c,"mum",1450,1040,.88,mood="flat",look=(0,.3),t=t,arms=(True,False)); cough(c,"mum",1450,1040,.88,t); c.restore(); [ (c.new_path(),c.arc(1080,480,70+i*58+(t*60)%58,math.pi*.82,math.pi*1.18),rgba(c,CORAL,.9-i*.25),c.set_line_width(13),c.stroke()) for i in range(3)]
 # ------------------------------------------------------------------------------------------------ h
-@shot("h0")
-def _(c,t,d): office(c,t); desk(c); sm(c,t,700,772,1.2,True); deskphone(c,330,772,.95); monitor(c,1200,772,.9,lambda c,x,y,w,h,t:(c.rectangle(x,y,w,h),rgba(c,WHITE),c.fill(),[ (rrect(c,x+40+i*80,y+h-30-(60+i*34),56,60+i*34,4),rgba(c,MINT),c.fill()) for i in range(6)]),t); chap(t,d,7,"THE STORM",CORAL)
-@shot("h1")
-def _(c,t,d): G(c,"DCE8EE","B4C8D2"); [ (Tt(c,a,560,330+i*250,110,NAV_,"right"),rrect(c,620,250+i*250,1000*(1-.72*e(t,.2+i*.2,d*.6)),100,10),fillstroke(c,q,10)) for i,(a,q) in enumerate((("CALL TIME",hexc("4F7CAC")),("WAITING",CORAL),("COSTS",hexc("8E6AA8"))))]
+@shot("h0",0)
+def _(c,t,d): corridor(c,t); person(c,"mumg",960,1040,.88,mood="flat",look=(.3,0),t=t); chap(t,d,7,"THURSDAY",CORAL)
+@shot("h0",1)
+def _(c,t,d): corridor(c,t); seat(c,960,860,1.2,hexc("F2B632")); seated(c,"niko",960,842,1.12,mood="flat",look=(0,.4),t=t,pose="sit_hold"); y=763; cbook(c,960,y-84,.95); [circle(c,960+q*67,y,24,SKIN["niko"],INK,6) for q in(-1,1)]
+def cbook(c,x,y,s): c.save(); c.translate(x,y); c.scale(s,s); rrect(c,-140,-110,280,220,8); fillstroke(c,hexc("8FD3FF"),10); circle(c,0,20,52,WHITE,INK,8); [ (c.new_path(),c.move_to(q*36,-20),c.line_to(q*46,-66),c.line_to(q*8,-34),c.close_path(),fillstroke(c,WHITE,7)) for q in(-1,1)]; [circle(c,q*18,14,6,INK) for q in(-1,1)]; T(c,"COLOUR ME",0,-76,40,NAV_,**BN) ; c.restore()
+@shot("h1",0)
+def _(c,t,d): G(c,"C9A878","8A6A4B"); paperform(c,t)
 @shot("h1",1)
-def _(c,t,d): wall(c,hexc("8E9AC0"),hexc("98A4C9")); floor(c,hexc("6A5A60")); rrect(c,640,130,1120,680,10); fillstroke(c,WHITE,14); u=e(t,.1,d*.6); K.line(c,[(740+860*u*j/20,690-420*u*(j/20)**1.5) for j in range(21)],30,MINT); a=(740+860*u,690-420*u); c.save(); c.translate(*a); c.rotate(-.75); c.new_path(); c.move_to(60,0); c.line_to(-40,-56); c.line_to(-40,56); c.close_path(); fillstroke(c,MINT,11); c.restore(); Tt(c,"EFFICIENCY!",940,270,120,NAV_); person(c,"greg",340,1070,.88,mood="smile",look=(.6,-.1),t=t)
+def _(c,t,d): G(c,"C9A878","8A6A4B"); paperform(c,t); penfist(c,1010+8*math.sin(t*5),700+5*math.sin(t*7),1.15)
 @shot("h2")
-def _(c,t,d): snowtown(c,t,860,storm=1)
-@shot("h3")
-def _(c,t,d): G(c,"0F1836","2B3A66"); n=int(900*e(t,.1,d*.85)); [line(c,(i*173+t*900)%2100-90,(i*97)%1080,(i*173+t*900)%2100-190,(i*97)%1080+22,WHITE,5) for i in range(30)]; Tt(c,str(n),960,650,480,WHITE); Tt(c,"CALLS IN ONE NIGHT",960,830,130,SUN)
+def _(c,t,d): G(c,"FFFBEA","E9DCC0"); z=1+.12*clamp(t/d); c.save(); c.translate(960,500); c.scale(z,z); rrect(c,-230,-230,460,460,26); fillstroke(c,WHITE,24); c.restore(); penfist(c,1210+6*math.sin(t*8),730+5*math.sin(t*9),1.35)
+@shot("h3",0)
+def _(c,t,d): corridor(c,t); x=300+900*clamp(t/d); person(c,"niko",x,1010-26*abs(math.sin(t*9)),.90,mood="oh",look=(.6,0),t=t*1.8,pose="hold_walk"); y=topy("niko",1010,.9)+180-26*abs(math.sin(t*9)); stone(c,x,y-12,.66); [circle(c,x+q*64,y+6,19,SKIN["niko"],INK,6) for q in(-1,1)]; person(c,"mumg",1640,1010,.90,mood="flat",look=(-.5,0),t=t)
 @shot("h3",1)
-def _(c,t,d): G(c,"141B3A","2B3A66"); desk(c,800,hexc("4A4060")); sm(c,t,960,802,2.0,True); [ (deskphone(c,x,802,1.05,ring=1,t=t+i,col=hexc(q))) for i,(x,q) in enumerate(((260,"A8483C"),(560,"2F6E86"),(1370,"5B6B3A"),(1660,"8E4A5A")))]
-@shot("h4")
-def _(c,t,d): G(c,"FFD98A","F2A33A"); sm(c,t,600,1000,2.2,True); rrect(c,1080,250,600,540,24); fillstroke(c,WHITE,13); c.rectangle(1087,257,586,120); rgba(c,CORAL); c.fill(); Tt(c,"THURSDAY",1380,350,110,WHITE); ticks(c,1380,570,1.3)
+def _(c,t,d): boy(c,t,"cry" if 0 else "worried",(.3,-.4),talk=True,a="D6E4EC",b="8FB0C4",x=620); [ (c.save(),c.translate(1330+(i%2)*170-80,210+i*160),c.rotate((-.09,.07,-.05,.1)[i]),Tt(c,s,0,0,120,(CORAL,NAV_,NAV_,CORAL)[i]),c.restore()) for i,s in enumerate(("THURSDAY","SHADOW","SORRY","BIOLOGY")) if t>i*.5]
+@shot("h4",0)
+def _(c,t,d): corridor(c,t); person(c,"mumg",1220,1090,.98,mood="oh",look=(-.4,.4),t=t); person(c,"niko",720,1060,.98,mood="worried",look=(.5,-.4),t=t,talk=True); stone(c,960,1010,.72)
 @shot("h4",1)
-def _(c,t,d): boilroom(c,t,cold=True); person(c,"whisp",960,1040,.90,mood="worried",look=(0,.2),t=t,pose="hold_baby",carry="asleep"); [circle(c,1060+((t*60+i*50)%180),470-((t*30+i*26)%80),18,WHITE,None,a=.35) for i in range(4)]; boiler(c,1600,620,.72,CORAL,t); Tt(c,"TODAY: MONDAY",330,560,80,WHITE)
-@shot("h5")
-def _(c,t,d): split(c,t,lambda c:(callroom(c,"3A4A78","22304E"),onphone(c,"quarry",480,1360,1.08,t,"oh",(.3,0),True,-1)),lambda c:(callroom(c,"FFD98A","F2A33A"),sm(c,t,480,940,1.9,t<d*.8),t>d*.55 and say(c,480,250,"CALL ENDED",110,col=CORAL,tc=WHITE)),0,0)
+def _(c,t,d): boy(c,t,"sad",(.2,-.35),talk=True,a="8FB0C4",b="5E7890"); hy0=1440+(-840+111)*1.55; [ellipse(c,960+q*62,hy0+34+((t*95+q*30)%120),9,14,hexc("BFE6FF"),INK,4) for q in(-1,1)]
+@shot("h5",0)
+def _(c,t,d): corridor(c,t); u=e(t,.2,1.1); kneel(c,1160,1000,.96,t,"sad",(-.5,-.05)); person(c,"niko",760,1010,.96,mood="sad",look=(.5,0),t=t)
+def kneel(c,x,y,s,t,mood,look,arms=(True,True),talk=False):
+    """she kneels: the body is lower and the gown spreads on the floor"""
+    p=D["mumg"]; dy=300*s; c.save(); c.rectangle(0,0,W,y+12); c.clip(); P.person(c,"mumg",x,y+dy,s,mood=mood,look=look,t=t,arms=arms,talk=talk); c.restore(); c.new_path(); c.move_to(x-122*s,y-200*s); c.curve_to(x-190*s,y-90*s,x-230*s,y-30*s,x-236*s,y+10); c.line_to(x+236*s,y+10); c.curve_to(x+230*s,y-30*s,x+190*s,y-90*s,x+122*s,y-200*s); c.close_path(); fillstroke(c,hexc("BFDDE8"),8*s); [circle(c,x+q*158*s,y-120*s,25*s,SKIN["mumg"],INK,6*s) for q in(-1,1) if arms[0 if q<0 else 1]]
+@shot("h5",1)
+def _(c,t,d): G(c,"D6E4EC","A9C4D4"); x=960; p=D["mumg"]; c.save(); c.translate(x,1400); c.scale(1.3,1.3); rrect(c,-150,-800,300,820,60); fillstroke(c,hexc("BFDDE8"),10); [ (c.new_path(),c.move_to(-10,-760+i*210),c.curve_to(-50,-800+i*210,-60,-730+i*210,0,-750+i*210),c.curve_to(60,-730+i*210,50,-800+i*210,10,-760+i*210),outline(c,14),c.stroke()) for i in range(3)]; line(c,0,-790,0,0,hexc("8FB8C8"),12); [ (rrect(c,q-46,-780,92,500,44),fillstroke(c,hexc("BFDDE8"),10)) for q in(-160,160)]; c.translate(0,-915); P.hair(c,"bob",hx("3A241C"),back=True,t=t); c.restore()
 @shot("h6")
-def _(c,t,d): G(c,"6A4A86","46306A"); circle(c,960,540,380,hexc("F3EBDD"),INK,20); [line(c,960+math.cos(i*TAU/12)*320,540+math.sin(i*TAU/12)*320,960+math.cos(i*TAU/12)*350,540+math.sin(i*TAU/12)*350,INK,14) for i in range(12)]; a=-TAU/4+TAU*10.17/12; line(c,960,540,960+190*math.cos(a),540+190*math.sin(a),INK,28); a=-TAU/4+TAU*(9.4+.6*e(t,.1,d*.7))/60*1.0; line(c,960,540,960+290*math.cos(a),540+290*math.sin(a),CORAL,18); circle(c,960,540,22,INK)
+def _(c,t,d): mother(c,t,"sad" if t<d*.4 else "smile",(-.3,.2),talk=t<d*.5,key="mumg",a="D6E4EC",b="A9C4D4")
 @shot("h7")
-def _(c,t,d): pellk(c,t); snowwin(c,t,30,700,1220,440); onphone(c,"pell",560,1040,.90,t,"smile",(.4,0),True,-1,hexc("A8483C")); sm(c,t,1190,620,.55,False,"smile") if False else None
-@shot("h7",1)
-def _(c,t,d): G(c,"D9A9BC","A87690"); onphone(c,"pell",960,1470,1.28,t,"flat",(.2,.1),False,-1,hexc("A8483C"))
-@shot("h8")
-def _(c,t,d): sunclose(c,t,True,"smile","BFE8D8","7CC6A4")
+def _(c,t,d): corridor(c,t); kneel(c,1130,1000,1.06,t,"smile",(-.5,-.05),talk=t<d*.8); person(c,"niko",690,1010,1.02,mood="oh",look=(.5,0),t=t)
+@shot("h8",0)
+def _(c,t,d): G(c,"2E3A66","1A2140"); holding(c,"mumw",620,1330,1.04,lambda c,x,y:(sheet(c,x,y-60,260,210,0),Tt(c,"BIOPSY",x,y-40,84,CORAL)),"worried",(.4,.1),t,dx=112); person(c,"whisp",1330,1330,1.04,mood="sad",look=(-.4,.1),t=t)
 @shot("h8",1)
-def _(c,t,d): G(c,"22304E","14213D"); rrect(c,360,170,1200,700,26); fillstroke(c,WHITE,14); boiler(c,680,800,.95,MINT,t,pipes=False); [ (Tt(c,s,960,330+i*150,92,NAV_,"left"),ticks(c,1460,298+i*150,.45,1 if t>.3+i*.4 else 0)) for i,s in enumerate(("PRESSURE","FLAME","PUMP","PIPES"))]
+def _(c,t,d): flat(c,t,True); x,f=620,1050; holding(c,"mum",x,f,.90,st(.86),"flat",(.4,.2),t,dx=74); person(c,"niko",1370,1020,.86,mood="smile",look=(.4,0),t=t)
 @shot("h9")
-def _(c,t,d): G(c,"C9A2B4","8E6A80"); onphone(c,"pell",960,1430,1.22,t,"sad",(.1,.4),t<d*.5,-1,hexc("A8483C"))
-@shot("h9",1)
-def _(c,t,d): kitchen(c,t); boiler(c,1570,610,.80,MINT,t); bigtable(c,860,800,1000); deskphone(c,620,802,1.0,col=hexc("A8483C")); mug(c,960,802,1.1,WHITE,False,t); person(c,"pell",1220,1050,.80,mood="sad",look=(-.6,.3),t=t)
+def _(c,t,d): boy(c,t,"sad",(.35,-.2),talk=t<d*.7,a="D6E4EC",b="8FB0C4",x=820)
 @shot("h10")
-def _(c,t,d): G(c,"5FBF95","3E9A74"); Tt(c,"0:38",960,520,430,WHITE); u=e(t,d*.35,d*.6); ticks(c,680,770,1.0,u); Tt(c,"RESOLVED",1120,820,170,WHITE)
-@shot("h11")
-def _(c,t,d): wall(c,hexc("BFD0D6"),hexc("C9D8DD")); desk(c,760); deskphone(c,760,762,2.2,ring=0,t=t); rrect(c,1220,250,420,420,210); fillstroke(c,hexc("F3EBDD"),14); a=-TAU/4+TAU*10.2/12; line(c,1430,460,1430+100*math.cos(a),460+100*math.sin(a),INK,18); a=-TAU/4+TAU*(11+t*.6)/60; line(c,1430,460,1430+150*math.cos(a),460+150*math.sin(a),CORAL,12)
-@shot("h12")
-def _(c,t,d): office(c,t); person(c,"dano",640,1230,.96,mood="worried",look=(.5,.15),t=t); desk(c); monitor(c,1230,772,1.05,lambda c,x,y,w,h,t:(c.rectangle(x,y,w,h),rgba(c,hexc("F1F5FA")),c.fill(),c.rectangle(x,y,w,58),rgba(c,hexc("2F6E86")),c.fill(),T(c,"TUESDAY  10:12",x+22,y+44,40,WHITE,al="left",**BN),T(c,"NO ISSUES",x+w/2,y+220,90,hexc("A9B6CA"),**BN)),t)
-@shot("h12",1)
-def _(c,t,d): G(c,"5E7686","33465A"); face(c,"dano",t,"oh" if t>d*.4 else "worried",(.1,.15),y=1500,s=1.2)
+def _(c,t,d): mother(c,t,"smile",(-.3,.25),talk=t<d*.75,key="mumg",a="F6C9B8",b="D98A78")
+@shot("h11",0)
+def _(c,t,d): G(c,"F2B45A","D9785A"); holding(c,"mumg",1330,1130,.98,st(.90),"smile",(-.4,.2),t,dx=80); holding(c,"niko",620,1100,1.0,st(.80),"oh",(.5,-.2),t,dx=76)
+@shot("h11",1)
+def _(c,t,d): G(c,"F2B45A","D9785A"); [stone(c,960+q*330,900,.95) for q in(-1,1)]; c.rectangle(0,985,W,120); fillstroke(c,hexc("A9583E"),9); person(c,"mumg",1050,1030,.90,mood="smile",look=(-.3,.2),t=t,arms=(False,True)); person(c,"niko",850,1030,.88,mood="smile",look=(.3,-.2),t=t); y=topy("niko",1030,.88)+34; [ (rrect(c,756+k*4,y-26+k*20,62,27,13),fillstroke(c,SKIN["mumg"],6)) for k in range(3)]
 # ------------------------------------------------------------------------------------------------ i
-@shot("i0")
-def _(c,t,d): u=clamp(t/d); snowtown(c,t); auto(c,-200+1500*u,1010,.95,hexc("4F7CAC"),(("danoc",60),),t,night=False); chap(t,d,8,"PAGE SEVEN",LUCK2)
+@shot("i0",0)
+def _(c,t,d): G(c,"1E2E4A","2F5E8E"); xray(c,1100,540,1.6,t,shadow=1-e(t,d*.4,d*.8)); chap(t,d,8,"EVENING CLASS",CORAL)
 @shot("i0",1)
-def _(c,t,d): snowback(c,t); person(c,"danoc",960,1330,1.05,mood="worried",look=(0,-.2),t=t,pose="hold"); y=1330+(-D["danoc"]["h"]+135+350)*1.05; rrect(c,840,y-100,240,190,30); fillstroke(c,hexc("E8743A"),12); rrect(c,820,y-134,280,50,16); fillstroke(c,hexc("C9D1DC"),11); Tt(c,"SOUP",960,y+26,90,WHITE); [circle(c,960+q*126,y,34,SKIN["danoc"],INK,8) for q in(-1,1)]
-@shot("i1")
-def _(c,t,d): kitchen(c,t); boiler(c,1500,610,.86,MINT,t); person(c,"pellc",800,1050,.88,mood="flat",look=(.4,.1),t=t); bigtable(c,560,850,560)
+def _(c,t,d): yard0(c,t); person(c,"mumc",820,1010,.86,mood="grin",look=(.3,.1),t=t); person(c,"niko",1160,1010,.86,mood="grin",look=(-.3,-.2),t=t)
+def yard0(c,t): G(c,"8FD3FF","E8F7FF"); circle(c,1720,170,80,SUN); c.rectangle(0,840,W,300); fillstroke(c,hexc("8FC76A"),9); tree(c,330,860,.9,"leaf",t); [flowers(c,1420+i*150,930+(i%2)*40,.42,False,t,wrap=False) for i in range(3)]
+@shot("i1",0)
+def _(c,t,d): G(c,"22304E","0F1830"); person(c,"nikom",960,1420,1.16,mood="flat",look=(0,0),t=t)
 @shot("i1",1)
-def _(c,t,d): G(c,"D9C7A0","B99E74"); boiler(c,1330,930,1.35,MINT,t); person(c,"pellc",560,1350,1.05,mood="sad",look=(.5,-.05),t=t)
-@shot("i2")
-def _(c,t,d): G(c,"E9D3DC","C9A2B4"); face(c,"pellc",t,"sad",(.35,.15),talk=t<d*.6,y=1420,s=1.22)
+def _(c,t,d): clinic(c,t,clk=0,chart=0); [stone(c,760+i*230,(990,1000,994)[i],(.62,.8,.5)[i]) for i in range(3)]; seat(c,1130+300,860,.95)
+@shot("i2",0)
+def _(c,t,d): G(c,"141B3A","33406E"); stars(c,t,40,7,300); rrect(c,560,180,800,560,16); fillstroke(c,WHITE,14); rrect(c,560,180,800,130,16); fillstroke(c,hexc("2F6B55"),13); Tt(c,"EVENING CLASS",960,282,120); Tt(c,"TUESDAY",960,450,130,NAV_); Tt(c,"AND THURSDAY",960,590,130,CORAL); line(c,960,740,960,1100,INK,40); line(c,960,740,960,1100,WOOD,26)
+@shot("i2",1)
+def _(c,t,d): classroom(c,t,"I  AM  /  YOU  ARE"); [person(c,k,x,1010,.60,mood="flat",look=(0,-.1),t=t+x) for k,x in(("frank",330),("sam24",700),("whisp",1220),("quarry",1600))]; person(c,"mumc",960,1260,.98,mood="grin",look=(0,-.3),t=t); desk(c,900,hexc("C08A5A"),560,1360); sheet(c,960,920,240,40,0)
 @shot("i3")
-def _(c,t,d): G(c,"0F1836","2B3A66"); stars(c,t,50,6,600); auto(c,960,900,1.35,hexc("4F7CAC"),(("danoc",60),),t,night=True); c.rectangle(0,908,W,180); rgba(c,hexc("A9B8D6")); c.fill(); line(c,0,908,W,908,INK,8); snowwin(c,t,50)
+def _(c,t,d): G(c,"FFE3A8","F2B45A"); person(c,"mum",600,1360,1.12,mood="talk",look=(.3,.1),t=t,talk=True); [say(c,1330+(i%2)*90,190+i*190,s,96,h=140,tail=-1) for i,s in enumerate(("I IS HAPPY","YOU IS HAPPY","THE GAS IS HAPPY")) if t>i*.7]
 @shot("i4")
-def _(c,t,d): G(c,"22304E","14213D"); person(c,"danoc",960,1470,1.15,mood="worried",look=(-.2,.05),t=t,talk=t<d*.4,pose="call")
-@shot("i4",1)
-def _(c,t,d): living(c,t,tv=False); person(c,"joan",760,1040,.88,mood="oh",look=(.3,0),t=t,pose="call"); lamp(c,1180,860,520)
+def _(c,t,d): flat(c,t,False); onphone(c,"mum",960,1240,1.02,t,"flat",(-.2,-.1),talk=True,side=1); 
 @shot("i5")
-def _(c,t,d): split(c,t,lambda c:(callroom(c,"22304E","33406A"),person(c,"danoc",480,1360,1.08,mood="flat",look=(.3,.1),t=t,pose="call")),lambda c:(callroom(c,"F2CE94","D9A06A"),person(c,"joan",480,1360,1.08,mood="flat",look=(-.3,.1),t=t,pose="call",talk=t<d*.7)),0,0)
-@shot("i6")
-def _(c,t,d): u=e(t,d*.35,d*.6); wall(c,hexc("6E6A8E"),hexc("77739A")); floor(c,hexc("6A4E42")); rrect(c,420,520,1080,60,8); fillstroke(c,WOOD,12); notebook(c,960,512-200*.95,.95,0); [ (rrect(c,540+i*70,512-(260,230,280)[i%3],58,(260,230,280)[i%3],4),fillstroke(c,hexc(q),8)) for i,q in enumerate(("2F6E86","A8483C","5B6B3A"))]; [ (rrect(c,1190+i*70,512-(240,280,250)[i%3],58,(240,280,250)[i%3],4),fillstroke(c,hexc(q),8)) for i,q in enumerate(("8E4A5A","4F7CAC","C9A06A"))]; person(c,"joan",960,1560,1.0,mood="smile",look=(0,-.6),t=t)
+def _(c,t,d): sink(c,t); person(c,"mum",700,1130,.96,mood="smile",look=(.5,.1),t=t); person(c,"niko",1240,1080,.96,mood="flat",look=(-.4,-.2),t=t); sinkfront(c,t)
+def sink(c,t): kitchen(c,t,night=True)
+def sinkfront(c,t): c.rectangle(0,800,W,50); fillstroke(c,hexc("EFE6D6"),9); c.rectangle(0,850,W,240); fillstroke(c,hexc("5E8A90"),9); rrect(c,420,770,560,90,20); fillstroke(c,hexc("C9D1E0"),10); [circle(c,460+i*58,772-8*math.sin(t*2+i),26+(i%3)*8,WHITE,INK,5) for i in range(9)]; [ellipse(c,1240+i*4,790-i*14,120,16,WHITE,INK,7) for i in range(4)]
+@shot("i6",0)
+def _(c,t,d): mother(c,t,"grin",(.35,.1),talk=True,key="mum",a="F6C9B8",b="D98A78",x=780); 
+@shot("i6",1)
+def _(c,t,d): dictionaryt(c,t)
+def dictionaryt(c,t): G(c,"D98A78","A8583E"); notebook(c,960,540,1.55,0,True,"1",lines=0,t=t); Tt(c,"1. TALKING",640,330,130,CORAL); u=e(t,.6,1.6); squig(c,390,420,430,t,NAV_,4); [Tt(c,s,640,560+i*120,90,NAV_) for i,s in enumerate(("2. THURSDAY","3. GAS")) if u>i*.5]; Tt(c,"NEVER STOPS",1290,400,120,CORAL); squig(c,1080,500,400,t,NAV_,8)
 @shot("i7")
-def _(c,t,d): grad(c,hexc("F2A66B"),hexc("FFE3B0"),0,860); c.rectangle(0,860,W,220); rgba(c,hexc("C9A06A")); c.fill(); line(c,0,860,W,860,INK,8); bank(c,620,860,.90); say(c,1400,170,"WE GOT IT WRONG",110,h=170,tail=-1); person(c,"teller",1330,1050,.66,mood="flat",look=(-.5,-.1),t=t)
-@shot("i7",1)
-def _(c,t,d): G(c,"33406A","1E2A4A"); u=e(t,.1,d*.7); people_grid(c,45,15,210,300,107,190,40,lambda i:mix(CORAL,MINT,clamp(u*45-i))); Tt(c,"45 OFFERED BACK",960,960,190,MINT)
+def _(c,t,d): boy(c,t,"oh",(-.3,-.3),talk=t<d*.75,a="A9D8C4",b="5E9E8A")
 @shot("i8")
-def _(c,t,d): G(c,"DCE8EE","B4C8D2"); Tt(c,"600",960,560,430,NAV_); Tt(c,"HR MANAGERS ASKED",960,730,130,hexc("4F7CAC")); Tt(c,"2026",960,190,110,hexc("8A97AE"))
-@shot("i8",1)
-def _(c,t,d): G(c,"4E5D8A","33406A"); person(c,"boss",470,1380,1.06,mood="worried",look=(.5,.1),t=t); rrect(c,840,220,880,560,20); fillstroke(c,WHITE,13); Tt(c,"WE'RE HIRING",1280,420,170,NAV_); Tt(c,"(AGAIN)",1280,620,170,CORAL)
-@shot("i8",2)
-def _(c,t,d): G(c,"22304E","14213D"); [ (lambda k: (rrect(c,300+i*460,280,400,460,16),fillstroke(c,mix(hexc("6E7A9E"),MINT,k if i<2 else 0),13),[ (rrect(c,340+i*460+q*112,340+r*112,84,76,6),fillstroke(c,hexc("DCE5EE"),7)) for q in range(3) for r in range(3)]))(e(t,.2+i*.5,.6+i*.5)) for i in range(3)]; Tt(c,"ABOUT 2 IN 3",960,930,170,MINT)
-@shot("i9")
-def _(c,t,d): office(c,t,snow=1); [ (c.save(),c.translate(x,1010),rrect(c,-120,-430,240,250,30),fillstroke(c,hexc(q),11),rrect(c,-140,-190,280,60,20),fillstroke(c,mix(hexc(q),INK,.15),10),line(c,0,-130,0,-40,INK,26),[line(c,0,-40,k,0,INK,20) for k in(-110,110)],c.restore()) for x,q in((360,"8E4A5A"),(760,"5B6B3A"),(1160,"4F7CAC"))]
-@shot("i9",1)
-def _(c,t,d): G(c,"141B3A","3A4A78"); stars(c,t,40,4,600); sm(c,t,960,960,2.1,True); Tt(c,"3:00 AM",340,300,130,SUN); Tt(c,"41 CODES",1580,300,130,SUN); Tt(c,"200 CALLS",340,760,130,SUN); Tt(c,"NO SIGHS",1580,760,130,SUN)
-@shot("i10")
-def _(c,t,d): G(c,"8FA6B2","5E7686"); sm(c,t,560,980,1.9,False,"load"); rrect(c,1000,250,660,520,24); fillstroke(c,WHITE,13); Tt(c,"MISSING:",1330,400,130,NAV_); rrect(c,1080,480,500,160,10); [line(c,1080+i*52,480,1080+i*52+26,480,CORAL,9) for i in range(10)]; [line(c,1080+i*52,640,1080+i*52+26,640,CORAL,9) for i in range(10)]; [line(c,q,480+i*52,q,480+i*52+26,CORAL,9) for q in(1080,1590) for i in range(3)]
-@shot("i10",1)
-def _(c,t,d): G(c,"33465A","1E2A3A"); deskphone(c,960,820,2.8,off=False,col=hexc("A8483C")); Tt(c,"CALL OVER",960,300,210,WHITE)
+def _(c,t,d): sink(c,t); person(c,"mum",760,1130,1.0,mood="grin",look=(.4,.2),t=t,talk=t<d*.6); person(c,"niko",1240,1090,1.0,mood="grin",look=(-.4,-.2),t=t); sinkfront(c,t)
 # ------------------------------------------------------------------------------------------------ j
-@shot("j0")
-def _(c,t,d): G(c,"4E5D8A","33406A"); person(c,"greg",960,1450,1.15,mood="worried",look=(-.2,.05),t=t,talk=True,pose="call"); chap(t,d,9,"HER PRICE",LUCK2)
+@shot("j0",0)
+def _(c,t,d): corridor(c,t); person(c,"nikow",960,1080,.88,mood="smile",look=(0,0),t=t); lanyard(c,"nikow",960,1080,.88); chap(t,d,9,"OFF DUTY",CORAL)
 @shot("j0",1)
-def _(c,t,d): G(c,"F2CE94","D9A06A"); n=1+int(clamp(t/d*1.25)*3.99); [say(c,480+(i%2)*960,300+(i//2)*420,"FLEXIBLE",130,h=200,tail=-1 if i%2 else 1,rot=.02*math.sin(t*3+i)) for i in range(min(4,n))]
-@shot("j1")
-def _(c,t,d): G(c,"FFE3A8","F2B45A"); person(c,"joan",960,1420,1.2,mood="smile",look=(-.2,0),t=t,talk=True,pose="call")
+def _(c,t,d): clinic(c,t,box=0,clk=0,chart=0); person(c,"doc2",420,1110,.90,mood="flat",look=(.4,.1),t=t); person(c,"nikow",960,1110,.90,mood="talk",look=(.4,.1),t=t,talk=True); lanyard(c,"nikow",960,1110,.90); person(c,"pell",1490,1110,.90,mood="flat",look=(-.4,.1),t=t)
+@shot("j1",0)
+def _(c,t,d): G(c,"2F6B55","1E4A3A"); [ (Tt(c,s,330,350+i*230,150,WHITE,"left")) for i,s in enumerate(("1. SAY ALL OF IT",)) ]; u=e(t,.8,1.8); [ (rrect(c,330+i*210,520,170,110,16),fillstroke(c,MINT if u>i/6 else hexc("3E7C64"),9)) for i in range(6)]
 @shot("j1",1)
-def _(c,t,d): G(c,"A9744A","7A5030"); rrect(c,440,110,1040,860,8); fillstroke(c,WHITE,14); [ (Tt(c,s,560,290+i*190,120,NAV_,"left"),ticks(c,1370,250+i*190,.55,1 if t>.2+i*.5 else 0)) for i,s in enumerate(("3 DAYS A WEEK","MY PRICE","IT WORKS FOR ME"))]; K.line(c,[(620+j*22,850+26*math.sin(j*1.1)*(1 if j%3 else .4)) for j in range(int(1+22*e(t,d*.5,d*.9)))],10,hexc("2F4A8A")); line(c,580,890,1200,890,hexc("8A97AE"),7)
+def _(c,t,d): G(c,"2F6B55","1E4A3A"); [Tt(c,s,330,350+i*230,150,(WHITE,WHITE,WHITE)[i],"left") for i,s in enumerate(("1. SAY ALL OF IT","2. ADD NOTHING","3. LEAVE NOTHING OUT")) if t>(i-1)*d*.4]
 @shot("j2")
-def _(c,t,d): joandesk(c,t,"smile",(.45,.2),smo="smile",dan="smile",dl=(-.5,.1))
-@shot("j3")
-def _(c,t,d): G(c,"FFE3A8","F6C066"); sm(c,t,420,980,1.7,True); [ (rrect(c,860,170+i*240,820,190,18),fillstroke(c,WHITE,12),Tt(c,s,920,300+i*240,120,NAV_,"left"),ticks(c,1560,265+i*240,.6,1 if t>.2+i*.45 else 0)) for i,s in enumerate(("THE BILLS","3 AM CALLS","POLISH"))]
+def _(c,t,d): G(c,"2F6B55","1E4A3A"); Tt(c,"4. NEVER YOUR OWN",960,440,200); Tt(c,"FAMILY",960,740,300,SUN)
+def lastroom(c,t,dm="flat",im="flat",nm="flat",mm="smile",dl=(.5,.1),il=(.5,.1),nl=(-.4,0),ml=(-.5,0),talk=None):
+    clinic(c,t,box=0,clk=0,chart=0); person(c,"doc2",250,1130,.86,mood=dm,look=dl,t=t,talk=talk==0); person(c,"interp",670,1130,.86,mood=im,look=il,t=t,talk=talk==1); lanyard(c,"interp",670,1130,.86); seat(c,1110,880,1.1,hexc("F2B632")); seated(c,"nikom",1110,866,.80,mood=nm,look=nl,t=t); seat(c,1530,880,1.1); seated(c,"mumo",1530,866,.86,mood=mm,look=ml,t=t,talk=talk==2)
+@shot("j3",0)
+def _(c,t,d): lastroom(c,t,talk=1)
 @shot("j3",1)
-def _(c,t,d): joandesk(c,t,"smile",(0,.35),dan=None,st=True)
+def _(c,t,d): G(c,"CFE3DC","A9CBBF"); seat(c,960,980,1.5,hexc("F2B632")); seated(c,"nikom",960,962,1.10,mood="flat",look=(-.3,.05),t=t)
 @shot("j4")
-def _(c,t,d): split(c,t,lambda c:(callroom(c,"D9A06A","B5753E"),onphone(c,"quarry",480,1360,1.08,t,"oh",(.2,0),True,-1)),lambda c:(callroom(c,"46447A","2B2A4E"),person(c,"whisp",480,1330,1.06,mood="flat",look=(-.2,.3),t=t,talk=t>d*.5,pose="hold_baby",carry="asleep")),0,0)
-@shot("j4",1)
-def _(c,t,d): G(c,"2F6E86","22485E"); W6=("HOLD","ON.","I'LL","GET","YOU","JOAN."); [ (rrect(c,250+(i%3)*490,270+(i//3)*290,440,220,20),fillstroke(c,NOTE if i<5 else CORAL,12),Tt(c,s,470+(i%3)*490,430+(i//3)*290,170,INK if i<5 else WHITE)) for i,s in enumerate(W6) if t>.15+i*.32]
+def _(c,t,d): G(c,"CFE3DC","8FB5AA"); person(c,"doc2",960,1430,1.22,mood="smile",look=(.4,.1),t=t)
 @shot("j5")
-def _(c,t,d): sunclose(c,t,t<d*.75,"smile","FFE9A8","FFC93C")
+def _(c,t,d): lastroom(c,t,"smile","flat","worried","flat",dl=(.6,.1),il=(.5,0),nl=(-.6,0),talk=0 if t<d*.8 else None)
 @shot("j6")
-def _(c,t,d): u=e(t,.1,d*.8); wall(c,hexc("BFD0D6"),hexc("C9D8DD")); floor(c,hexc("8A7466")); rrect(c,380,620,1160,60,8); fillstroke(c,WOOD,12); notebook(c,960,400,1.05,0); pot(c,560,620,1.1,t); mug(c,1380,620,1.6,CORAL,True,t)
-@shot("j6",1)
-def _(c,t,d): office(c,t); person(c,"dano",880,1230,.96,mood="smile",look=(-.05,.5),t=t); desk(c); flatbook(c,860,850,.62,t,e(t,0,d),"23"); mug(c,1240,772,1.0,LUCK2,True,t); sm(c,t,1500,772,.86)
+def _(c,t,d):
+    G(c,"F6C9B8","D98A78"); s=2.5; P8.arm(c,520,-160,820,1200,hexc("2F5E7E"),150,1,SKIN["nikom"],hand=False,elbow=(700,520),ol=13); u=e(t,.1,.9); x=1290-330*u; y=560; rrect(c,x+60,y-62,900,150,70); fillstroke(c,hexc("C2453A"),13); rrect(c,x-90,y-66,230,150,64); fillstroke(c,SKIN["mumo"],12); [ (rrect(c,x-190,y-70+i*38,170,46,22),fillstroke(c,SKIN["mumo"],10)) for i in range(4)]
 @shot("j7")
-def _(c,t,d): G(c,"33406A","1E2A4A"); [ (rrect(c,180+i*158,440,136,170,12),fillstroke(c,WHITE if i<9 else SUN,10),Tt(c,str(i+1),248+i*158,572,110,INK)) for i in range(10)]; sm(c,t,960,1020,1.2); Tt(c,"TEN DAYS",960,300,200,WHITE)
-@shot("j7",1)
-def _(c,t,d): G(c,"C08A5A","9A6A42"); rrect(c,560,130,800,800,14); fillstroke(c,hexc("DCE5EE"),14); Tt(c,"THE JOB",960,330,190,NAV_); [ (line(c,700,440+i*96,1180,440+i*96,hexc("A9B6CA"),20),ticks(c,1260,440+i*96,.32)) for i in range(5)]
+def _(c,t,d): mother(c,t,"flat" if t<d*.35 else "smile",(-.4,0),talk=t<d*.75,key="mumo",a="CFE3DC",b="A9CBBF",y=1400,s=1.26)
 @shot("j8")
-def _(c,t,d): G(c,"A9744A","6E4526"); notebook(c,960,500,1.5,0,True,t=t,u=e(t,0,d*1.1)); penhand(c,1200+40*math.sin(t*6),640,SKIN["joan"],hexc("2F6E86"),.95)
-@shot("j8",1)
-def _(c,t,d): G(c,"FFD9A0","E8A46B"); glowc(c,960,520,900,WHITE,.35); person(c,"joan",960,1330,1.12,mood="smile",look=(0,0),t=t,pose="hold"); y=1330+(-D["joan"]["h"]+135+400)*1.12; notebook(c,960,y,.72,0); [circle(c,960+q*112,y+40,34,SKIN["joan"],INK,8) for q in(-1,1)]
-@shot("j9")
-def _(c,t,d): wall(c,hexc("BFD0D6"),hexc("C9D8DD")); desk(c,760); deskphone(c,700,762,2.0,ring=1 if t>d*.35 else 0,t=t); sm(c,t,1330,762,1.4)
-@shot("j10")
-def _(c,t,d): joanclose(c,t,"smile",(-.2,0),True,"FFD9A0","F0A46B")
+def _(c,t,d): lastroom(c,t,"smile","smile","smile","grin",il=(.6,0),nl=(.5,.1),ml=(-.2,-.1))
+@shot("j9",0)
+def _(c,t,d): G(c,"F6D9A8","E8A86A"); person(c,"nikom",760,1400,1.14,mood="smile",look=(.3,.05),t=t); person(c,"mumo",1330,1400,1.14,mood="smile",look=(-.3,0),t=t)
+@shot("j9",1)
+def _(c,t,d): yard0(c,t); person(c,"nikom",820,1010,.82,mood="smile",look=(.3,.1),t=t); person(c,"mumo",1130,1010,.82,mood="grin",look=(-.3,-.1),t=t); K2.bubble(c,1470,330,420,140,WHITE,-1,lw=9); squig(c,1310,330,310,t,CORAL,7)
+@shot("j10",0)
+def _(c,t,d): G(c,"F2B45A","D9785A"); [person(c,k,x,1080,.86,mood="flat",look=(0,-.05),t=t+x) for k,x in(("kidc",330),("kidb",760),("ben11",1190),("mag5",1600))]
 @shot("j10",1)
-def _(c,t,d): split(c,t,lambda c:(callroom(c,"E9D3DC","C9A2B4"),onphone(c,"pell",480,1330,1.08,t,"smile",(.3,0),False,-1,hexc("A8483C"))),lambda c:(callroom(c,"FFD9A0","F0A46B"),person(c,"joan",480,1330,1.08,mood="smile",look=(-.3,.05),t=t),headset(c,"joan",480,1330,1.08)),0,0)
+def _(c,t,d): boy(c,t,"smile",(0,0),a="FFC93C",b="F2913A",x=960)
 @shot("end")
 def _(c,t,d):
     grad(c,hexc("22304E"),hexc("14213D"),0,H); Tt(c,"WATCH THIS ONE NEXT",960,190,110); rrect(c,560,560,800,450,20); fillstroke(c,hexc("1B2338"),8); T(c,"SUBSCRIBE",300,850,64,LUCK2); circle(c,300,640,130,hexc("1B2338"),INK,8); b=10*math.sin(t*4); K.line(c,[(960,260+b),(960,470+b)],26,LUCK2); K.line(c,[(890,400+b),(960,480+b),(1030,400+b)],26,LUCK2)
