@@ -1,0 +1,17 @@
+[
+  {
+    "id": "j1b",
+    "text": "It sounds easy. It's the hardest thing I've ever learned.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.67,
+        "words_heard": 1.0,
+        "heard": "It sounds easy. It's the hardest thing I've ever learned.",
+        "gen_s": 3.7
+      }
+    ]
+  }
+]
