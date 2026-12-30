@@ -372,9 +372,9 @@ def _(c,t,d): G(c,"5E7890","33465E"); holding(c,"niko",960,1330,1.35,lambda c,x,
 @shot("b6b",1)
 def _(c,t,d): flat(c,t,True); person(c,"mumw",1360,1040,.88,mood="smile",look=(-.4,.2),t=t); person(c,"niko",640,1040,.90,mood="smile",look=(.5,-.3),t=t,talk=True); ours(c,960,150,520,150,t,seed=14)
 @shot("g5b")
-def _(c,t,d): flat(c,t,False); person(c,"mum",1300,1050,.90,mood="smile",look=(-.5,.1),t=t,arms=(False,True)); line(c,560,150,900,150,INK,16); coat(c,730,420,1.25); q=60*math.sin(t*5); y=470+q; P8.arm(c,1300-100,topy("mum",1050,.90)+32,930,y,hexc("6FA08E"),42,-1,SKIN["mum"],hand=False,elbow=(1060,topy("mum",1050,.90)+190),ol=6); rrect(c,836,y-28,130,34,10); fillstroke(c,hexc("8A5A3A"),8); [line(c,848+i*18,y+8,848+i*18,y+24,INK,5) for i in range(6)]; circle(c,930,y-8,26,SKIN["mum"],INK,6)
+def _(c,t,d): flat(c,t,False); person(c,"mum",1300,1050,.90,mood="smile",look=(-.5,.1),t=t,arms=(False,True)); line(c,-20,150,930,150,INK,16); line(c,926,150,926,40,INK,16); line(c,926,44,926,0,INK,16); coat(c,730,420,1.25); q=60*math.sin(t*5); y=470+q; P8.arm(c,1300-100,topy("mum",1050,.90)+32,930,y,hexc("6FA08E"),42,-1,SKIN["mum"],hand=False,elbow=(1060,topy("mum",1050,.90)+190),ol=6); rrect(c,836,y-28,130,34,10); fillstroke(c,hexc("8A5A3A"),8); [line(c,848+i*18,y+8,848+i*18,y+24,INK,5) for i in range(6)]; circle(c,930,y-8,26,SKIN["mum"],INK,6)
 @shot("g7b")
-def _(c,t,d): G(c,"10183A","26336A"); boyhead(c,t); u=(1.9,1.2,.62)[min(2,int(3*clamp(t/d)))]; stone(c,1430,430,u)
+def _(c,t,d): G(c,"10183A","26336A"); boyhead(c,t); u=(1.9,1.2,.62)[min(2,int(3*clamp(t/d)))]; [circle(c,x,y,r,hexc("DCE5F4"),INK,9) for x,y,r in((900,600,24),(990,540,40))]; K2.bubble(c,1430,400,760,540,hexc("DCE5F4"),None,lw=11) if 0 else (rrect(c,1060,130,760,540,200),fillstroke(c,hexc("DCE5F4"),11)); stone(c,1440,410,u)
 def boyhead(c,t): rrect(c,180,640,760,360,90); fillstroke(c,WHITE,13); c.save(); c.translate(560,650); c.scale(2.1,2.1); P.head(c,D["nikop"],mood="worried",look=(.5,-.4),t=t); c.restore(); rrect(c,-60,940,2060,260,60); fillstroke(c,hexc("6E8FD0"),13)
 @shot("g7b",1)
 def _(c,t,d): G(c,"10183A","1A2550"); [Tt(c,s,960,y,z,WHITE if i<2 else SUN) for i,(s,y,z) in enumerate((("A SHADOW",400,280),("A SMALL SHADOW",640,190),("A VERY SMALL ONE",820,110))) if t>i*d*.3]
