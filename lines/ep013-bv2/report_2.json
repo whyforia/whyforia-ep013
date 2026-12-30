@@ -1,0 +1,17 @@
+[
+  {
+    "id": "g7b",
+    "text": "So I lay there and practised. There's a shadow. There's a small shadow. There's a very small one.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.47,
+        "words_heard": 1.0,
+        "heard": "So I lay there and practised.  There's a shadow, there's a small shadow.  There's a very small one.",
+        "gen_s": 4.1
+      }
+    ]
+  }
+]
