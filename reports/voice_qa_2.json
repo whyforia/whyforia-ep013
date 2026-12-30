@@ -1,0 +1,1637 @@
+[
+ {
+  "id": "a0",
+  "text": "When I was nine, a doctor told me that my mother might be very ill.",
+  "dur": 3.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.22,
+  "tail_cut": false,
+  "wps": 4.02,
+  "heard": {
+   "large-v3": "when i was nine a doctor told me that my mother might be very ill",
+   "medium.en": "when i was nine a doctor told me that my mother might be very ill"
+  },
+  "ok": true
+ },
+ {
+  "id": "a1",
+  "text": "He wasn't telling me. He was telling her.",
+  "dur": 2.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.24,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "he wasn't telling me he was telling her",
+   "medium.en": "he wasn't telling me he was telling her"
+  },
+  "ok": true
+ },
+ {
+  "id": "a2",
+  "text": "But she didn't speak the language. And I did.",
+  "dur": 2.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.3,
+  "tail_cut": false,
+  "wps": 3.37,
+  "heard": {
+   "large-v3": "but she didn't speak the language and i did",
+   "medium.en": "but she didn't speak the language and i did"
+  },
+  "ok": true
+ },
+ {
+  "id": "a3",
+  "text": "Tell your mum we've found a shadow. We need to take a little piece, and look at it.",
+  "dur": 7.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.04,
+  "tail_cut": false,
+  "wps": 2.41,
+  "heard": {
+   "large-v3": "tell your mum we've found a shadow we need to take a little piece and look at it",
+   "medium.en": "tell your mum we've found a shadow we need to take a little piece and look at it"
+  },
+  "ok": false
+ },
+ {
+  "id": "a4",
+  "text": "She was smiling at me. She'd put on her good coat.",
+  "dur": 3.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.32,
+  "tail_cut": false,
+  "wps": 3.44,
+  "heard": {
+   "large-v3": "she was smiling at me she'd put on her good coat",
+   "medium.en": "she was smiling at me she'd put on her good coat"
+  },
+  "ok": true
+ },
+ {
+  "id": "a5",
+  "text": "What does he say?",
+  "dur": 2.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.67,
+  "heard": {
+   "large-v3": "what does he say",
+   "medium.en": "what does he say"
+  },
+  "ok": true
+ },
+ {
+  "id": "a6",
+  "text": "I had about three seconds.",
+  "dur": 1.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.59,
+  "heard": {
+   "large-v3": "i had about three seconds",
+   "medium.en": "i had about three seconds"
+  },
+  "ok": true
+ },
+ {
+  "id": "b0",
+  "text": "We came here when I was six. My mother, me, and two bags.",
+  "dur": 3.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.49,
+  "heard": {
+   "large-v3": "we came here when i was six my mother me and two bags",
+   "medium.en": "we came here when i was six my mother me and two bags"
+  },
+  "ok": true
+ },
+ {
+  "id": "b1",
+  "text": "I learned the language the way kids do. In a year. From cartoons, and from being laughed at.",
+  "dur": 5.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.07,
+  "heard": {
+   "large-v3": "i learned the language the way kids do in a year from cartoons and from being laughed at",
+   "medium.en": "i learned the language the way kids do in a year from cartoons and from being laughed at"
+  },
+  "ok": true
+ },
+ {
+  "id": "b2",
+  "text": "My mother cleaned offices, at night. Nobody talks to you at night. So it took her longer.",
+  "dur": 5.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 3.11,
+  "heard": {
+   "large-v3": "my mother cleaned offices at night nobody talks to you at night so it took her longer",
+   "medium.en": "my mother cleaned offices at night nobody talks to you at night so it took her longer"
+  },
+  "ok": true
+ },
+ {
+  "id": "b3",
+  "text": "And that's how, at seven, I got my first job. I was the voice of the house.",
+  "dur": 4.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.84,
+  "tail_cut": false,
+  "wps": 3.49,
+  "heard": {
+   "large-v3": "and that's how at seven i got my first job i was the voice of the house",
+   "medium.en": "and that's how at seven i got my first job i was the voice of the house"
+  },
+  "ok": true
+ },
+ {
+  "id": "b4",
+  "text": "Hello. Yes. This is Mrs. Marin. I am calling about the gas.",
+  "dur": 5.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.28,
+  "heard": {
+   "large-v3": "hello yes this is mrs marin i am calling about the gas",
+   "medium.en": "hello yes this is mrs marin i am calling about the gas"
+  },
+  "ok": true
+ },
+ {
+  "id": "b5",
+  "text": "They always believed me.",
+  "dur": 2.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.93,
+  "heard": {
+   "large-v3": "they always believed me",
+   "medium.en": "they always believed me"
+  },
+  "ok": true
+ },
+ {
+  "id": "b6",
+  "text": "I read the letters. I could spell overdue before I could spell dinosaur.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.19,
+  "heard": {
+   "large-v3": "i read the letters i could spell overdue before i could spell dinosaur",
+   "medium.en": "i read the letters i could spell overdue before i could spell dinosaur"
+  },
+  "ok": true
+ },
+ {
+  "id": "b7",
+  "text": "At the bank, the man talked to me slowly, and to her loudly. It didn't help either of us.",
+  "dur": 6.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.56,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "at the bank the man talked to me slowly and to her loudly it didn't help either of us",
+   "medium.en": "at the bank the man talked to me slowly and to her loudly it didn't help either of us"
+  },
+  "ok": false
+ },
+ {
+  "id": "b8",
+  "text": "And everything I heard, I said again, in our language. You're going to hear it in English. That's the last thing I'll translate for you.",
+  "dur": 7.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.57,
+  "heard": {
+   "large-v3": "and everything i heard i said again in our language you're going to hear it in english that's the last thing i'll translate for you",
+   "medium.en": "and everything i heard i said again in our language you're going to hear it in english that's the last thing i'll translate for you"
+  },
+  "ok": true
+ },
+ {
+  "id": "c0",
+  "text": "Then came parents' evening.",
+  "dur": 1.93,
+  "both_missed": [
+   "parents'"
+  ],
+  "extra_both": [
+   "parents"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.07,
+  "heard": {
+   "large-v3": "then came parents evening",
+   "medium.en": "then came parents evening"
+  },
+  "ok": false
+ },
+ {
+  "id": "c1",
+  "text": "Think about that for a second. My teacher had to complain about me. And I was the interpreter.",
+  "dur": 5.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 3.29,
+  "heard": {
+   "large-v3": "think about that for a second my teacher had to complain about me and i was the interpreter",
+   "medium.en": "think about that for a second my teacher had to complain about me and i was the interpreter"
+  },
+  "ok": true
+ },
+ {
+  "id": "c2",
+  "text": "Niko is a clever boy. But he never, ever stops talking.",
+  "dur": 4.33,
+  "both_missed": [
+   "niko"
+  ],
+  "extra_both": [
+   "nico"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.4,
+  "tail_cut": false,
+  "wps": 2.54,
+  "heard": {
+   "large-v3": "nico is a clever boy but he never ever stops talking",
+   "medium.en": "nico is a clever boy but he never ever stops talking"
+  },
+  "ok": false
+ },
+ {
+  "id": "c3",
+  "text": "What does she say?",
+  "dur": 1.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.61,
+  "heard": {
+   "large-v3": "what does she say",
+   "medium.en": "what does she say"
+  },
+  "ok": true
+ },
+ {
+  "id": "c4",
+  "text": "She says I'm a very good speaker.",
+  "dur": 1.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.74,
+  "heard": {
+   "large-v3": "she says i'm a very good speaker",
+   "medium.en": "she says i'm a very good speaker"
+  },
+  "ok": true
+ },
+ {
+  "id": "c5",
+  "text": "My mother shook her hand for a long time.",
+  "dur": 2.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.96,
+  "heard": {
+   "large-v3": "my mother shook her hand for a long time",
+   "medium.en": "my mother shook her hand for a long time"
+  },
+  "ok": true
+ },
+ {
+  "id": "c6",
+  "text": "And he never finishes his homework.",
+  "dur": 2.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "and"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.2,
+  "heard": {
+   "large-v3": "and he never finishes his homework",
+   "medium.en": "and he never finishes his homework"
+  },
+  "ok": false
+ },
+ {
+  "id": "c7",
+  "text": "She says I always save some for later.",
+  "dur": 2.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.16,
+  "heard": {
+   "large-v3": "she says i always save some for later",
+   "medium.en": "she says i always save some for later"
+  },
+  "ok": true
+ },
+ {
+  "id": "c8",
+  "text": "That's when I understood it. The one in the middle decides what gets through.",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.04,
+  "heard": {
+   "large-v3": "that's when i understood it the one in the middle decides what gets through",
+   "medium.en": "that's when i understood it the one in the middle decides what gets through"
+  },
+  "ok": true
+ },
+ {
+  "id": "c9",
+  "text": "My mother baked me a cake that night. I felt terrible. I ate nearly all of it.",
+  "dur": 5.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.4,
+  "heard": {
+   "large-v3": "my mother baked me a cake that night i felt terrible i ate nearly all of it",
+   "medium.en": "my mother baked me a cake that night i felt terrible i ate nearly all of it"
+  },
+  "ok": true
+ },
+ {
+  "id": "d0",
+  "text": "There's a name for what I was. A child language broker.",
+  "dur": 3.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "there's a name for what i was a child language broker",
+   "medium.en": "there's a name for what i was a child language broker"
+  },
+  "ok": true
+ },
+ {
+  "id": "d1",
+  "text": "Nobody hires you. For most kids, it starts at about eight or nine.",
+  "dur": 4.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.9,
+  "tail_cut": false,
+  "wps": 3.15,
+  "heard": {
+   "large-v3": "nobody hires you for most kids it starts at about eight or nine",
+   "medium.en": "nobody hires you for most kids it starts at about eight or nine"
+  },
+  "ok": true
+ },
+ {
+  "id": "d2",
+  "text": "And plenty of them like it. They say it makes them proud. It made me proud, too. Mostly.",
+  "dur": 5.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "and"
+  ],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.14,
+  "heard": {
+   "large-v3": "and plenty of them like it they say it makes them proud it made me proud too mostly",
+   "medium.en": "and plenty of them like it they say it makes them proud it made me proud too mostly"
+  },
+  "ok": false
+ },
+ {
+  "id": "d3",
+  "text": "Researchers in London once gave a group of these kids a story. A mother says something, and the doctor isn't going to like it.",
+  "dur": 6.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 3.57,
+  "heard": {
+   "large-v3": "researchers in london once gave a group of these kids a story a mother says something and the doctor isn't going to like it",
+   "medium.en": "researchers in london once gave a group of these kids a story a mother says something and the doctor isn't going to like it"
+  },
+  "ok": true
+ },
+ {
+  "id": "d4",
+  "text": "Then they asked them. Would you translate it exactly?",
+  "dur": 3.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "would"
+  ],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 2.75,
+  "heard": {
+   "large-v3": "then they asked them would you translate it exactly",
+   "medium.en": "then they asked them would you translate it exactly"
+  },
+  "ok": false
+ },
+ {
+  "id": "d5",
+  "text": "Twenty-two out of twenty-six said no. They'd change it. Or they'd leave it out.",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.48,
+  "heard": {
+   "large-v3": "twenty two out of twenty six said no they'd change it or they'd leave it out",
+   "medium.en": "twenty two out of twenty six said no they'd change it or they'd leave it out"
+  },
+  "ok": true
+ },
+ {
+  "id": "d6",
+  "text": "That isn't because they're bad at it. A dictionary passes on the words. A kid looks at your face first.",
+  "dur": 6.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.23,
+  "heard": {
+   "large-v3": "that isn't because they're bad at it a dictionary passes on the words a kid looks at your face first",
+   "medium.en": "that isn't because they're bad at it a dictionary passes on the words a kid looks at your face first"
+  },
+  "ok": true
+ },
+ {
+  "id": "d7",
+  "text": "In American hospitals, the rules now say a child shouldn't do this job, except in an emergency.",
+  "dur": 5.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.4,
+  "tail_cut": false,
+  "wps": 2.93,
+  "heard": {
+   "large-v3": "in american hospitals the rules now say a child shouldn't do this job except in an emergency",
+   "medium.en": "in american hospitals the rules now say a child shouldn't do this job except in an emergency"
+  },
+  "ok": true
+ },
+ {
+  "id": "d8",
+  "text": "Nobody in our clinic had a rule. They had me.",
+  "dur": 2.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.41,
+  "heard": {
+   "large-v3": "nobody in our clinic had a rule they had me",
+   "medium.en": "nobody in our clinic had a rule they had me"
+  },
+  "ok": true
+ },
+ {
+  "id": "e0",
+  "text": "The winter I was nine, my mother started to cough.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 2.83,
+  "heard": {
+   "large-v3": "the winter i was nine my mother started to cough",
+   "medium.en": "the winter i was nine my mother started to cough"
+  },
+  "ok": true
+ },
+ {
+  "id": "e1",
+  "text": "It's only the bleach. It's nothing.",
+  "dur": 3.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 1.58,
+  "heard": {
+   "large-v3": "it's only the bleach it's nothing",
+   "medium.en": "it's only the bleach it's nothing"
+  },
+  "ok": true
+ },
+ {
+  "id": "e2",
+  "text": "She said that in October. She was still saying it in January.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "she said that in october she was still saying it in january",
+   "medium.en": "she said that in october she was still saying it in january"
+  },
+  "ok": true
+ },
+ {
+  "id": "e3",
+  "text": "Hello. This is Mrs. Marin. I have got a cough.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.38,
+  "heard": {
+   "large-v3": "hello this is mrs marin i have got a cough",
+   "medium.en": "hello this is mrs marin i have got a cough"
+  },
+  "ok": true
+ },
+ {
+  "id": "e4",
+  "text": "They took a picture of her chest. A week later, they asked us to come in.",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 3.48,
+  "heard": {
+   "large-v3": "they took a picture of her chest a week later they asked us to come in",
+   "medium.en": "they took a picture of her chest a week later they asked us to come in"
+  },
+  "ok": true
+ },
+ {
+  "id": "e5",
+  "text": "I missed maths. I was delighted.",
+  "dur": 2.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.37,
+  "heard": {
+   "large-v3": "i missed math i was delighted",
+   "medium.en": "i missed maths i was delighted"
+  },
+  "ok": true
+ },
+ {
+  "id": "e6",
+  "text": "There were two chairs. One of them was mine. I was staff.",
+  "dur": 3.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.36,
+  "tail_cut": false,
+  "wps": 3.67,
+  "heard": {
+   "large-v3": "there were two chairs one of them was mine i was staff",
+   "medium.en": "there were two chairs one of them was mine i was staff"
+  },
+  "ok": true
+ },
+ {
+  "id": "e7",
+  "text": "Is there a grown-up who could do this?",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.88,
+  "heard": {
+   "large-v3": "is there a grown up who could do this",
+   "medium.en": "is there a grown up who could do this"
+  },
+  "ok": true
+ },
+ {
+  "id": "e8",
+  "text": "I usually do it.",
+  "dur": 2.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.54,
+  "heard": {
+   "large-v3": "i usually do it",
+   "medium.en": "i usually do it mmm"
+  },
+  "ok": true
+ },
+ {
+  "id": "e9",
+  "text": "He looked at the door. There were eleven people waiting behind it. So he told me.",
+  "dur": 4.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "he looked at the door there were eleven people waiting behind it so he told me",
+   "medium.en": "he looked at the door there were eleven people waiting behind it so he told me"
+  },
+  "ok": true
+ },
+ {
+  "id": "f0",
+  "text": "There's a shadow on her lung. It could be nothing. It could be serious. She needs a biopsy, on Thursday.",
+  "dur": 8.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 2.33,
+  "heard": {
+   "large-v3": "there's a shadow on her lung it could be nothing it could be serious she needs a biopsy on thursday",
+   "medium.en": "there's a shadow on her lung it could be nothing it could be serious she needs a biopsy on thursday"
+  },
+  "ok": true
+ },
+ {
+  "id": "f1",
+  "text": "I knew shadow. I knew lung. I didn't know biopsy. But I knew that face.",
+  "dur": 4.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "i knew shadow i knew lung i didn't know biopsy but i knew that face",
+   "medium.en": "i knew shadow i knew lung i didn't know biopsy but i knew that face"
+  },
+  "ok": true
+ },
+ {
+  "id": "f2",
+  "text": "Niko? What does he say?",
+  "dur": 3.33,
+  "both_missed": [
+   "niko"
+  ],
+  "extra_both": [
+   "nico"
+  ],
+  "low_both": [
+   "nico"
+  ],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 1.5,
+  "heard": {
+   "large-v3": "nico what does he say",
+   "medium.en": "nico what does he say"
+  },
+  "ok": false
+ },
+ {
+  "id": "f3",
+  "text": "One second. Then two.",
+  "dur": 2.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 2.0,
+  "heard": {
+   "large-v3": "one second then two",
+   "medium.en": "one second then two"
+  },
+  "ok": true
+ },
+ {
+  "id": "f5",
+  "text": "He says you work too much. He wants one more picture. On Thursday.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 2.75,
+  "heard": {
+   "large-v3": "he says you work too much he wants one more picture on thursday",
+   "medium.en": "he says you work too much he wants one more picture on thursday"
+  },
+  "ok": true
+ },
+ {
+  "id": "f6",
+  "text": "She laughed. She said she could have told him that herself.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.67,
+  "heard": {
+   "large-v3": "she laughed she said she could have told him that herself",
+   "medium.en": "she laughed she said she could have told him that herself"
+  },
+  "ok": true
+ },
+ {
+  "id": "f7",
+  "text": "Does she have any questions?",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.6,
+  "heard": {
+   "large-v3": "does she have any questions",
+   "medium.en": "does she have any questions"
+  },
+  "ok": true
+ },
+ {
+  "id": "f8",
+  "text": "No. She says thank you.",
+  "dur": 2.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 1.98,
+  "heard": {
+   "large-v3": "no she says thank you",
+   "medium.en": "no she says thank you"
+  },
+  "ok": true
+ },
+ {
+  "id": "f9",
+  "text": "On the way home, she bought me a hot chocolate. For being so helpful.",
+  "dur": 3.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "for"
+  ],
+  "closed": true,
+  "pause_max": 0.1,
+  "tail_cut": false,
+  "wps": 3.81,
+  "heard": {
+   "large-v3": "on the way home she bought me a hot chocolate for being so helpful",
+   "medium.en": "on the way home she bought me a hot chocolate for being so helpful"
+  },
+  "ok": false
+ },
+ {
+  "id": "g0",
+  "text": "At school, I looked it up. In my dictionary, biopsy came just after biology. And not very far from birthday.",
+  "dur": 6.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.06,
+  "heard": {
+   "large-v3": "at school i looked it up in my dictionary biopsy came just after biology and not very far from birthday",
+   "medium.en": "at school i looked it up in my dictionary biopsy came just after biology and not very far from birthday"
+  },
+  "ok": true
+ },
+ {
+  "id": "g1",
+  "text": "I read it four times. It didn't get any shorter.",
+  "dur": 3.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.06,
+  "heard": {
+   "large-v3": "i read it four times it didn't get any shorter",
+   "medium.en": "i read it four times it didn't get any shorter"
+  },
+  "ok": true
+ },
+ {
+  "id": "g2",
+  "text": "I didn't tell anyone. I was the one who told people things. Who does the interpreter tell?",
+  "dur": 4.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.54,
+  "heard": {
+   "large-v3": "i didn't tell anyone i was the one who told people things who does the interpreter tell",
+   "medium.en": "i didn't tell anyone i was the one who told people things who does the interpreter tell"
+  },
+  "ok": true
+ },
+ {
+  "id": "g3",
+  "text": "So I did the sums. If I told her on Monday, she'd be scared for three days. If I told her on Wednesday, only for one.",
+  "dur": 7.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.65,
+  "heard": {
+   "large-v3": "so i did the sums if i told her on monday she'd be scared for three days if i told her on wednesday only for one",
+   "medium.en": "so i did the sums if i told her on monday she'd be scared for three days if i told her on wednesday only for one"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4",
+  "text": "I chose Wednesday.",
+  "dur": 1.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.04,
+  "heard": {
+   "large-v3": "i chose wednesday",
+   "medium.en": "i chose wednesday"
+  },
+  "ok": true
+ },
+ {
+  "id": "g5",
+  "text": "On Wednesday, she was singing.",
+  "dur": 2.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.12,
+  "tail_cut": false,
+  "wps": 1.92,
+  "heard": {
+   "large-v3": "on wednesday she was singing",
+   "medium.en": "on wednesday she was singing"
+  },
+  "ok": true
+ },
+ {
+  "id": "g6",
+  "text": "I chose Thursday.",
+  "dur": 1.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.14,
+  "heard": {
+   "large-v3": "i chose thursday",
+   "medium.en": "i chose thursday"
+  },
+  "ok": true
+ },
+ {
+  "id": "g7",
+  "text": "At night, I could hear her cough through the wall. It was the only thing she said, all week, that I couldn't translate.",
+  "dur": 6.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.96,
+  "tail_cut": false,
+  "wps": 3.52,
+  "heard": {
+   "large-v3": "at night i could hear her cough through the wall it was the only thing she said all week that i couldn't translate",
+   "medium.en": "at night i could hear her cough through the wall it was the only thing she said all week that i couldn't translate"
+  },
+  "ok": true
+ },
+ {
+  "id": "h0",
+  "text": "On Thursday, they gave her a gown. They gave me a colouring book.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "on thursday they gave her a gown they gave me a colouring book",
+   "medium.en": "on thursday they gave her a gown they gave me a colouring book"
+  },
+  "ok": true
+ },
+ {
+  "id": "h1",
+  "text": "And a form. It said, does the patient understand what is going to happen today? I was the one holding the pen.",
+  "dur": 6.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.67,
+  "heard": {
+   "large-v3": "and a form it said does the patient understand what is going to happen today i was the one holding the pen",
+   "medium.en": "under form it said does the patient understand what is going to happen today i was the one holding the pen"
+  },
+  "ok": true
+ },
+ {
+  "id": "h10",
+  "text": "You were being so brave. I didn't want to interrupt.",
+  "dur": 5.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 1.75,
+  "heard": {
+   "large-v3": "you were being so brave i didn't want to interrupt",
+   "medium.en": "you were being so brave i didn't want to interrupt"
+  },
+  "ok": true
+ },
+ {
+  "id": "h11",
+  "text": "So we'd both been doing it. All week. Each of us, translating it into something easier for the other one.",
+  "dur": 5.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": true,
+  "wps": 3.45,
+  "heard": {
+   "large-v3": "so we'd both been doing it all week each of us translating it into something easier for the other one",
+   "medium.en": "so we'd both been doing it all week each of us translating it into something easier for the other one"
+  },
+  "ok": false
+ },
+ {
+  "id": "h2",
+  "text": "I looked at the little box for a long time.",
+  "dur": 2.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.95,
+  "heard": {
+   "large-v3": "i looked at the little box for a long time",
+   "medium.en": "i looked at the little box for a long time"
+  },
+  "ok": true
+ },
+ {
+  "id": "h3",
+  "text": "Then I ran. I found her in the corridor, and I said all of it. In the wrong order.",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 4.13,
+  "heard": {
+   "large-v3": "then i ran i found her in the corridor and i said all of it in the wrong order",
+   "medium.en": "then i ran i found her in the corridor and i said all of it in the wrong order"
+  },
+  "ok": true
+ },
+ {
+  "id": "h4",
+  "text": "It isn't because you work too much. There's a shadow. I looked it up. I'm sorry. I'm sorry!",
+  "dur": 5.47,
+  "both_missed": [
+   "i'm",
+   "sorry"
+  ],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.29,
+  "heard": {
+   "large-v3": "it isn't because you work too much there's a shadow i looked it up i'm sorry",
+   "medium.en": "it isn't because you work too much there's a shadow i looked it up i'm sorry"
+  },
+  "ok": false
+ },
+ {
+  "id": "h5",
+  "text": "She got down on the floor. In a gown that doesn't close at the back.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.88,
+  "heard": {
+   "large-v3": "she got down on the floor in a gown that doesn't close at the back",
+   "medium.en": "she got down on the floor in a gown that doesn't close at the back"
+  },
+  "ok": true
+ },
+ {
+  "id": "h6",
+  "text": "I know.",
+  "dur": 1.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.31,
+  "heard": {
+   "large-v3": "i know",
+   "medium.en": "i know"
+  },
+  "ok": true
+ },
+ {
+  "id": "h7",
+  "text": "He pointed at the picture, Niko. I have eyes.",
+  "dur": 5.07,
+  "both_missed": [
+   "niko"
+  ],
+  "extra_both": [
+   "nico"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 1.78,
+  "heard": {
+   "large-v3": "he pointed at the picture nico i have eyes",
+   "medium.en": "he pointed at the picture nico i have eyes"
+  },
+  "ok": false
+ },
+ {
+  "id": "h8",
+  "text": "She'd copied the word from the letter. She'd asked the woman she cleaned with. She'd known all week.",
+  "dur": 5.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.04,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "she'd copied the word from the letter she'd asked the woman she cleaned with she'd known all week",
+   "medium.en": "she'd copied the word from the letter she'd asked the woman she cleaned with she'd known all week"
+  },
+  "ok": false
+ },
+ {
+  "id": "h9",
+  "text": "Why didn't you say?",
+  "dur": 1.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.15,
+  "heard": {
+   "large-v3": "why didn't you say",
+   "medium.en": "why didn't you say"
+  },
+  "ok": true
+ },
+ {
+  "id": "i0",
+  "text": "It was small. They'd found it early. In March, they took it out.",
+  "dur": 4.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.86,
+  "tail_cut": false,
+  "wps": 2.91,
+  "heard": {
+   "large-v3": "it was small they'd found it early in march they took it out",
+   "medium.en": "it was small they'd found it early in march they took it out"
+  },
+  "ok": true
+ },
+ {
+  "id": "i1",
+  "text": "I was lucky. I want to be honest about that. A wrong word, in a room like that, can do real harm. And I'd said several.",
+  "dur": 6.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.86,
+  "heard": {
+   "large-v3": "i was lucky i want to be honest about that a wrong word in a room like that can do real harm and i'd said several",
+   "medium.en": "i was lucky i want to be honest about that a wrong word in a room like that can do real harm and i'd said several"
+  },
+  "ok": true
+ },
+ {
+  "id": "i2",
+  "text": "After that, she signed up for an evening class. She sat in the front row.",
+  "dur": 3.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.82,
+  "heard": {
+   "large-v3": "after that she signed up for an evening class she sat in the front row",
+   "medium.en": "after that she signed up for an evening class she sat in the front row"
+  },
+  "ok": true
+ },
+ {
+  "id": "i3",
+  "text": "She was terrible. It was the best thing I'd ever heard.",
+  "dur": 3.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "she was terrible it was the best thing i'd ever heard",
+   "medium.en": "she was terrible it was the best thing i'd ever heard"
+  },
+  "ok": true
+ },
+ {
+  "id": "i4",
+  "text": "Good evening. I would like to complain about the gas.",
+  "dur": 5.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.16,
+  "tail_cut": false,
+  "wps": 1.75,
+  "heard": {
+   "large-v3": "good evening i would like to complain about the gas",
+   "medium.en": "good evening i would like to complain about gas"
+  },
+  "ok": true
+ },
+ {
+  "id": "i5",
+  "text": "And one night, over the washing-up, she brought up parents' evening.",
+  "dur": 3.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.26,
+  "tail_cut": false,
+  "wps": 3.27,
+  "heard": {
+   "large-v3": "and one night over the washing up she brought up parents' evening",
+   "medium.en": "and one night over the washing up she brought up parents' evening"
+  },
+  "ok": true
+ },
+ {
+  "id": "i6",
+  "text": "A very good speaker? Niko. Talking was the first word I learned here.",
+  "dur": 8.87,
+  "both_missed": [
+   "niko"
+  ],
+  "extra_both": [
+   "nico"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.34,
+  "tail_cut": false,
+  "wps": 1.47,
+  "heard": {
+   "large-v3": "a very good speaker nico talking was the first word i learned here",
+   "medium.en": "a very good speaker nico talking was the first word i learned here"
+  },
+  "ok": false
+ },
+ {
+  "id": "i7",
+  "text": "But you made me a cake!",
+  "dur": 1.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.59,
+  "heard": {
+   "large-v3": "but you made me a cake",
+   "medium.en": "but you made me a cake"
+  },
+  "ok": true
+ },
+ {
+  "id": "i8",
+  "text": "It was a very good translation.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.43,
+  "heard": {
+   "large-v3": "it was a very good translation",
+   "medium.en": "it was a very good translation"
+  },
+  "ok": true
+ },
+ {
+  "id": "j0",
+  "text": "I'm forty-one now. I do it for a living. I'm the grown-up they call.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.93,
+  "heard": {
+   "large-v3": "i'm forty one now i do it for a living i'm the grown up they call",
+   "medium.en": "i'm forty one now i do it for a living i'm the grown up they call"
+  },
+  "ok": true
+ },
+ {
+  "id": "j1",
+  "text": "The first rule is, you say all of it. You don't add anything. You don't leave anything out.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.25,
+  "heard": {
+   "large-v3": "the first rule is you say all of it you don't add anything you don't leave anything out",
+   "medium.en": "the first rule is you say all of it you don't add anything you don't leave anything out"
+  },
+  "ok": true
+ },
+ {
+  "id": "j10",
+  "text": "If you were the one in the middle, in your house. You didn't do it badly. You were nine.",
+  "dur": 5.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 3.7,
+  "heard": {
+   "large-v3": "if you were the one in the middle in your house you didn't do it badly you were nine",
+   "medium.en": "if you were the one in the middle in your house you didn't do it badly you were nine"
+  },
+  "ok": true
+ },
+ {
+  "id": "j2",
+  "text": "And you never do it for your own family.",
+  "dur": 2.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.75,
+  "heard": {
+   "large-v3": "and you never do it for your own family",
+   "medium.en": "and you never do it for your own family"
+  },
+  "ok": true
+ },
+ {
+  "id": "j3",
+  "text": "So last month, when it was my mother's turn again, somebody else did the talking. I just sat in the second chair.",
+  "dur": 6.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.62,
+  "heard": {
+   "large-v3": "so last month when it was my mother's turn again somebody else did the talking i just sat in the second chair",
+   "medium.en": "so last month when it was my mother's turn again somebody else did the talking i just sat in the second chair"
+  },
+  "ok": true
+ },
+ {
+  "id": "j4",
+  "text": "The doctor still looked at me. They always do.",
+  "dur": 3.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 2.81,
+  "heard": {
+   "large-v3": "the doctor still looked at me they always do",
+   "medium.en": "the doctor still looked at me they always do"
+  },
+  "ok": true
+ },
+ {
+  "id": "j5",
+  "text": "Would you like to explain it to your mum?",
+  "dur": 5.07,
+  "both_missed": [],
+  "extra_both": [
+   "end"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 2.8,
+  "tail_cut": false,
+  "wps": 1.78,
+  "heard": {
+   "large-v3": "would you like to explain it to your mom end",
+   "medium.en": "would you like to explain it to your mum end"
+  },
+  "ok": false
+ },
+ {
+  "id": "j6",
+  "text": "And my mother put her hand on my arm.",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "and"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.86,
+  "heard": {
+   "large-v3": "and my mother put her hand on my arm",
+   "medium.en": "and my mother put her hand on my arm"
+  },
+  "ok": false
+ },
+ {
+  "id": "j7",
+  "text": "No, thank you. He's off duty.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.4,
+  "tail_cut": false,
+  "wps": 1.7,
+  "heard": {
+   "large-v3": "no thank you he's off duty",
+   "medium.en": "no thank you he's off duty"
+  },
+  "ok": true
+ },
+ {
+  "id": "j8",
+  "text": "It was good news. She understood every word of it.",
+  "dur": 3.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "it was good news she understood every word of it",
+   "medium.en": "it was good news she understood every word of it"
+  },
+  "ok": true
+ },
+ {
+  "id": "j9",
+  "text": "And I sat there, in one of those rooms, for the first time in my life. And I was just somebody's son.",
+  "dur": 5.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.14,
+  "tail_cut": false,
+  "wps": 4.13,
+  "heard": {
+   "large-v3": "and i sat there in one of those rooms for the first time in my life and i was just somebody's son",
+   "medium.en": "and i sat there in one of those rooms for the first time in my life and i was just somebody's son"
+  },
+  "ok": true
+ }
+]
