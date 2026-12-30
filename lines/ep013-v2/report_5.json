@@ -1,0 +1,198 @@
+[
+  {
+    "id": "a5",
+    "text": "What does he say?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 3.27,
+        "words_heard": 0.0,
+        "heard": "H-T-O",
+        "gen_s": 3.6
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 3.07,
+        "words_heard": 0.0,
+        "heard": "O-K-I-C",
+        "gen_s": 3.8
+      },
+      {
+        "seed": 247,
+        "ok": true,
+        "dur_s": 2.4,
+        "words_heard": 1.0,
+        "heard": "What does he say?",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "b6",
+    "text": "I read the letters. I could spell overdue before I could spell dinosaur.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.07,
+        "words_heard": 1.0,
+        "heard": "I read the letters. I could spell overdue before I could spell dinosaur.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "c5",
+    "text": "My mother shook her hand for a long time.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.27,
+        "words_heard": 1.0,
+        "heard": "My mother shook her hand for a long time.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "d3",
+    "text": "Researchers in London once gave a group of these kids a story. A mother says something, and the doctor isn't going to like it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.73,
+        "words_heard": 1.0,
+        "heard": "Researchers in London once gave a group of these kids a story.  A mother says something, and the doctor isn't going to like it.",
+        "gen_s": 5.8
+      }
+    ]
+  },
+  {
+    "id": "e2",
+    "text": "She said that in October. She was still saying it in January.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "She said that in October. She was still saying it in January.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "f0",
+    "text": "There's a shadow on her lung. It could be nothing. It could be serious. She needs a biopsy, on Thursday.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 8.6,
+        "words_heard": 1.0,
+        "heard": "There's a shadow on her lung. It could be nothing. It could be serious. She needs a biopsy on Thursday.",
+        "gen_s": 6.8
+      }
+    ]
+  },
+  {
+    "id": "f9",
+    "text": "On the way home, she bought me a hot chocolate. For being so helpful.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.67,
+        "words_heard": 1.0,
+        "heard": "On the way home, she bought me a hot chocolate, for being so helpful.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "g7",
+    "text": "At night, I could hear her cough through the wall. It was the only thing she said, all week, that I couldn't translate.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.53,
+        "words_heard": 1.0,
+        "heard": "At night, I could hear her cough through the wall.  It was the only thing she said all week, that I couldn't translate.",
+        "gen_s": 6.1
+      }
+    ]
+  },
+  {
+    "id": "h7",
+    "text": "He pointed at the picture, Niko. I have eyes.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 1.0,
+        "heard": "He pointed at the picture, Niko.  I have eyes.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "i3",
+    "text": "She was terrible. It was the best thing I'd ever heard.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.27,
+        "words_heard": 1.0,
+        "heard": "She was terrible. It was the best thing I'd ever heard.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "j2",
+    "text": "And you never do it for your own family.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.4,
+        "words_heard": 1.0,
+        "heard": "And you never do it for your own family.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "j10",
+    "text": "If you were the one in the middle, in your house. You didn't do it badly. You were nine.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "If you were the one in the middle in your house, you didn't do it badly you were nine",
+        "gen_s": 4.8
+      }
+    ]
+  }
+]
