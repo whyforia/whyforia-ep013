@@ -1,0 +1,182 @@
+[
+  {
+    "id": "a0",
+    "text": "When I was nine, a doctor told me that my mother might be very ill.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.73,
+        "words_heard": 1.0,
+        "heard": "When I was nine, a doctor told me that my mother might be very ill.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "b1",
+    "text": "I learned the language the way kids do. In a year. From cartoons, and from being laughed at.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.87,
+        "words_heard": 1.0,
+        "heard": "I learned the language the way kids do, in a year, from cartoons and from being laughed at.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "c0",
+    "text": "Then came parents' evening.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 1.93,
+        "words_heard": 1.0,
+        "heard": "Then came parents' evening.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "c8",
+    "text": "That's when I understood it. The one in the middle decides what gets through.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "That's when I understood it.  The one in the middle decides what gets through.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "d6",
+    "text": "That isn't because they're bad at it. A dictionary passes on the words. A kid looks at your face first.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.2,
+        "words_heard": 1.0,
+        "heard": "That isn't because they're bad at it. A dictionary passes on the words. A kid looks at your face first.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "e5",
+    "text": "I missed maths. I was delighted.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.53,
+        "words_heard": 1.0,
+        "heard": "I missed maths. I was delighted.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "f3",
+    "text": "One second. Then two.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.0,
+        "words_heard": 1.0,
+        "heard": "One second, then two.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "g2",
+    "text": "I didn't tell anyone. I was the one who told people things. Who does the interpreter tell?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.8,
+        "words_heard": 1.0,
+        "heard": "I didn't tell anyone. I was the one who told people things. Who does the interpreter tell?",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "h2",
+    "text": "I looked at the little box for a long time.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.53,
+        "words_heard": 1.0,
+        "heard": "I looked at the little box for a long time.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "h10",
+    "text": "You were being so brave. I didn't want to interrupt.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.73,
+        "words_heard": 1.0,
+        "heard": "You were being so brave. I didn't want to interrupt.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "i6",
+    "text": "A very good speaker? Niko. Talking was the first word I learned here.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 8.87,
+        "words_heard": 0.923,
+        "heard": "A very good speaker.  Nico.  Talking was the first word I learned here.",
+        "gen_s": 6.7
+      }
+    ]
+  },
+  {
+    "id": "j5",
+    "text": "Would you like to explain it to your mum?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 0.889,
+        "heard": "Would you like to explain it to your mom?  And...",
+        "gen_s": 4.5
+      }
+    ]
+  }
+]
