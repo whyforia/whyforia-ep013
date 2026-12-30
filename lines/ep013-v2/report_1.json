@@ -1,0 +1,182 @@
+[
+  {
+    "id": "a1",
+    "text": "He wasn't telling me. He was telling her.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.67,
+        "words_heard": 1.0,
+        "heard": "He wasn't telling me, he was telling her.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "b2",
+    "text": "My mother cleaned offices, at night. Nobody talks to you at night. So it took her longer.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.47,
+        "words_heard": 1.0,
+        "heard": "My mother cleaned offices at night. Nobody talks to you at night, so it took her longer",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "c1",
+    "text": "Think about that for a second. My teacher had to complain about me. And I was the interpreter.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.47,
+        "words_heard": 1.0,
+        "heard": "Think about that for a second.  My teacher had to complain about me  and I was the interpreter.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "c9",
+    "text": "My mother baked me a cake that night. I felt terrible. I ate nearly all of it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.0,
+        "words_heard": 1.0,
+        "heard": "My mother baked me a cake that night. I felt terrible. I ate nearly all of it.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "d7",
+    "text": "In American hospitals, the rules now say a child shouldn't do this job, except in an emergency.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.8,
+        "words_heard": 1.0,
+        "heard": "In American hospitals, the rules now say a child shouldn't do this job, except in an emergency.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "e6",
+    "text": "There were two chairs. One of them was mine. I was staff.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.27,
+        "words_heard": 1.0,
+        "heard": "There were two chairs, one of them was mine. I was staff.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "f5",
+    "text": "He says you work too much. He wants one more picture. On Thursday.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "He says you work too much. He wants one more picture. On Thursday.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "g3",
+    "text": "So I did the sums. If I told her on Monday, she'd be scared for three days. If I told her on Wednesday, only for one.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 7.13,
+        "words_heard": 1.0,
+        "heard": "So I did the sums. If I told her on Monday, she'd be scared for three days. If I told  her on Wednesday, only for one.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "h3",
+    "text": "Then I ran. I found her in the corridor, and I said all of it. In the wrong order.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "Then I ran I found her in the corridor and I said all of it in the wrong order",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "h11",
+    "text": "So we'd both been doing it. All week. Each of us, translating it into something easier for the other one.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.8,
+        "words_heard": 1.0,
+        "heard": "So, we'd both been doing it all week, each of us translating it into something easier  for the other one.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "i7",
+    "text": "But you made me a cake!",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 1.67,
+        "words_heard": 1.0,
+        "heard": "But you made me a cake.",
+        "gen_s": 2.3
+      }
+    ]
+  },
+  {
+    "id": "j6",
+    "text": "And my mother put her hand on my arm.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "And my mother put her hand on my arm.",
+        "gen_s": 2.7
+      }
+    ]
+  }
+]
