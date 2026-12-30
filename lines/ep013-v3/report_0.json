@@ -1,0 +1,17 @@
+[
+  {
+    "id": "f3",
+    "text": "One second. Then two.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 83,
+        "ok": true,
+        "dur_s": 2.07,
+        "words_heard": 1.0,
+        "heard": "One second, then two.",
+        "gen_s": 2.4
+      }
+    ]
+  }
+]
