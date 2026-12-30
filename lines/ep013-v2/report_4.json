@@ -1,0 +1,190 @@
+[
+  {
+    "id": "a4",
+    "text": "She was smiling at me. She'd put on her good coat.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.2,
+        "words_heard": 1.0,
+        "heard": "She was smiling at me. She'd put on her good coat.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "b5",
+    "text": "They always believed me.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.07,
+        "words_heard": 1.0,
+        "heard": "They always believed me.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "text": "She says I'm a very good speaker.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 1.87,
+        "words_heard": 1.0,
+        "heard": "She says I'm a very good speaker.",
+        "gen_s": 2.2
+      }
+    ]
+  },
+  {
+    "id": "d2",
+    "text": "And plenty of them like it. They say it makes them proud. It made me proud, too. Mostly.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.73,
+        "words_heard": 1.0,
+        "heard": "and plenty of them like it. They say it makes them proud. It made me proud too, mostly.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "e1",
+    "text": "It's only the bleach. It's nothing.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.8,
+        "words_heard": 1.0,
+        "heard": "It's only the bleach. It's nothing.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "e9",
+    "text": "He looked at the door. There were eleven people waiting behind it. So he told me.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.8,
+        "words_heard": 0.938,
+        "heard": "He looked at the door, there were 11 people waiting behind it.  So he told me.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "f8",
+    "text": "No. She says thank you.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.53,
+        "words_heard": 1.0,
+        "heard": "No, she says thank you",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "g6",
+    "text": "I chose Thursday.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 1.4,
+        "words_heard": 1.0,
+        "heard": "I chose Thursday.",
+        "gen_s": 2.0
+      }
+    ]
+  },
+  {
+    "id": "h6",
+    "text": "I know.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 3.67,
+        "words_heard": 0.0,
+        "heard": "A-no, D-shoo!",
+        "gen_s": 3.0
+      },
+      {
+        "seed": 147,
+        "ok": true,
+        "dur_s": 1.53,
+        "words_heard": 1.0,
+        "heard": "I know!",
+        "gen_s": 2.1
+      }
+    ]
+  },
+  {
+    "id": "i2",
+    "text": "After that, she signed up for an evening class. She sat in the front row.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.93,
+        "words_heard": 1.0,
+        "heard": "After that, she signed up for an evening class. She sat in the front row.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "j1",
+    "text": "The first rule is, you say all of it. You don't add anything. You don't leave anything out.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "The first rule is you say all of it. You don't add anything you don't leave anything out",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "j9",
+    "text": "And I sat there, in one of those rooms, for the first time in my life. And I was just somebody's son.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.33,
+        "words_heard": 1.0,
+        "heard": "And I sat there in one of those rooms, for the first time in my life, and I was just  somebody's son.",
+        "gen_s": 4.0
+      }
+    ]
+  }
+]
