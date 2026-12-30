@@ -1,0 +1,64 @@
+[
+ {
+  "id": "f3",
+  "text": "One second. Then two.",
+  "dur": 2.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 1.93,
+  "heard": {
+   "large-v3": "one second then two",
+   "medium.en": "one second then two"
+  },
+  "ok": true
+ },
+ {
+  "id": "i6",
+  "text": "A very good speaker? Niko. Talking was the first word I learned here.",
+  "dur": 8.27,
+  "both_missed": [
+   "niko"
+  ],
+  "extra_both": [
+   "nico"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.02,
+  "tail_cut": false,
+  "wps": 1.57,
+  "heard": {
+   "large-v3": "a very good speaker nico talking was the first word i learned here",
+   "medium.en": "a very good speaker nico talking was the first word i learned here"
+  },
+  "ok": false
+ },
+ {
+  "id": "j5",
+  "text": "Would you like to explain it to your mum?",
+  "dur": 3.87,
+  "both_missed": [
+   "mum"
+  ],
+  "extra_both": [
+   "i",
+   "mom"
+  ],
+  "low_both": [
+   "mom"
+  ],
+  "closed": false,
+  "pause_max": 1.22,
+  "tail_cut": false,
+  "wps": 2.33,
+  "heard": {
+   "large-v3": "would you like to explain it to your mom i",
+   "medium.en": "would you like to explain it to your mom i"
+  },
+  "ok": false
+ }
+]
